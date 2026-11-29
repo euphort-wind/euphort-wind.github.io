@@ -144,6 +144,7 @@ Hej! Here's a glimpse into my experiences in the vibrant Netherlands, which I vi
 - 🇳🇱 &nbsp;Suzan & Freek (duo). Genre: pop
 - 🇳🇱 &nbsp;Kris Kross Amsterdam (DJ band). Genre: house
 - 7️⃣ Twarres (band). Genre: pop
+- 7️⃣ De Kast (band). Genre: pop rock
 - 🌐 &nbsp;Armin van Buuren (DJ). Genre: uplifting trance
 - 🌐 &nbsp;Tiësto (DJ). Genre: house
 - 🌐 &nbsp;Tony Junior (DJ). Genre: bass house
