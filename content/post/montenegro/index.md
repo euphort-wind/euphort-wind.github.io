@@ -124,7 +124,7 @@ Hej! Here's a glimpse into my experiences in unique Montenegro, which I visited 
 - 🧀 Njeguški Cheese <i>(Његушки Сир)</i>
 - 🧀 Pljevaljski Cheese <i>(Пљеваљски Сир)</i> 
 - 🧀 Lisnati Cheese <i>(Лиснати Сир)</i> 
-- 🍶 Montenegrin Wine <i>(Brand: "Plantaže Vranac")</i>
+- 🍶 Montenegrin Red Wine <i>(Brand: "Plantaže Vranac")</i>
 </br>
 <u>Central Montenegro - Regional Special:</u> 
 - 🥘 Podgorički Popeci <i>(Подгорички Попеци)</i>

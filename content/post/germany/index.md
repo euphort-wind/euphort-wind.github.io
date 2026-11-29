@@ -257,14 +257,14 @@ Hej! Here's a glimpse into my experiences in prosperous Germany, which I visited
 - 🍰 Frankfurter Brenten <i>(Frankfurter Brenten)</i> 
 - 🍰 Frankfurt Crown Cake <i>(Frankfurter Kranz)</i>
 - 🧀 Handkäse <i>(Handkäse mit Musik)</i>
-- 🍶 Hessian Apfelwein <i>(Brands: "Kelterei Walther", "Kelterei Possmann")</i>
+- 🍶 Hessian Apple Wine <i>(Brands: "Kelterei Walther", "Kelterei Possmann")</i>
 </br>
 <u>Rhineland-Palatinate - Regional Special:</u> 
 - 🥗 Spundekäs <i>(Spundekäs)</i>
 - 🥙 Krüstchen <i>(Krüstchen)</i>
 - 🥘 Reibekuchen <i>(Reibekuchen)</i>
 - 🥘 Saumagen <i>(Saumagen)</i>
-- 🍶 German Wine <i>(Brands: "Volk Riesling Trocken", "Robert Weil Rheingau Riesling Trocken", "Josef Friederich Liebfraumilch")</i>
+- 🍶 German White Wine <i>(Brands: "Volk Riesling Trocken", "Robert Weil Rheingau Riesling Trocken", "Josef Friederich Liebfraumilch")</i>
 </br>
 <u>North Rhine-Westphalia - Regional Special:</u>
 - 🥓 Panhas <i>(Panhas)</i>
