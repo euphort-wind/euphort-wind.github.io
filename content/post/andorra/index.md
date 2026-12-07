@@ -98,9 +98,9 @@ Hej! Here's a glimpse into my experiences in charming Andorra, which I visited i
 
 
 <b>🍽️ Local food & drinks: </b>
+- 🍲 Andorran Escudella <i>(Escudella)</i>
 - 🥘 Truites De Carreroles <i>(Truites De Carreroles)</i>
 - 🥘 Trinxat <i>(Trinxat)</i>
-- 🥘 Andorran Escudella <i>(Escudella)</i>
 - 🥘 Trucha a la Andorrana <i>(Trucha a l'Andorrana)</i>
 - 🍰 Crema a la Andorrana <i>(Crema a l'Andorrana)</i>
 - 🍰 Andorran Orelletes <i>(Orelletes)</i>

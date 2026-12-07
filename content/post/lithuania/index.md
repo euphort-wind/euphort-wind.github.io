@@ -124,6 +124,7 @@ Hej! Here's a glimpse into my experiences in majestic Lithuania, which I visited
 - 🥘 Lithuanian Potato Sausage <i>(Vėdarai)</i>
 - 🥘 Kugelis <i>(Kugelis)</i>
 - 🥘 Cepelinai <i>(Cepelinai)</i>
+- 🍰 Kūčiukai <i>(Kūčiukai)</i>
 - 🍰 Šakotis <i>(Šakotis)</i>
 - 🍰 Apple Cheese <i>(Obuolių Sūris)</i>
 - 🍰 Tinginys <i>(Tinginys)</i>

@@ -266,6 +266,7 @@ Hej! Here's a glimpse into my experiences in magical Italy, which I visited in 2
 - 🍶 Italian Liqueur <i>(Brands: "Campari", "Aperol")</i>
 </br>
 <u>Lazio - Regional Special:</u>
+- 🥘 Supplì <i>(Supplì)</i>
 - 🥘 Pasta Carbonara <i>(Pasta alla Carbonara)</i>
 - 🥘 Pasta alla Gricia <i>(Pasta alla Gricia)</i>
 - 🥘 Fettuccine Alfredo <i>(Fettuccine Alfredo)</i>
@@ -275,7 +276,8 @@ Hej! Here's a glimpse into my experiences in magical Italy, which I visited in 2
 - 🥫 Amatriciana Sauce <i>(Amatriciana)</i>
 - 🥫 Arrabbiata Sauce <i>(Arrabbiata)</i>
 </br>
-<u>Emilia-Romagna - Regional Special:</u> 
+<u>Emilia-Romagna - Regional Special:</u>
+- 🍲 Tortellini in Brodo <i>(Tortellini in Brodo)</i>
 - 🥘 Ragù alla Bolognese <i>(Ragù alla Bolognese)</i>
 - 🥘 Cotoletta alla Bolognese <i>(Cotoletta alla Bolognese)</i>
 - 🥘 Lasagna <i>(Lasagna)</i>
@@ -291,6 +293,7 @@ Hej! Here's a glimpse into my experiences in magical Italy, which I visited in 2
 - 🥘 Pappa al Pomodoro <i>(Pappa al Pomodoro)</i>
 - 🥘 Florentine Steak <i>(Bistecca alla Fiorentina)</i>
 - 🍰 Torta della Nonna <i>(Torta della Nonna)</i>
+- 🍰 Biscotti <i>(Biscotti)</i>
 - 🫓 Panigaccio <i>(Panigaccio)</i>
 </br>
 <u>Sicily - Regional Special:</u>

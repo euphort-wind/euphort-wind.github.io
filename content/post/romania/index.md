@@ -243,7 +243,7 @@ Hej! Here's a glimpse into my experiences in fabulous Romania, which I visited i
   - #️⃣🏘️ Romani Palaces <i>(Palate Rome / Romane Palata)</i>
   - #️⃣🛠️ Kalderash Coppersmithing <i>(Căldărărie Kalderash / Kalderash Sastripe)</i>
   - #️⃣🎭 Drabardi and Fortune-Telling <i>(Drabardi și Prezicerea Viitorului / Drabardi thaj Drabaripen)</i> 
-  - #️⃣🎙️ Lăutari & Lăutărească Music <i>(Lăutari și Muzica Lăutărească / Baśavne thaj Lavutărengi muzika)</i> 
+  - #️⃣🎙️ Lăutari & Lăutărească Music <i>(Lăutari și Muzica Lăutărească / Baśavne thaj Lavutărengi Muzika)</i> 
   - #️⃣👘 Garb: Romani Dress & Diklo <i>(Portul Romilor și Diklo / Romane Gada thaj Diklo)</i> 
 - 🧝 Legacy of Dacians <i>(Dacii)</i>
 - 🏰 Heritage of the Principality of Wallachia <i>(Țara Românească / Цѣра Рꙋмѫнѣскъ)</i>
