@@ -128,33 +128,33 @@ Hej! Here's a glimpse into my experiences in fabulous Romania, which I visited i
 {{< /spoiler >}}
 
 <b>🎧 Local musicians: </b>
-- 🇷🇴&nbsp; Akcent (band). Genre: romanian popcorn
-- 🇷🇴&nbsp; Mario Fresh (singer). Genre: pop
-- 🇷🇴&nbsp; Giulia Anghelescu (singer). Genre: house
-- 🇷🇴&nbsp; DJ Project (band). Genre: house
-- 🇷🇴&nbsp; Alina Eremia (singer). Genre: pop
-- 🇷🇴&nbsp; Alex Velea (singer). Genre: pop
-- 🇷🇴&nbsp; Ștefan Costea (rapper). Genre: trap
-- 🇷🇴&nbsp; Tzancă Uraganu (singer). Genre: manele
-- 🇷🇴&nbsp; Ionuț Cercel (singer). Genre: manele
+- 🇷🇴 Akcent (band). Genre: romanian popcorn
+- 🇷🇴 Mario Fresh (singer). Genre: pop
+- 🇷🇴 Giulia Anghelescu (singer). Genre: house
+- 🇷🇴 DJ Project (band). Genre: house
+- 🇷🇴 Alina Eremia (singer). Genre: pop
+- 🇷🇴 Alex Velea (singer). Genre: pop
+- 🇷🇴 Ștefan Costea (rapper). Genre: trap
+- 🇷🇴 Tzancă Uraganu (singer). Genre: manele
+- 🇷🇴 Ionuț Cercel (singer). Genre: manele
 - #️⃣ Romica Puceanu (singer). Genre: lăutărească
 - #️⃣ Nicolae Guță (singer). Genre: manele
 - *️⃣ 4S Street (band). Genre: pop rock
 - ⏏️ Jürgen aus Siebenbürgen (singer). Genre: folk
-- 🌐&nbsp; Holy Molly (singer). Genre: pop
-- 🌐&nbsp; Morandi (duo). Genre: eurodance
-- 🌐&nbsp; INNA (singer). Genre: romanian popcorn
-- 🌐&nbsp; Edward Maya (DJ). Genre: eurodance
-- 🌐&nbsp; Minelli (singer). Genre: pop
-- 🌐&nbsp; Alexandra Stan (singer). Genre: popcorn
-- 🌐&nbsp; Alis Shuka (singer). Genre: pop
-- 🌐&nbsp; Petre Inspirescu (DJ). Genre: rominimal
-- 🌐&nbsp; Alexandra Căpitănescu (singer). Genre: alt-rock
+- 🌐 Holy Molly (singer). Genre: pop
+- 🌐 Morandi (duo). Genre: eurodance
+- 🌐 INNA (singer). Genre: romanian popcorn
+- 🌐 Edward Maya (DJ). Genre: eurodance
+- 🌐 Minelli (singer). Genre: pop
+- 🌐 Alexandra Stan (singer). Genre: popcorn
+- 🌐 Alis Shuka (singer). Genre: pop
+- 🌐 Petre Inspirescu (DJ). Genre: rominimal
+- 🌐 Alexandra Căpitănescu (singer). Genre: alt-rock
 
 <b>🎚️ Contribution to Electronic Music: </b>
-- 🇷🇴&nbsp; Modern Manele (Ethnotronica). Originated: early 1990s
-- 🇷🇴&nbsp; Romanian Popcorn. Originated: late 2000s
-- 🌐&nbsp; Rominimal. Originated: early 2000s
+- 🇷🇴 Modern Manele (Ethnotronica). Originated: early 1990s
+- 🇷🇴 Romanian Popcorn. Originated: late 2000s
+- 🌐 Rominimal. Originated: early 2000s
 
 
 <b>🍽️ Local food & drinks: </b>

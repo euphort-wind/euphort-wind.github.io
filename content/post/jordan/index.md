@@ -81,14 +81,14 @@ Hej! Here's a glimpse into my experiences in ancient Jordan, which I visited in 
 {{< /spoiler >}}
 
 <b>🎧 Local musicians: </b>
-- 🇯🇴 &nbsp;47Soul (band). Genre: shamstep
-- 🇯🇴 &nbsp;Aziz Maraka (singer). Genre: pop
-- 🇯🇴 &nbsp;Diana Karazon (singer). Genre: pop
+- 🇯🇴 47Soul (band). Genre: shamstep
+- 🇯🇴 Aziz Maraka (singer). Genre: pop
+- 🇯🇴 Diana Karazon (singer). Genre: pop
 - 🚹 Omar Al-Abdallat (singer). Genre: folk-pop
-- 🌐 &nbsp;Ayah Marar (singer). Genre: drum'n'bass
+- 🌐 Ayah Marar (singer). Genre: drum'n'bass
 
 <b>🎚️ Contribution to Electronic Music: </b>
-- 🇯🇴 &nbsp;Shamstep. Originated: mid-2010s
+- 🇯🇴 Shamstep. Originated: mid-2010s
 
 
 <b>🍽️ Local food & drinks: </b>

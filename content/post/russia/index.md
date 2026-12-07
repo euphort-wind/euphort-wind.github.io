@@ -303,28 +303,28 @@ Hej! Below are some notes on what I tasted, saw, and listened to in Russia.
 
   
 <b>🎧 Local musicians:</b>
-- 🇺🇳 &nbsp;Valery Meladze (singer). Genre: pop
-- 🇺🇳 &nbsp;Zemfira (singer). Genre: indie rock
-- 🇺🇳 &nbsp;Viktor Tsoi (singer). Genre: post punk
-- 🇺🇳 &nbsp;Pavel Smeyan (singer). Genre: rock opera
-- 🇺🇳 &nbsp;Alla Pugacheva (singer). Genre: pop
-- 🇺🇳 &nbsp;Жин-Жин (singer). Genre: house
-- 🇺🇳 &nbsp;Kris Kelmi (singer). Genre: rock
+- 🇺🇳 Valery Meladze (singer). Genre: pop
+- 🇺🇳 Zemfira (singer). Genre: indie rock
+- 🇺🇳 Viktor Tsoi (singer). Genre: post punk
+- 🇺🇳 Pavel Smeyan (singer). Genre: rock opera
+- 🇺🇳 Alla Pugacheva (singer). Genre: pop
+- 🇺🇳 Жин-Жин (singer). Genre: house
+- 🇺🇳 Kris Kelmi (singer). Genre: rock
 - ▶️ Ilgiz Abdurakhmanov (singer). Genre: pop
 - 🏧 Natu Sozaeva (singer). Genre: folk-pop
 - 🅿️ Jrpjej (band). Genre: folk-rock
 - 🈳 Ragon Bal (band). Genre: post-folk 
-- 🌐 &nbsp;Dvrst (DJ). Genre: drift phonk
-- 🌐 &nbsp;Øneheart (DJ). Genre: ambient
-- 🌐 &nbsp;Arty (DJ). Genre: progressive house
-- 🌐 &nbsp;Serge Devant (DJ). Genre: melodic house
-- 🌐 &nbsp;Natalie Gioia (singer). Genre: trance
-- 🌐 &nbsp;Russian Village Boys (band). Genre: hardbass
+- 🌐 Dvrst (DJ). Genre: drift phonk
+- 🌐 Øneheart (DJ). Genre: ambient
+- 🌐 Arty (DJ). Genre: progressive house
+- 🌐 Serge Devant (DJ). Genre: melodic house
+- 🌐 Natalie Gioia (singer). Genre: trance
+- 🌐 Russian Village Boys (band). Genre: hardbass
 
 <b>🎚️ Contribution to Electronic Music: </b>
-- 🇺🇳 &nbsp;Hardbass. Originated: late 1990s
-- 🇺🇳 &nbsp;Sovietwave. Originated: early 2010s
-- 🌐 &nbsp;Drift Phonk. Originated: late 2010s
+- 🇺🇳 Hardbass. Originated: late 1990s
+- 🇺🇳 Sovietwave. Originated: early 2010s
+- 🌐 Drift Phonk. Originated: late 2010s
 
 
 <b>🍽️ Local food & drinks: </b>

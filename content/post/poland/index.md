@@ -141,32 +141,32 @@ Hej! Here's a glimpse into my experiences in incredible Poland, which I visited 
 
 
 <b>🎧 Local musicians: </b>
-- 🇵🇱 &nbsp;Brodka (singer). Genre: pop
-- 🇵🇱 &nbsp;Jula (singer). Genre: pop
-- 🇵🇱 &nbsp;Myslovitz (band). Genre: rock
-- 🇵🇱 &nbsp;Natalia Przybysz (singer). Genre: R&B
-- 🇵🇱 &nbsp;LemON (band). Genre: rock
-- 🇵🇱 &nbsp;Oskar Cyms (singer). Genre: pop
-- 🇵🇱 &nbsp;Justyna Steczkowska (singer). Genre: pop
-- 🇵🇱 &nbsp;IGO (singer). Genre: pop
-- 🇵🇱 &nbsp;Patrick the Pan (singer). Genre: indie pop
-- 🇵🇱 &nbsp;Zenek Martyniuk (singer). Genre: disco polo
-- 🇵🇱 &nbsp;SKOLIM (singer). Genre: disco polo
-- 🇵🇱 &nbsp;WIXAPOL S.A. (DJ band). Genre: wixa
+- 🇵🇱 Brodka (singer). Genre: pop
+- 🇵🇱 Jula (singer). Genre: pop
+- 🇵🇱 Myslovitz (band). Genre: rock
+- 🇵🇱 Natalia Przybysz (singer). Genre: R&B
+- 🇵🇱 LemON (band). Genre: rock
+- 🇵🇱 Oskar Cyms (singer). Genre: pop
+- 🇵🇱 Justyna Steczkowska (singer). Genre: pop
+- 🇵🇱 IGO (singer). Genre: pop
+- 🇵🇱 Patrick the Pan (singer). Genre: indie pop
+- 🇵🇱 Zenek Martyniuk (singer). Genre: disco polo
+- 🇵🇱 SKOLIM (singer). Genre: disco polo
+- 🇵🇱 WIXAPOL S.A. (DJ band). Genre: wixa
 - 9️⃣ Weronika Korthals (singer). Genre: pop rock
 - 9️⃣ Natalia Szroeder (singer). Genre: pop
 - 9️⃣ The Damrockers (band). Genre: folk-rock
 - 🔟 Frele (band). Genre: pop rock
 - 🔟 Krzikopa (band). Genre: folk
 - 🔢 Zakopower (band). Genre: folk-pop
-- 🌐 &nbsp;C-Bool (DJ). Genre: house
-- 🌐 &nbsp;Tom Swoon (DJ). Genre: progressive house
-- 🌐 &nbsp;Alicja (singer). Genre: pop
+- 🌐 C-Bool (DJ). Genre: house
+- 🌐 Tom Swoon (DJ). Genre: progressive house
+- 🌐 Alicja (singer). Genre: pop
 
 
 <b>🎚️ Contribution to Electronic Music:</b>
-- 🇵🇱 &nbsp;Disco Polo. Originated: late 1980s
-- 🇵🇱 &nbsp;Wixa Music. Originated: early 2000s
+- 🇵🇱 Disco Polo. Originated: late 1980s
+- 🇵🇱 Wixa Music. Originated: early 2000s
 
 
 <b>🍽️ Local food & drinks: </b>

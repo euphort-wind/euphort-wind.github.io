@@ -96,15 +96,15 @@ Hej! Here's a glimpse into my experiences in magnificent Latvia, which I visited
 {{< /spoiler >}}
 
 <b>🎧 Local musicians: </b>
-- 🇱🇻 &nbsp;Antra Stafecka (singer). Genre: pop
-- 🇱🇻 &nbsp;Jumprava (band). Genre: pop
-- 🇱🇻 &nbsp;Otra Puse (band). Genre: pop
-- 🇱🇻 &nbsp;Tumsa (band). Genre: rock
-- 🇱🇻 &nbsp;Atvara (singer). Genre: pop
-- 🇱🇻 &nbsp;Tautumeitas (band). Genre: folk-pop
+- 🇱🇻 Antra Stafecka (singer). Genre: pop
+- 🇱🇻 Jumprava (band). Genre: pop
+- 🇱🇻 Otra Puse (band). Genre: pop
+- 🇱🇻 Tumsa (band). Genre: rock
+- 🇱🇻 Atvara (singer). Genre: pop
+- 🇱🇻 Tautumeitas (band). Genre: folk-pop
 - 1️⃣ Līvlist (ensemble). Genre: folk
-- 🌐 &nbsp;Brainstorm (band). Genre: pop 
-- 🌐 &nbsp;Laima Vaikule (singer). Genre: pop 
+- 🌐 Brainstorm (band). Genre: pop 
+- 🌐 Laima Vaikule (singer). Genre: pop 
 
 
 <b>🍽️ Local food & drinks: </b>
