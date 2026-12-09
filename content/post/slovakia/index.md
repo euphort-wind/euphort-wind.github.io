@@ -106,14 +106,14 @@ Hej! Here's a glimpse into my experiences in enchanting Slovakia, which I visite
 
 
 <b>🎧 Local musicians: </b>
-- 🇸🇰 &nbsp;Sara Rikas (singer). Genre: R&B
-- 🇸🇰 &nbsp;Zuzana Smatanová (singer). Genre: pop
-- 🇸🇰 &nbsp;Katarína Máliková (singer). Genre: pop
-- 🇸🇰 &nbsp;Separ (singer). Genre: hip-hop
-- 🇸🇰 &nbsp;Sima (singer). Genre: pop
+- 🇸🇰 Sara Rikas (singer). Genre: R&B
+- 🇸🇰 Zuzana Smatanová (singer). Genre: pop
+- 🇸🇰 Katarína Máliková (singer). Genre: pop
+- 🇸🇰 Separ (singer). Genre: hip-hop
+- 🇸🇰 Sima (singer). Genre: pop
 - 🛅 Štefan Štec (singer). Genre: folk
-- 🌐 &nbsp;Nifra (DJ). Genre: progressive trance
-- 🌐 &nbsp;Adéla (singer). Genre: pop
+- 🌐 Nifra (DJ). Genre: progressive trance
+- 🌐 Adéla (singer). Genre: pop
 
 <b>🍽️ Local food & drinks: </b>
 - 🥗 Liptauer <i>(Liptauer)</i> 
