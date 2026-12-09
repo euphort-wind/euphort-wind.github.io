@@ -68,7 +68,7 @@ Hej! Here's a glimpse into my experiences in elegant Austria, which I visited in
     - Prater Park <i>(Prater)</i>
     - Peterskirche <i>(Peterskirche)</i>
     - Café Sacher <i>(Café Sacher)</i>
-    - Museum Quarter <i>(MuseumsQuartier)</i>
+    - Museums Quarter <i>(MuseumsQuartier)</i>
     - Plague Column <i>(Wiener Pestsäule)</i>
     - Kärntner Street <i>(Kärntner Straße)</i>
     - Vienna City Hall <i>(Wiener Rathaus)</i>
@@ -81,8 +81,8 @@ Hej! Here's a glimpse into my experiences in elegant Austria, which I visited in
     - Austrian National Library <i>(Österreichische Nationalbibliothek)</i>
 2. Baden bei Wien
     - Kurpark <i>(Kurpark)</i>
-    - Rathaus Baden <i>(Rathaus)</i>
     - Josefsplatz <i>(Josefsplatz)</i>
+    - Baden Town Hall <i>(Rathaus)</i>
     - Casino Baden <i>(Casino Baden)</i>
     - Rollettmuseum <i>(Rollettmuseum)</i>
     - Beethoven-Haus <i>(Beethoven-Haus)</i>
@@ -122,7 +122,7 @@ Hej! Here's a glimpse into my experiences in elegant Austria, which I visited in
 - 🥘 Käsekrainer <i>(Käsekrainer)</i>
 - 🥘 Austrian Knödels <i>(Knödel)</i>
   - 🥘 Käseknödel <i>(Käseknödel)</i>
-  - 🥘 Pilzeknödel <i>(Pilzeknödel)</i>
+  - 🥘 Pilzknödel <i>(Pilzknödel)</i>
   - 🥘 Spinatknödel <i>(Spinatknödel)</i>
   - 🥘 Speckknödel <i>(Speckknödel)</i>
   - 🍰 Germknödel <i>(Germknödel)</i>
@@ -132,7 +132,7 @@ Hej! Here's a glimpse into my experiences in elegant Austria, which I visited in
 - 🍰 Kaiserschmarrn <i>(Kaiserschmarrn)</i>
 - 🍰 Linzertorte <i>(Linzertorte)</i>
 - 🍰 Mohr im Hemd <i>(Mohr im Hemd)</i>
-- 🍰 Neapolitan Wafer <i>(Neapolitaner Schnitten)</i>
+- 🍰 Neapolitan Wafers <i>(Neapolitanerschnitten)</i>
 - 🍰 Punschkrapfen <i>(Punschkrapfen)</i>
 - 🧀 Alpkäse <i>(Alpkäse)</i>
 - 🧀 Vorarlberger Bergkäse <i>(Vorarlberger Bergkäse)</i>
@@ -141,7 +141,7 @@ Hej! Here's a glimpse into my experiences in elegant Austria, which I visited in
 - 🍶 Austrian Herbal Soda <i>(Brand: "Almdudler")</i>
 - 🍶 Austrian Schnapps <i>(Brand: "Prinz Hafele Williams Brand")</i>
 - 🍶 Austrian White Wine <i>(Brand: "Leth Grüner Veltliner")</i>
-</br>
+<br>
 <u>Vienna - Regional Special:</u> 
 - 🥙 Trześniewski Sandwich <i>(Trześniewski Brötchen)</i>
 - 🍲 Wiener Rindsuppe <i>(Rindsuppe)</i>
@@ -164,7 +164,7 @@ Hej! Here's a glimpse into my experiences in elegant Austria, which I visited in
 - 🫓 Kaiser Roll <i>(Kaisersemmel)</i>
 - 🍶 Melange Coffee Drink <i>(Wiener Melange)</i>
 - 🍶 Einspänner Coffee Drink <i>(Einspänner)</i>
-</br>
+<br>
 <u>Lower Austria - Regional Special:</u> 
 - 🍰 Mohnnudeln <i>(Mohnnudeln)</i>
 - 🍰 Mohnzelten <i>(Mohnzelten)</i>
@@ -172,7 +172,7 @@ Hej! Here's a glimpse into my experiences in elegant Austria, which I visited in
 
 
 <b>🎬 Local movies:</b>
-- 🕰️ Maximilian <i>(Maximilian)</i>. Year: 2017. Genre: history / drama
+- 🕰️ Maximilian <i>(Maximilian)</i>. Year: 2017. Genre: history / drama (series)
 - 🥲 A Whole Life <i>(Ein Ganzes Leben)</i>. Year: 2023. Genre: drama / history
 - 🥲 The Piano Teacher <i>(Die Klavierspielerin)</i>. Year: 2001. Genre: drama
 - 🕵️ Vienna Blood <i>(Vienna Blood)</i>. Year: 2019. Genre: thriller / history (series)
@@ -180,7 +180,7 @@ Hej! Here's a glimpse into my experiences in elegant Austria, which I visited in
 
 
 <b>🪔 Authentic features:</b>
-- 🐦‍🔥 Austrian Folklore <i>(Österreichische Volkskunde)</i>
+- 🐦‍🔥 Austrian Folklore <i>(Österreichische Volkskultur)</i>
 - 🏘️ Heurigen <i>(Heurigen)</i>
 - 🏘️ Vierkanthofs <i>(Vierkanthöfe)</i> 
 - 🛠️ Ferlach Gunsmithing <i>(Ferlacher Büchsenmacherkunst)</i> 
@@ -201,19 +201,19 @@ Hej! Here's a glimpse into my experiences in elegant Austria, which I visited in
   - 👘 Garb: Goldhaube and Austrian Schaube <i>(Goldhaube und Österreichische Schaube)</i> 
 - 🏰 Heritage of the Austrian Empire <i>(Kaisertum Österreich)</i>
 - 🏰 Heritage of the Austro-Hungarian Empire <i>(Österreichisch-Ungarische Monarchie / Osztrák–Magyar Monarchia)</i>
-</br>
+<br>
 <u>Vienna - Regional Special:</u> 
 - 🦉 Concept: Wiener Schmäh <i>(Wiener Schmäh)</i>
 - 🏘️ Würstelstands <i>(Würstelstände)</i>
 - 🏛️ Vienna Secession Architecture <i>(Architektur der Wiener Secession)</i>
-- 🛠️ Augarten Porcelain Manufacturing <i>(Porzellanmanufaktur Augarten)</i> 
+- 🛠️ Augarten Porcelain Manufacturing <i>(Augartener Porzellanherstellung)</i> 
 - 🎨 Viennese Secessionist Painting <i>(Malerei der Wiener Secession)</i>
 - 🎨 Viennese Actionist Painting <i>(Malerei des Wiener Aktionismus)</i>
-- 🎨 Fantastic Realist Painting <i>(Malerei des Phantastische Realismus)</i>
+- 🎨 Fantastic Realist Painting <i>(Malerei des Phantastischen Realismus)</i>
 - 💃 Viennese Waltz <i>(Wiener Walzer)</i>
 - 🎙️ Wienerlied Songs <i>(Wienerlied)</i>
 - 🎙️ Schrammel Music <i>(Schrammelmusik)</i>
-- 🪕 Musical Instrument: Vienna Horn <i>(Wiener Horn)</i></br>
+- 🪕 Musical Instrument: Vienna Horn <i>(Wiener Horn)</i><br>
 <u>Lower Austria - Regional Special:</u> 
 - 🎑 Fasslrutschen Ritual <i>(Fasslrutschen)</i> 
 
@@ -221,12 +221,12 @@ Hej! Here's a glimpse into my experiences in elegant Austria, which I visited in
 <b>🎊 Authentic holidays & celebrations:</b>
 - 🗽 National Day of Austria <i>(Nationalfeiertag)</i>. Month: October
 - 🎪 Ausseer Fasching <i>(Ausseer Fasching)</i>. Month: February or March
-</br>
+<br>
 <u>Vienna - Regional Special:</u> 
 - 💃 Vienna Opera Ball <i>(Wiener Opernball)</i>. Month: February or March
-- 🎸 Vienna Festival <i>(Wiener Festwochen)</i>. Month: May to June
+- 🎸 Vienna Festival Weeks <i>(Wiener Festwochen)</i>. Month: May to June
 - 🏃🏻 Vienna Wine Hiking Day <i>(Wiener Weinwandertag)</i>. Month: September 
-</br>
+<br>
 <u>Lower Austria - Regional Special:</u>
 - 🎸 Baden in White Festival <i>(Baden in Weiß)</i>. Month: June or July
 - 🫕 Alles Marille Festival <i>(Alles Marille!)</i>. Month: July
@@ -236,7 +236,7 @@ Hej! Here's a glimpse into my experiences in elegant Austria, which I visited in
 - <b>Edelweiss <i>(Edelweiß)</i></b> 
 
 
-<b>🦉 Local wisdom:</b> "Be that as it may, if the cow dies, the hay remains." / <i>"Sei es doch wie es sei, stirbt die Kuh, bleibt das Heu."</i> — Austrian proverb
+<b>🦉 Local wisdom:</b> "Be that as it may, if the cow dies, the hay remains." / <i>"Sei es doch, wie es sei, stirbt die Kuh, bleibt das Heu."</i> — Austrian proverb
 
 
 <b>👨‍🎓 The oldest university:</b> The University of Vienna <i>(Universität Wien)</i>, Vienna, est. 1365.  
