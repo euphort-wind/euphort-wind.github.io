@@ -235,7 +235,7 @@ Hej! Below are some notes on what I tasted, saw, and listened to in Russia.
     - Assumption Monastery Vtoroafonsky Beshtaugorsky <i>(Успенский Второафонский Монастырь)</i> 
 20. Nalchik
     - Narzan Valley <i>(Долина Нарзанов)</i>
-    - Green Theater <i>(Зелёный Театр)</i>
+    - Green Theatre <i>(Зелёный Театр)</i>
     - Kurortnoye Lake <i>(Курортное Озеро)</i>
     - Medovy Waterfalls <i>(Медовые Водопады)</i>
     - Atazhukinsky Garden <i>(Атажукинский Сад)</i>
@@ -349,11 +349,12 @@ Hej! Below are some notes on what I tasted, saw, and listened to in Russia.
 - 🍰 Pryanik <i>(Пряник)</i> 
 - 🍰 Medovik <i>(Медовик)</i>
 - 🫓 Borodinsky Bread <i>(Бородинский Хлеб)</i>
-- 🍶 Baked Milk <i>(Топлёное Молоко)</i> 
+- 🍶 Baked Milk <i>(Топлёное Молоко)</i>
+- 🍶 Baikal Herbal Soda <i>(Brand: "Chernogolovka")</i> 
 - 🍶 Russian Draft Wheat Beer <i>(Brand: "Sladovar")</i> 
 - 🍶 Russian Vodka <i>(Brands: "Derevenka", "Tsarskaya")</i></br>
 <u>Moscow-City - Regional Special:</u>
-- 🍶 Raf Coffee <i>(Раф-Кофе)</i>
+- 🍶 Raf Coffee Drink <i>(Раф-Кофе)</i>
 - 🥗 Stolychny Salad <i>(Салат Столичный)</i></br>
 <u>Bashkortostan - Regional Special:</u> 
 - ▶️🥙 Peremech <i>(Беляш / Бәрәмес)</i>

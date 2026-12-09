@@ -77,7 +77,7 @@ Hej! Here's a glimpse into my experiences in elegant Luxembourg, which I visited
     - Chemin de la Corniche <i>(Chemin de la Corniche)</i>
 2. Mersch
     - Mersch Castle <i>(Schlass Miersch)</i>
-    - Mierscher Theater <i>(Mierscher Theater)</i>
+    - Mierscher Theatre <i>(Mierscher Theater)</i>
     - Church of Saint Michael in Mersch <i>(Église de Mersch)</i>
     - Roman Villa in Mersch <i>(Réimesch Villa zu Miersch)</i>
     - Mersch Municipal Park <i>(Gemengepark zu Miersch)</i>
@@ -120,7 +120,7 @@ Hej! Here's a glimpse into my experiences in elegant Luxembourg, which I visited
 - 🛠️ Villeroy & Boch Porcelain Manufacturing <i>(Faïencerie de Septfontaines)</i>
 - 🃏 Konter a Matt Card Game <i>(Konter a Matt)</i>
 - 🎑 Hämmelsmarsch Ritual <i>(Hämmelsmarsch)</i>
-- 🎑 Echternach Procession Ritual <i>(D'Iechternacher Sprangpressessioun)</i>
+- 🎑 Echternach Hopping Procession Ritual <i>(D'Iechternacher Sprangpressessioun)
 - 🎙️ Haupeschbléiser Horn Playing <i>(Haupeschbléiser)</i>
 - 🏰 Heritage of the County of Luxembourg <i>(Grofschaft Lëtzebuerg / Grafschaft Luxemburg)</i>
 - 🏰 Heritage of the Duchy of Luxembourg <i>(Herzogtum Lëtzebuerg / Herzogtum Luxemburg)</i>
@@ -131,7 +131,7 @@ Hej! Here's a glimpse into my experiences in elegant Luxembourg, which I visited
 - 🎪 Émaischen <i>(Éimaischen)</i>. Month: March or April
 - 🫕 Bretzelsonndeg <i>(Bretzelsonndeg)</i>. Month: March
 - 🎪 Liichtmëssdag <i>(Liichtmëssdag)</i>. Month: February
-- 🗽 National Day <i>(Groussherzogsgebuertsdag)</i>. Month: June
+- 🗽 National Day <i>(Groussherzogsgebuertsdag)</i>. Month: June</i>
 <br>
 <u>Luxembourg-City - Regional Special:</u> 
 - 🎪 Schueberfouer <i>(Schueberfouer)</i>. Month: August to September

@@ -163,7 +163,7 @@ Hej! Here's a glimpse into my experiences in picturesque Hungary, which I visite
 - 🏘️ Hungarian Thermal Baths <i>(Magyar Gyógyfürdők)</i>
 - 🏘️ Csárda Road Taverns <i>(Csárdák)</i>
 - 🏛️ Lechner-Style Architecture <i>(Lechner-Stílusú Építészet)</i>
-- 🛠️ Zsolnay Porcelain Production <i>(Zsolnay Porcelánmanufaktúra)</i>
+- 🛠️ Zsolnay Porcelain Manufacturing <i>(Zsolnay Porcelánmanufaktúra)</i>
 - 🎨 Halas Lace <i>(Halasi Csipke)</i>
 - 🎨 Kalocsa Embroidery <i>(Kalocsai Hímzés)</i>
 - 🃏 Ulti Card Game <i>(Rablóulti)</i>
@@ -200,7 +200,7 @@ Hej! Here's a glimpse into my experiences in picturesque Hungary, which I visite
 <u>Central Transdanubia - Regional Special:</u> 
 - 🎸 VeszprémFest <i>(VeszprémFest)</i>. Month: June to July
 - 🎪 Royal Days Festival <i>(Királyi Napok)</i>. Month: August
-- 🏃🏻 Belle of the Anna-Ball <i>(Anna-Bál)</i>. Month: July
+- 💃 Belle of the Anna-Ball <i>(Anna-Bál)</i>. Month: July
 
 
 

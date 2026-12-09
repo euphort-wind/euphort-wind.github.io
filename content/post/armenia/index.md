@@ -276,7 +276,7 @@ Hej! Here's a glimpse into my experiences in welcoming Armenia, which I visited 
 <u>Yerevan - Regional Special:</u>  
 - 🫕 Yerevan Wine Days <i>(Երևանի Գինու Օրեր)</i>. Month: June
 - 🎸 Yerevan Music Night <i>(Երևանի Երաժշտական Գիշեր)</i>. Month: September
-- 🎸 Gutan Traditional Song and Dance Festival <i>(Գութան)</i>. Month: September<br>
+- 💃 Gutan Traditional Song and Dance Festival <i>(Գութան)</i>. Month: September<br>
 <u>Ararat - Regional Special:</u>  
 - 🫕 Dolma Festival <i>(Դոլմայի Փառատոն)</i>. Month: May<br>
 <u>Vayots Dzor - Regional Special:</u>  

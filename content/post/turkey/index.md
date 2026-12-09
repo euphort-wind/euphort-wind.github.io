@@ -12,7 +12,7 @@ gallery_item:
     caption: Kemer
   - album: turkey
     image: 2pamukkale.jpg
-    caption: Hierapolis ancient theater
+    caption: Hierapolis Ancient Theatre
   - album: turkey
     image: 2mus.jpg
     caption: Antalya  

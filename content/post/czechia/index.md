@@ -71,7 +71,7 @@ Hej! Here's a glimpse into my experiences in legendary Czech Republic, which I v
     - Celetná Street <i>(Celetná)</i>
     - Vyšehrad Fortress <i>(Vyšehrad)</i>
     - National Museum <i>(Národní Muzeum)</i>
-    - National Theater <i>(Národní Divadlo)</i>
+    - National Theatre <i>(Národní Divadlo)</i>
     - Old Town Square <i>(Staroměstské Náměstí)</i>
     - St. Vitus Cathedral <i>(Svatovítská Katedrála)</i>
     - Prague Astronomical Clock <i>(Pražský Orloj)</i>
@@ -146,6 +146,7 @@ Hej! Here's a glimpse into my experiences in legendary Czech Republic, which I v
 - 🧀 Hermelín Cheese <i>(Hermelín)</i>
 - 🥫 Czech Dill Sauce (Koprová Omáčka) 
 - 🍶 Czech Herbal Bitter <i>(Brand: "Becherovka")</i>
+- 🍶 Czech Herbal Soda <i>(Brand: "Kofola")</i>
 - 🍶 Czech Lager Beer <i>(Brands: "Pilsner Urquell", "Staropramen", "Gambrinus")</i>
 </br>
 <u>Prague-Capital - Regional Special:</u> 
@@ -197,7 +198,7 @@ Hej! Here's a glimpse into my experiences in legendary Czech Republic, which I v
 - 🏰 Heritage of the Kingdom of Bohemia <i>(České Království / Königreich Böhmen)</i>
 - 🏰 Heritage of Czechoslovakia <i>(Československo)</i></br>
 <u>Prague-Capital - Regional Special:</u> 
-- 🎭 Black Light Theater <i>(Černé Divadlo)</i></br>
+- 🎭 Black Light Theatre <i>(Černé Divadlo)</i></br>
 <u>Central Bohemia - Regional Special:</u> 
 - 🛠️ Bohemian Glassware Production <i>(Výroba Českého Skla)</i></br>
 <u>South Moravia - Regional Special:</u> 

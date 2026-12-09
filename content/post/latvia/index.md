@@ -159,7 +159,7 @@ Hej! Here's a glimpse into my experiences in magnificent Latvia, which I visited
 - 🎪 Mārtiņi <i>(Mārtiņdiena)</i>. Month: November
 - 🎪 Meteņi <i>(Meteņdiena)</i>. Month: February or March
 - 🗽 Independence Day of Latvia <i>(Latvijas Republikas Proklamēšanas Diena)</i>. Month: November
-- 🎸 Latvian Song and Dance Festival <i>(Vispārējie Latviešu Dziesmu un Deju Svētki)</i>. Month: June to July<br>
+- 💃 Latvian Song and Dance Festival <i>(Vispārējie Latviešu Dziesmu un Deju Svētki)</i>. Month: June to July<br>
 <u>Kurzeme - Regional Special:</u> 
 - 1️⃣ Livonian Heritage Day <i>(Lībiešu Mantojuma Diena / Līvõd Pierāndõks Pǟva)</i>. Month: March 
 

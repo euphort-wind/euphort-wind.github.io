@@ -255,7 +255,7 @@ Hej! Here's a glimpse into my experiences in incredible Poland, which I visited 
 - 🧝 Legacy of Ancient Masovians <i>(Mazowszanie)</i>
 - 🏰 Heritage of the Duchy of Poland <i>(Państwo Gnieźnieńskie / Civitas Schinesghe)</i>
 - 🏰 Heritage of the Kingdom of Poland <i>(Królestwo Polskie / Regnum Poloniae)</i> 
-- 🏰 Heritage of the Polish–Lithuanian Commonwealth <i>(Rzeczpospolita / Regnum Poloniae Magnusque Ducatus Lithuaniae)</i>
+- 🏰 Heritage of the Polish-Lithuanian Commonwealth <i>(Rzeczpospolita / Regnum Poloniae Magnusque Ducatus Lithuaniae)</i>
   - 🦉 Concept: Sarmatism <i>(Sarmatyzm)</i>
   - 🦉 Concept: Golden Liberty <i>(Złota Wolność)</i>
   - 🕯️ Frankism <i>(Frankizm)</i>
@@ -297,7 +297,7 @@ Hej! Here's a glimpse into my experiences in incredible Poland, which I visited 
 - 👘 Garb: Krakuska Hat <i>(Czapka Krakowska)</i>
 - 🔢 Culture of Gorals <i>(Górale / Górole)</i>
   - 🔢🏺 Goral Shepherd’s Axes <i>(Ciupagi)</i>
-  - 🔢🏛️ Zakopane Architecture <i>(Styl Zakopiański)</i>
+  - 🔢🏛️ Zakopane-Style Architecture <i>(Styl Zakopiański)</i>
   - 🔢🎨 Parzenica Embroidery <i>(Parzenica)</i>
   - 🔢💃 Góralski Dance <i>(Taniec Góralski)</i>
   - 🔢👘 Garb: Goral Hat <i>(Kapelusz Góralski)</i>

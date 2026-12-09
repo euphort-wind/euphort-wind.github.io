@@ -113,7 +113,7 @@ Hej! Here's a glimpse into my experiences in magical Italy, which I visited in 2
 6. Catania
     - Mount Etna <i>(Etna)</i>
     - Cathedral Square <i>(Piazza del Duomo)</i>
-    - Massimo Bellini Theater <i>(Teatro Massimo Bellini)</i>
+    - Massimo Bellini Theatre <i>(Teatro Massimo Bellini)</i>
     - Roman Amphitheatre of Catania <i>(Anfiteatro Romano di Catania)</i>
     - Bellini Gardens <i>(Giardino Bellini)</i>
     - Biscari Palace <i>(Palazzo Paternò Castello di Biscari)</i>
@@ -392,6 +392,7 @@ Hej! Here's a glimpse into my experiences in magical Italy, which I visited in 2
   - 🏓 Harpastum Game <i>(Harpastum)</i> 
   - 🏓 Trigon Game <i>(Trigon)</i>
   - 🎑 Argei Ritual <i>(Argei)</i>
+  - 🎑 Roman Bathing Ritual <i>(Ritus Balneandi Romanus)</i>
   - 🪕 Musical Instrument: Cornu <i>(Cornu)</i>
   - 👘 Garb: Toga & Palla <i>(Toga e Palla)</i> 
 - 🏰 Heritage of the Roman Empire <i>(Impero Romano / Imperium Romanum)</i>

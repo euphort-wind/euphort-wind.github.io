@@ -69,7 +69,7 @@ Hej! Here's a glimpse into my experiences in resplendent Georgia, which I visite
     - Narikala Fortress <i>(ნარიყალა)</i>
     - Old Town Tbilisi <i>(ძველი თბილისი)</i>
     - Bridge of Peace <i>(მშვიდობის ხიდი)</i>
-    - Gabriadze Theater <i>(გაბრიაძის თეატრი)</i>
+    - Gabriadze Theatre <i>(გაბრიაძის თეატრი)</i>
     - Public Service Hall <i>(იუსტიციის სახლი)</i>
     - Rustaveli Avenue <i>(რუსთაველის გამზირი)</i>
     - Freedom Square <i>(თავისუფლების მოედანი)</i>
@@ -226,7 +226,7 @@ Hej! Here's a glimpse into my experiences in resplendent Georgia, which I visite
   - 🐦‍🔥 Legend of Amirani <i>(ამირანის ლეგენდა)</i>
   - 👑 Title of Eristavi <i>(ერისთავი)</i>
   - 🏘️ Darbazi Houses <i>(დარბაზი)</i>
-  - 🎭 Berikaoba Theater <i>(ბერიკაობა)</i>
+  - 🎭 Berikaoba Theatre <i>(ბერიკაობა)</i>
 - 🏰 Heritage of the Kingdom of Abkhazia <i>(აფხაზთა სამეფო / Аԥсуа Аҳра)</i>
 - 🏰 Heritage of the Kingdom of the Iberians <i>(ქართველთა სამეფო)</i>
 - 🏰 Heritage of the Kingdom of Georgia <i>(საქართველოს სამეფო)</i>

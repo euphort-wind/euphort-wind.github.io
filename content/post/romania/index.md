@@ -215,7 +215,7 @@ Hej! Here's a glimpse into my experiences in fabulous Romania, which I visited i
 - 🐦‍🔥 Romanian Folklore <i>(Folclorul Românesc)</i>
 - 🚗 Romanian Cars <i>(Brand: "Dacia")</i>
 - 🏘️ Burdeis <i>(Bordeie)</i>
-- 🏛️ Moldavian Style Architecture <i>(Stilul Moldovenesc)</i> 
+- 🏛️ Moldavian-Style Architecture <i>(Stilul Moldovenesc)</i> 
 - 🏛️ Brâncovenesc Architecture <i>(Stilul Brâncovenesc)</i> 
 - 🏛️ Neo-Romanian Architecture <i>(Stilul Neoromânesc)</i>
 - 🛠️ Horezu Pottery <i>(Ceramică de Horezu)</i>

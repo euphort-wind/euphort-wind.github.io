@@ -166,7 +166,6 @@ Hej! Here's a glimpse into my experiences in vibrant Cyprus, which I visited in 
 - 🏰 Heritage of the Kingdom of Cyprus <i>(Βασίλειο της Κύπρου / Royaume de Chypre)</i><br>
 <u>Larnaca - Regional Special:</u> 
 - 🎨 Lefkara Lace <i>(Λευκαρίτικα)</i>
-- 🎑 Saint Lazarus Procession Ritual <i>(Λιτανεία Αγίου Λαζάρου)</i>
 
 
 <b>🎊 Authentic holidays & celebrations:</b>
@@ -179,7 +178,8 @@ Hej! Here's a glimpse into my experiences in vibrant Cyprus, which I visited in 
 <u>Larnaca - Regional Special:</u> 
 - 🎪 Lefkara Festival <i>(Φεστιβάλ Λευκάρων)</i>. Month: August
 - 🫕 Kato Drys Traditional Food Festival <i>(Φεστιβάλ Παραδοσιακών Γεύσεων)</i>. Month: October 
-- 🏃🏻 Kataklysmos Festival <i>(Φεστιβάλ Κατακλυσμού στη Λάρνακα)</i>. Month: June<br>
+- 🏃🏻 Kataklysmos Festival <i>(Φεστιβάλ Κατακλυσμού στη Λάρνακα)</i>. Month: June
+<br>
 <u>Limassol - Regional Special:</u> 
 - 🎪 Limassol Carnival <i>(Καρναβάλι Λεμεσού)</i>. Month: February or March
 - 🏃🏻 Ancient Greek Drama Festival <i>(Φεστιβάλ Αρχαίου Ελληνικού Δράματος)</i>. Month: June to August

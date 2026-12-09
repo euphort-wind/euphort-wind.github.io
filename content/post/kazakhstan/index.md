@@ -16,7 +16,7 @@ gallery_item:
     caption: Khan Shatyr Shopping Mall
   - album: kazakhstan
     image: 3xbook.jpg
-    caption: Drama Theater (Kostanay)
+    caption: Drama Theatre (Kostanay)
   - album: kazakhstan
     image: 4abyl.jpeg
     caption: Kokshetau Town Hall
@@ -79,7 +79,7 @@ Hej! Here's a glimpse into my experiences in astonishing Kazakhstan, which I vis
     - Central Park <i>(Орталық Саябақ)</i>
     - Akimat of Kostanay Region <i>(Қостанай Облысының Әкімдігі)</i>
     - Conquerors of Virgin Land Monument <i>(Тың Игерушілер Монументі)</i>
-    - Drama Theater <i>(Омаров Атындағы Қостанай Облыстық Қазақ Драма Театры)</i>
+    - Drama Theatre <i>(Омаров Атындағы Қостанай Облыстық Қазақ Драма Театры)</i>
     - Youth Boulevard <i>(Жастар Бульвары)</i>
     - Kostanay Plaza <i>(Kostanay Plaza)</i>
     - Monument Locomotive <i>(Паровоз Ескерткіші)</i>

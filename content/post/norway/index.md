@@ -160,7 +160,7 @@ Hej! Here's a glimpse into my experiences in magical Norway, which I visited in 
 - 🧀 Brunost <i>(Brunost)</i>
 - 🫓 Flatbrød <i>(Flatbrød)</i>
 - 🫓 Lefse <i>(Lefse)</i>
-- 🍶 Julebrus <i>(Brand: "Hansa")</i>
+- 🍶 Julebrus Soda <i>(Brand: "Hansa")</i>
 - 🍶 Norwegian Akevitt <i>(Brands: "Løiten", "Linie")</i>
 </br>
 <u>Vestland - Regional Special:</u>

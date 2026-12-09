@@ -384,6 +384,7 @@ Hej! Here's a glimpse into my experiences in prosperous Germany, which I visited
   - 3️⃣🏘️ Bavarian Beer Gardens <i>(Biergarten / Bierkeller)</i>
   - 3️⃣🛠️ Mittenwald Violin Making <i>(Mittenwalder Geigenbau / Mittenwalder Geignbau)</i>
   - 3️⃣🛠️ Nymphenburg Porcelain Manufacturing <i>(Porzellanmanufaktur Nymphenburg / Porzellanmanufaktur Nymphenburg)</i>
+  - 3️⃣🏃🏻 Finger Pulling Tradition <i>(Fingerhakeln / Fingahakln)</i>
   - 3️⃣🃏 Schafkopf Card Game <i>(Schafkopf / Schofkopf)</i>
   - 3️⃣🎨 Lüftlmalerei Mural Art <i>(Lüftlmalerei / Lüftelmalerei)</i>
   - 3️⃣🎑 Aperschnalzen Ritual <i>(Aperschnalzen / Apaschnoizn)</i>

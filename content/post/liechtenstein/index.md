@@ -86,7 +86,7 @@ Hej! Here's a glimpse into my experiences in prosperous Liechtenstein, which I v
     - Triesenberg Town Hall <i>(Rathaus Triesenberg)</i>
     - Walser Saga Trail <i>(Walser Sagenweg)</i>
 4. Schaan
-    - TAK Theater Liechtenstein <i>(TAK Theater)</i> 
+    - TAK Theatre Liechtenstein <i>(TAK Theater)</i> 
     - Fort Schaan <i>(Kleinkastell Schaan)</i>
     - Schaan Cultural Trail <i>(Kulturweg Schaan)</i>
     - Schaan Parish Church <i>(Pfarrkirche St. Laurentius)</i>

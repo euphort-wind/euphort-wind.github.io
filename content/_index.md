@@ -256,6 +256,7 @@ sections:
             </ul>
           <h3>Western Europe</h3>
             <ul>
+              <li><a href="/post/austria/">🇦🇹 Austria</a></li>
               <li><a href="/post/belgium/">🇧🇪 Belgium</a></li>
               <li><a href="/post/france/">🇫🇷 France</a></li>
               <li><a href="/post/germany/">🇩🇪 Germany</a></li>

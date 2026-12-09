@@ -172,8 +172,8 @@ Hej! Here's a glimpse into my experiences in majestic Lithuania, which I visited
 - 🎪 Kaziukas Fair <i>(Kaziuko Mugė)</i>. Month: March
 - 🎪 Joninės <i>(Rãsos)</i>. Month: June
 - 🎪 Užgavėnės Festival <i>(Užgavėnės)</i>. Month: February or March
-- 🗽Statehood Day of Lithuania <i>(Valstybės Diena)</i>. Month: July
-- 🎸Lithuanian Song and Dance Festival <i>(Lietuvių Dainų ir Šokių Šventė)</i>. Month: June or July<br>
+- 🗽 Statehood Day of Lithuania <i>(Valstybės Diena)</i>. Month: July
+- 💃 Lithuanian Song and Dance Festival <i>(Lietuvių Dainų ir Šokių Šventė)</i>. Month: June or July<br>
 <u>Vilnius - Regional Special:</u>
 - 🫕 Vilnius Pink Soup Fest <i>(Vilniaus Šaltibarščių Festivalis)</i>. Month: May
 - 🎪 Vilnius Culture Night <i>(Kultūros Naktis)</i>. Month: June or July<br>

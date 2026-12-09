@@ -65,7 +65,7 @@ Hej! Here's a glimpse into my experiences in ancient Jordan, which I visited in 
     - Siq <i>(<bdi style="direction: rtl;">السيق</bdi>)</i>
     - Al-Khazneh Treasury <i>(<bdi style="direction: rtl;">الخزنة</bdi>)</i>
     - Urn Tombs <i>(<bdi style="direction: rtl;">قبر الجرة</bdi>)</i>
-    - Petra Theater <i>(<bdi style="direction: rtl;">مسرح البتراء</bdi>)</i>
+    - Petra Theatre <i>(<bdi style="direction: rtl;">مسرح البتراء</bdi>)</i>
     - Street of Facades <i>(<bdi style="direction: rtl;">شارع الواجهات</bdi>)</i>
     - Colonnaded Street <i>(<bdi style="direction: rtl;">الشارع المعمد</bdi>)</i>
     - Great Temple <i>(<bdi style="direction: rtl;">المعبد الكبير</bdi>)</i>

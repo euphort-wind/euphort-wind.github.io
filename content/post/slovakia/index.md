@@ -93,7 +93,7 @@ Hej! Here's a glimpse into my experiences in enchanting Slovakia, which I visite
     - Church of St. Jacob <i>(Kostol Sv. Jakuba)</i>
     - Archbishop's Palace <i>(Arcibiskupský Palác)</i>
     - Church of the Holy Trinity <i>(Kostol Sv. Trojice)</i>
-    - Ján Palárik's Theater <i>(Divadlo Jána Palárika)</i>
+    - Ján Palárik's Theatre <i>(Divadlo Jána Palárika)</i>
     - Basilica of St. Nicholas <i>(Bazilika Sv. Mikuláša)</i>
     - St. John the Baptist Cathedral <i>(Katedrála Sv. Jána Krstiteľa)</i>
 4. Zvolen

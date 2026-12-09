@@ -120,7 +120,7 @@ Hej! Here's a glimpse into my experiences in hospitable Malta, which I visited i
 - 🍰 Imqaret <i>(Imqaret)</i>
 - 🍰 Figolla <i>(Figolla)</i>
 - 🧀 Ġbejna Cheese <i>(Ġbejna Friski)</i>
-- 🍶 Maltese Bitterwseet Soda <i>(Brand: "Kinnie")</i>
+- 🍶 Maltese Herbal Soda <i>(Brand: "Kinnie")</i>
 
 
 <b>🎬 Local movies:</b>

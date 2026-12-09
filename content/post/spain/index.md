@@ -237,7 +237,7 @@ Hej! Here's a glimpse into my experiences in resplendent Spain, which I visited 
 - 🏃🏻 Spanish Bullfighting Tradition <i>(Corrida de Toros)</i>
 - 🎑 Siesta Ritual <i>(Siesta)</i>
 - 🎑 Sobremesa Ritual <i>(Sobremesa)</i>
-- 🎭 Zarzuela Theater <i>(Zarzuela)</i>
+- 🎭 Zarzuela Theatre <i>(Zarzuela)</i>
 - 🪕 Musical Instrument: Castanets <i>(Castañuelas)</i> 
 - 👘 Garb: Mantilla & Traje de Luces <i>(Mantilla y Traje de Luces)</i>
 - 🧝 Legacy of Iberians <i>(Íberos)</i>

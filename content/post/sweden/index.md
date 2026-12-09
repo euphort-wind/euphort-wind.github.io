@@ -122,7 +122,7 @@ Hej! I’m sharing a glimpse into my life in charming Sweden. I have been living
     - Kulturmagasinet <i>(Kulturmagasinet)</i>
     - Sundsvall City Hall <i>(Sundsvalls Stadshus)</i>
     - Hotel Knaust <i>(Elite Hotel Knaust)</i>
-    - Sundsvall Theater <i>(Sundsvalls Teater)</i>
+    - Sundsvall Theatre <i>(Sundsvalls Teater)</i>
     - Södra Berget Center <i>(Södra Berget)</i>
     - Main Square <i>(Stora Torget)</i>
     - Gustav Adolfs Church <i>(Gustav Adolfs Kyrka)</i>
@@ -353,7 +353,7 @@ Hej! I’m sharing a glimpse into my life in charming Sweden. I have been living
     - Drottningholm Palace <i>(Drottningholm Slott)</i>
     - Chinese Pavilion <i>(Kina Slott)</i> 
     - Ekebyhov Castle <i>(Ekebyhov Slott)</i>
-    - Drottningholm Theater <i>(Drottningholms Slottsteater)</i>  
+    - Drottningholm Theatre <i>(Drottningholms Slottsteater)</i>  
 38. Västerås
     - Vasa Park <i>(Vasaparken)</i>
     - Västerås Castle <i>(Västerås Slott)</i>
@@ -431,7 +431,7 @@ Hej! I’m sharing a glimpse into my life in charming Sweden. I have been living
     - Mariestad Cathedral <i>(Mariestads Domkyrka)</i>
     - Karlsholme Park <i>(Karlsholme Folkets Park)</i>
     - Vadsbo Museum <i>(Vadsbo Museum)</i>
-    - Mariestad Theater <i>(Mariestads Teater)</i>
+    - Mariestad Theatre <i>(Mariestads Teater)</i>
     - Marieholm Residence <i>(Marieholms Länsresidens)</i>
 50. Herrljunga
     - Hembygdsparken <i>(Hembygdsparken)</i>
@@ -462,6 +462,7 @@ Hej! I’m sharing a glimpse into my life in charming Sweden. I have been living
 
 <b>🎧 Local musicians: </b>
 - 🇸🇪 Tomas Ledin (singer). Genre: pop
+- 🇸🇪 Freda (band). Genre: pop
 - 🇸🇪 Myra Granberg (singer). Genre: pop
 - 🇸🇪 Danny Saucedo (singer). Genre: pop
 - 🇸🇪 Molly Sandén (singer). Genre: pop
@@ -529,7 +530,7 @@ Hej! I’m sharing a glimpse into my life in charming Sweden. I have been living
 - 🧀 Hushållsost <i>(Hushållsost)</i>
 - 🫓 Crispbread <i>(Knäckebröd)</i>
 - 🍶 Blueberry Wine <i>(Brand: "Rålund")</i>
-- 🍶 Julmust <i>(Brands: "Apotekarnes", "Nygårda")</i>
+- 🍶 Julmust Soda <i>(Brands: "Apotekarnes", "Nygårda")</i>
 - 🍶 Swedish Brännvin <i>(Brands: "O.P. Anderson", "Hallands Fläder")</i>
 </br>
 <u>Västernorrland - Regional Special:</u>
