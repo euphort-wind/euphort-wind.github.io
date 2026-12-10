@@ -609,7 +609,7 @@ Hej! I’m sharing a glimpse into my life in charming Sweden. I have been living
 - ⛵ Gotlandssnipa Boats <i>(Gotlandssnipor)</i>
 - 🃏 Bräus Card Game <i>(Bräus)</i>
 - 🛠️ Gotland Sheepskin Rug Production <i>(Gotländska Fårskinnsmattor Tillverkning)</i>
-- 🧝 Legacy of Gutes <sup>germanic tribe</sup> <i>(Gutar / ᚷᚢᛏᛟᛉ)</i>
+- 🧝 Legacy of Gutes<sup>germanic</sup> <i>(Gutar / ᚷᚢᛏᛟᛉ)</i>
     - 🐦‍🔥 Guta Saga <i>(Gutasagan / ᚷᚢᛏᚨ ᛋᚨᚷᚨ)</i>
     - ⛩️ Gotland Picture Stones <i>(Bildstenar / ᛒᛁᛚᛞᚨᛋᛏᚨᛁᚾᚨᛉ)</i>
     - 🏓 Pärk Game <i>(Pärk / ᛈᚨᚱᚲ)</i>
@@ -624,10 +624,10 @@ Hej! I’m sharing a glimpse into my life in charming Sweden. I have been living
 <u>Halland - Regional Special:</u> 
 - 🎨 Bonad Painting <i>(Bonadsmålning)</i><br>
 <u>Uppsala - Regional Special:</u> 
-- 🧝 Legacy of Swedes <sup>germanic tribe</sup> <i>(Svear / ᛊᚠᛖᚨᚱ)</i><br>
+- 🧝 Legacy of Swedes<sup>germanic</sup> <i>(Svear / ᛊᚠᛖᚨᚱ)</i><br>
 <u>Västra Götaland - Regional Special:</u> 
 - 🏘️ Landshövding Houses <i>(Landshövdingehus)</i>
-- 🧝 Legacy of Geates <sup>germanic tribe</sup> <i>(Götar / ᚷᚨᚢᛏᚨᛉ)</i>
+- 🧝 Legacy of Geates<sup>germanic</sup> <i>(Götar / ᚷᚨᚢᛏᚨᛉ)</i>
     - 📜 Elder Futhark Runic Alphabet <i>(Äldre Futhark / ᚠᚢᚦᚨᚱᚲ)</i>
     - ⛩️ Domarrings <i>(Domarringar / ᛏᛟᛗᚨᚺᚱᛁᛜᚷᚨᛉ)</i>
     - ⛩️ Stone Ships <i>(Skeppssättningar / ᛋᚲᛁᛈᚨᛋᛏᚨᛁᚾᛟᛉ)</i>
