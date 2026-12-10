@@ -62,29 +62,41 @@ Hej! Here's a glimpse into my experiences in picturesque Albania, which I visite
 
 {{< spoiler text="Click to view" >}}
 1. Tirana
-    - Skanderbeg Square <i>(Sheshi Skënderbej)</i>
-    - Fortress of Justinian <i>(Kalaja e Justinianit)</i>
-    - Pyramid of Tirana <i>(Piramida e Tiranës)</i>
     - Bunk'Art-2 <i>(Bunk'Art-2)</i>
-    - Building of the Ministry of Infrastructure and Energy <i>(Ministria e Infrastrukturës dhe Energjisë)</i>
-    - Polytechnic University of Tirana <i>(Universiteti Politeknik i Tiranës)</i>
-    - New Bazaar <i>(Pazari i Ri)</i>  
+    - New Bazaar <i>(Pazari i Ri)</i>
+    - Pyramid of Tirana <i>(Piramida e Tiranës)</i> 
+    - Skanderbeg Square <i>(Sheshi Skënderbej)</i>
+    - Et'hem Bey Mosque <i>(Xhamia e Et'hem Beut)</i>
+    - House of Leaves Museum <i>(Muzeu i Gjethes)</i>
     - Grand Park of Tirana <i>(Parku i Madh i Tiranës)</i>
+    - Fortress of Justinian <i>(Kalaja e Justinianit)</i>
     - Murat Toptani Street <i>(Rruga Murat Toptani)</i>
-    - Resurrection of Christ Cathedral <i>(Katedralja Ngjallja e Krishtit)</i>
+    - National Historical Museum <i>(Muzeu Historik Kombëtar)</i>
+    - Clock Tower of Tirana <i>(Kulla e Sahatit të Tiranës)</i>
     - Bektashi World Center <i>(Kryegjyshata Botërore Bektashiane)</i>
+    - Resurrection of Christ Cathedral <i>(Katedralja Ngjallja e Krishtit)</i>
+    - Polytechnic University of Tirana <i>(Universiteti Politeknik i Tiranës)</i>
+    - Building of the Ministry of Infrastructure and Energy <i>(Ministria e Infrastrukturës dhe Energjisë)</i>
 2. Krujë
+    - Old Bazaar <i>(Pazari i Vjetër)</i>
     - Kruja Castle <i>(Kalaja e Krujës)</i>
+    - Dollma Tekke <i>(Teqeja e Dollmës)</i>
+    - Ottoman Hammam of Krujë <i>(Hamami i Krujës)</i>
+    - Bazaar Mosque <i>(Xhamia e Pazarit)</i>
     - Watchtower of Krujë <i>(Kulla e Kalasë së Krujës)</i>
     - Sultan Mehmed Fatih Mosque of Krujë <i>(Xhamia e Fet'hijes)</i>
     - Skanderbeg Museum <i>(Muzeu Kombëtar "Gjergj Kastrioti Skënderbeu")</i>    
-    - Old Bazaar <i>(Pazari i Vjetër)</i>
+    - National Ethnographic Museum of Krujë <i>(Muzeu Etnografik Kombëtar i Krujës)</i>
 3. Durrës 
-    - Durrës Amphitheatre <i>(Amfiteatri i Durrësit)</i>
     - Venetian Tower <i>(Kulla Veneciane)</i>
-    - Town Square of Durrës <i>(Sheshi Liria)</i>
-    - Royal Villa of Durrës <i>(Vila Mbretërore e Durrësit)</i>
     - Byzantine Forum <i>(Forumi Bizantin)</i>
+    - Town Square of Durrës <i>(Sheshi Liria)</i>
+    - Durrës Amphitheatre <i>(Amfiteatri i Durrësit)</i>
+    - Roman Baths of Durrës <i>(Termat Romake të Durrësit)</i>
+    - Byzantine City Walls <i>(Muret Bizantine të Durrësit)</i>
+    - Great Mosque of Durrës <i>(Xhamia e Madhe e Durrësit)</i>
+    - Royal Villa of Durrës <i>(Vila Mbretërore e Durrësit)</i>
+    - Archaeological Museum of Durrës <i>(Muzeu Arkeologjik i Durrësit)</i>
 {{< /spoiler >}}
 
 <b>🎧 Local musicians: </b>
@@ -100,8 +112,14 @@ Hej! Here's a glimpse into my experiences in picturesque Albania, which I visite
 
 <b>🍽️ Local food & drinks: </b>
 - 🥙 Lakror <i>(Laknor)</i>
+- 🥙 Shapkat <i>(Shapkat)</i>
+- 🍲 Jani me Fasule <i>(Jani me Fasule)</i>
+- 🥘 Harapash <i>(Harapash)</i>
+- 🥘 Speca me Maz <i>(Speca me Maz)</i>
+- 🥘 Qifqi <i>(Qifqi)</i>
 - 🥘 Tavë Kosi <i>(Tavë Kosi)</i>
 - 🥘 Qofte Fërguara <i>(Qofte Fërguara)</i>
+- 🍰 Ballokume <i>(Ballokumja)</i>
 - 🍰 Krafne <i>(Krafne)</i>
 - 🍰 Petulla <i>(Petulla)</i>
 - 🍰 Albanian Yogurt <i>(Kos)</i>
@@ -113,8 +131,8 @@ Hej! Here's a glimpse into my experiences in picturesque Albania, which I visite
 
 
 <b>🎬 Local movies:</b>
-- A Cup of Coffee and New Shoes On <i>(Një Filxhan Kafe dhe Këpucë të Reja Veshur)</i>. Year: 2022. Genre: drama
-- Bloodlands <i>(Tokë Gjaku)</i>. Year: 2017. Genre: horror
+- 🥲 A Cup of Coffee and New Shoes On <i>(Një Filxhan Kafe dhe Këpucë të Reja Veshur)</i>. Year: 2022. Genre: drama
+- 🪄 Bloodlands <i>(Tokë Gjaku)</i>. Year: 2017. Genre: horror / dark fantasy
  
 
 <b>🪔 Authentic features:</b>
@@ -126,7 +144,10 @@ Hej! Here's a glimpse into my experiences in picturesque Albania, which I visite
 - 👑 Title of Dedebaba <i>(Kryegjyshi)</i>
 - 🏘️ Albanian Bunkers <i>(Bunkerët Shqiptarë)</i>
 - 🏘️ Albanian Kullas <i>(Kullat Shqiptare)</i>
+- 🛠️ Gjirokastër Stone-Carving <i>(Gdhendja në gur në Gjirokastër)</i>
+- 💃 Vallja e Tropojës Dance <i>(Vallja e Tropojës)</i>
 - 💃 Shota Dance <i>(Shotë)</i>
+- 🎙️ Lahuta Epic Singing <i>(Këndimi Epik me Lahutë)</i>
 - 🎙️ Albanian Iso-Polyphonic Music <i>(Iso-Polifonia Shqiptare)</i>
 - 🪕 Musical Instrument: Çifteli <i>(Çiftelia)</i>
 - 👘 Garb: Xhubleta & Xhamadan <i>(Xhubleta dhe Xhamadan)</i>
@@ -135,8 +156,8 @@ Hej! Here's a glimpse into my experiences in picturesque Albania, which I visite
 - 🏰 Heritage of the Kingdom of Albania <i>(Mbretëria e Arbërisë)</i>
 
 <b>🎊 Authentic holidays & celebrations:</b>
-- Independence Day of Albania <i>(Dita e Pavarësisë)</i>. Month: November
-- Dita e Verës <i>(Verëza)</i>. Month: March
+- 🫕 Dita e Verës <i>(Verëza)</i>. Month: March
+- 🗽 Independence Day of Albania <i>(Dita e Pavarësisë)</i>. Month: November
 
 
 <b>💐 National flower: </b> 
