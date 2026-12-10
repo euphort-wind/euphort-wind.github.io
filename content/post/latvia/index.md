@@ -144,14 +144,14 @@ Hej! Here's a glimpse into my experiences in magnificent Latvia, which I visited
 - 🎙️ Daina Folk Songs <i>(Dainas)</i> 
 - 🪕 Musical Instrument: Kokle <i>(Kokle)</i> 
 - 👘 Garb: Latvian Belt & Namejs Ring <i>(Lielvārdes Josta un Nameja Gredzens)</i>
-- 👲 Legacy of Curonians <sup>baltic</sup> <i>(Kurši)</i>
-- 👲 Legacy of Semigallians <sup>baltic</sup> <i>(Zemgaļi)</i> 
-- 👲 Legacy of Selonians <sup>baltic</sup> <i>(Sēļi)</i>
-- 👲 Legacy of Ancient Latgalians <sup>baltic</sup> <i>(Latgaļi)</i>
+- 👲 Legacy of Curonians <i>(Kurši)</i>
+- 👲 Legacy of Semigallians <i>(Zemgaļi)</i> 
+- 👲 Legacy of Selonians <i>(Sēļi)</i>
+- 👲 Legacy of Ancient Latgalians <i>(Latgaļi)</i>
 - 🏰 Heritage of the Livonian Confederation <i>(Livonijas Konfederācija / Terra Mariana)</i><br>
 <u>Kurzeme - Regional Special:</u> 
 - 1️⃣ Culture of Livonians <i>(Lībieši / Līvlizt)</i> 
-- 👲 Legacy of Ancient Livonians <sup>finnic</sup> <i>(Senie Lībieši / Muinizt Līvlizt)</i>
+- 👲 Legacy of Ancient Livonians <i>(Senie Lībieši / Muinizt Līvlizt)</i>
 
 <b>🎊 Authentic holidays & celebrations:</b>
 - 🎪 Jāņi <i>(Jāņi)</i>. Month: June

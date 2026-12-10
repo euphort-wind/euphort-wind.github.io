@@ -154,10 +154,10 @@ Hej! Here's a glimpse into my experiences in majestic Lithuania, which I visited
 - 💃 Kepurinė Dance <i>(Kepurinė)</i>
 - 🎙️ Sutartines Songs <i>(Sutartinės)</i>
 - 🪕 Musical Instrument: Birbynė <i>(Birbynė)</i> 
-- 👲 Legacy of Ancient Lithuanians <sup>baltic</sup> <i>(Senlietuviai)</i>
-- 👲 Legacy of Ancient Samogitians <sup>baltic</sup> <i>(Žemaičiai)</i>
-- 👲 Legacy of Yotvingians <sup>baltic</sup> <i>(Jotvingiai)</i>
-- 👲 Legacy of Skalvians <sup>baltic</sup> <i>(Skalviai)</i>
+- 👲 Legacy of Ancient Lithuanians <i>(Senlietuviai)</i>
+- 👲 Legacy of Ancient Samogitians <i>(Žemaičiai)</i>
+- 👲 Legacy of Yotvingians <i>(Jotvingiai)</i>
+- 👲 Legacy of Skalvians <i>(Skalviai)</i>
 - 🏰 Heritage of the Grand Duchy of Lithuania <i>(Lietuvos Didžioji Kunigaikštystė)</i><br>
 <u>Kaunas - Regional Special:</u>
 - 🏛️ Kaunas Modernist Architecture <i>(Tarpukario Kauno Architektūra)</i><br>
