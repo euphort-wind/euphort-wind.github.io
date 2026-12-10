@@ -183,7 +183,7 @@ Hej! Here's a glimpse into my experiences in majestic Finland, which I visited i
   - 2️⃣👘 Garb: Beaska & Four Winds Hat <i>(Beaska ja Neljäntuulenlakki / Muoddá ja Čiehgahpir)</i>
 - 👲 Legacy of Finns Proper <i>(Varsinaissuomalaiset)</i>
 - 👲 Legacy of Tavastians <i>(Hämäläiset)</i>
-- 👲 Legacy of Karelians <i>(Karjalaiset)</i>
+- 👲 Legacy of Ancient Karelians <i>(Karjalaiset / Karjalaižet)</i>
 
 
 <b>🎊 Authentic holidays & celebrations:</b>

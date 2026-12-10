@@ -217,9 +217,11 @@ Hej! Here's a glimpse into my experiences in resplendent Georgia, which I visite
 - 🎙️ Georgian Polyphonic Singing <i>(ქართული მრავალხმიანობა)</i>
 - 🪕 Musical Instrument: Panduri <i>(ფანდური)</i>
 - 👘 Garb: Chokha & Kabalakhi <i>(ჩოხა და ყაბალახი)</i>
-- 🧝 Legacy of Ancient Karts <i>(ქართები)</i>
-- 🧝 Legacy of Ancient Svans <i>(სვანები / შუ̂ანა̈რ)</i>
-- 🧝 Legacy of Ancient Migrelo-Zans <i>(მეგრელ-ლაზები)</i>
+- 🧝 Legacy of Colchians <i>(კოლხები)</i>
+- 🧝 Legacy of Caucasian Iberians <i>(კავკასიელი იბერიელები)</i>
+- 👲 Legacy of Ancient Karts <i>(ქართები)</i>
+- 👲 Legacy of Ancient Svans <i>(სვანები / შუ̂ანა̈რ)</i>
+- 👲 Legacy of Ancient Migrelo-Zans <i>(მეგრელ-ლაზები)</i>
 - 🏰 Heritage of the Kingdom of Colchis <i>(ეგრისი)</i>
 - 🏰 Heritage of the Kingdom of Iberia <i>(იბერია)</i>
   - 🕯️ Armazic Religion <i>(არმაზის რელიგია)</i>

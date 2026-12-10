@@ -273,9 +273,11 @@ Hej! Here's a glimpse into my experiences in magnificent Türkiye, which I visit
 - 💃 Oryantal Dance <i>(Oryantal Dans)</i>
 - 🪕 Musical Instrument: Bağlama <i>(Bağlama)</i> 
 - 👘 Garb: Şalvar & Yelek <i>(Şalvar ve Yelek)</i>
-- 🧝 Legacy of Phrygians <i>(Frigler)</i>
-- 🧝 Legacy of Oghuz Turks <i>(Oğuzlar / 𐰆𐰍𐰔𐰞𐰺)</i>
-- 🏰 Heritage of the Hittite Empire <i>(Hititler / 𒄩𒀜𒌅𒊭)</i>
+- 🧝 Legacy of Hattians <i>(Hattiler / 𒄩𒀜𒋾𒇷𒅕)</i>
+- 🧝 Legacy of Luwians <i>(Luviler / 𒇻𒌑𒄿𒅀)</i>
+- 🧝 Legacy of Kaskians <i>(Kaşkalar / 𒂵𒀸𒂵)</i>
+- 👲 Legacy of Oghuz Turks <i>(Oğuzlar / 𐰆𐰍𐰔𐰞𐰺)</i>
+- 🏰 Heritage of the Hittite Empire <i>(Hitit İmparatorluğu / 𒄩𒀜𒌅𒊭)</i>
 - 🏰 Heritage of the Kingdom of Lydia <i>(Lidya / 𐤮𐤱𐤠𐤭𐤣𐤠)</i>
 - 🏰 Heritage of the Seljuk Sultanate of Rum <i>(Anadolu Selçukluları / <bdi style="direction: rtl;">سلجوقیان روم)</bdi></i>
   - 🏛️ Anatolian Seljuk Architecture <i>(Anadolu Selçuklu Mimarisi / <bdi style="direction: rtl;">معماریِ سلاجقهٔ روم</bdi>)</i>
@@ -298,7 +300,10 @@ Hej! Here's a glimpse into my experiences in magnificent Türkiye, which I visit
 - ⛰️ Turkish Hoodoos <i>(Peribacaları)</i><br>
 <u>Antalya - Regional Special:</u> 
 - 🏘️ Düğmeli Houses <i>(Düğmeli Evler)</i>
-- 🏰 Heritage of the Beylik of Teke <i>(Tekeoğulları Beyliği / <bdi style="direction: rtl;">تكه‌اوغللری بگی‌لکی</bdi>)</i><br>
+- 🏰 Heritage of the Beylik of Teke <i>(Tekeoğulları Beyliği / <bdi style="direction: rtl;">تكه‌اوغللری بگی‌لکی</bdi>)</i>
+- 🧝 Legacy of Lycians <i>(Likyalılar / 𐊗𐊕𐊐𐊎𐊆𐊍𐊆)</i>
+- 🧝 Legacy of Pisidians <i>(Pisidyalılar)</i>
+<br>
 <u>Muğla - Regional Special:</u> 
 - ⛩️ Muğla Chimneys <i>(Muğla Bacaları)</i>
 - ⛵ Bodrum Gulets <i>(Bodrum Guletleri)</i>
@@ -306,11 +311,11 @@ Hej! Here's a glimpse into my experiences in magnificent Türkiye, which I visit
 - 🛠️ Bozburun Wooden Boatbuilding <i>(Bozburun Ahşap Tekne Yapımı)</i>
 - 🏃🏻 Blue Cruise Tradition <i>(Mavi Yolculuk)</i>
 - 🧝 Legacy of Carians <i>(Karlar / 𐊼𐊥𐊼𐊠)</i>
-- 🧝 Legacy of Lycians <i>(Likyalılar / 𐊗𐊕𐊐𐊎𐊆𐊍𐊆)</i>
 - 🏰 Heritage of the Beylik of Menteşe <i>(Menteşe Beyliği / <bdi style="direction: rtl;">منتثه بگی‌لکی</bdi>)</i><br>
 <u>Denizli - Regional Special:</u>
 - 🛠️ Denizli Peshtemal Manufacturing <i>(Denizli Peştemal Üretimi)</i>
 - 🏰 Heritage of the Beylik of Lâdik <i>(Inançoğulları Beyliği / <bdi style="direction: rtl;">لادق بگی‌لکی</bdi>)</i>
+- 🧝 Legacy of Phrygians <i>(Frigler)</i>
 - ⛰️ Pamukkale Travertines <i>(Pamukkale Travertenleri)</i><br>
 <u>İstanbul - Regional Special:</u> 
 - 🏘️ Yalı Houses <i>(Yalılar)</i>
@@ -318,7 +323,6 @@ Hej! Here's a glimpse into my experiences in magnificent Türkiye, which I visit
 <u>İzmir - Regional Special:</u> 
 - 🎨 Tire Beledi Weaving <i>(Tire Beledi Dokuması)</i>
 - 💃 İzmir Zeybek Dance <i>(İzmir Zeybek)</i>
-
 
 
 <b>🎊 Authentic holidays & celebrations:</b>

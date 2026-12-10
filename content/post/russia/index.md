@@ -431,10 +431,11 @@ Hej! Below are some notes on what I tasted, saw, and listened to in Russia.
 - 🎙️ Chastushka Songs <i>(Частушки)</i>
 - 🪕 Musical Instrument: Balalaika <i>(Балалайка)</i>  
 - 👘 Garb: Valenki & Ushanka <i>(Валенки и Шапка-Ушанка)</i>
-- 🧝 Legacy of Krivichs <i>(Кривичи / Криви́чи)</i>
-- 🧝 Legacy of Vyatichs <i>(Вятичи / Вѧтичи)</i>
-- 🧝 Legacy of Novgorod Slavs <i>(Словене / Сло́вѣне)</i>
-- 🧝 Legacy of Rus' People <i>(Русы / ᚱᚢᛋ)</i>
+- 🧝 Legacy of Sarmatians <i>(Сарматы)</i>
+- 👲 Legacy of Krivichs <i>(Кривичи / Криви́чи)</i>
+- 👲 Legacy of Vyatichs <i>(Вятичи / Вѧтичи)</i>
+- 👲 Legacy of Ilmen Slavs <i>(Словене / Сло́вѣне)</i>
+- 👲 Legacy of Varangian Rus' <i>(Русы / ᚱᚢᛋ)</i>
 - 🏰 Heritage of the Novgorod Republic <i>(Новгородская Республика / Господинъ Великiй Новгородъ)</i>
 - 🏰 Heritage of the Grand Principality of Moscow <i>(Великое Княжество Московское / Вели́кое Кнꙗ́женїе Моско́вьское)</i>
     - 🐦‍🔥 Bylina Epic Poetry <i>(Былины)</i>

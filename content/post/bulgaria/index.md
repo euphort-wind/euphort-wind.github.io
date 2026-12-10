@@ -210,7 +210,8 @@ Hej! Here's a glimpse into my experiences in spectacular Bulgaria, which I visit
 - 🪕 Musical Instrument: Kaba Gaida <i>(Каба Гайда)</i>
 - 👘 Garb: Bulgarian Nosiya <i>(Носия)</i>
 - 🧝 Legacy of Thracians <i>(Траки)</i>
-- 🧝 Legacy of Bulghars <i>(Прабългари)</i>
+- 👲 Legacy of Danubian Bulgars <i>(Дунавски Прабългари)</i>
+- 👲 Legacy of Smolyani <i>(Смоляни)</i>
 - 🏰 Heritage of the First Bulgarian Empire <i>(Първо Българско Царство / Блъгарьско Цѣсарьствиѥ)</i>
   - 🕯️ Bogomilism <i>(Богомилство)</i>
   - 👑 Title of Tsar <i>(Цар)</i>

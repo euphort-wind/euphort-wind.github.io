@@ -251,8 +251,9 @@ Hej! Here's a glimpse into my experiences in incredible Poland, which I visited 
 - 💃 Oberek Dance <i>(Oberek)</i>
 - 🪕 Musical Instrument: Koza <i>(Koza)</i>
 - 👘 Garb: Kontusz & Kontusz Belt <i>(Kontusz i Pas Kontuszowy)</i>
-- 🧝 Legacy of Polans <i>(Polanie)</i>
-- 🧝 Legacy of Ancient Masovians <i>(Mazowszanie)</i>
+- 🧝 Legacy of Lugians <i>(Lugiowie)</i>
+- 👲 Legacy of Polans <i>(Polanie)</i>
+- 👲 Legacy of Ancient Masovians <i>(Mazowszanie)</i>
 - 🏰 Heritage of the Duchy of Poland <i>(Państwo Gnieźnieńskie / Civitas Schinesghe)</i>
 - 🏰 Heritage of the Kingdom of Poland <i>(Królestwo Polskie / Regnum Poloniae)</i> 
 - 🏰 Heritage of the Polish-Lithuanian Commonwealth <i>(Rzeczpospolita / Regnum Poloniae Magnusque Ducatus Lithuaniae)</i>
@@ -273,7 +274,7 @@ Hej! Here's a glimpse into my experiences in incredible Poland, which I visited 
   - 9️⃣🎑 Kashubian Gwiôzdka Ritual <i>(Kaszubska Gwiazdka / Gwiôzdka)</i>
   - 9️⃣💃 Koseder Dance <i>(Koseder / Kòséder)</i>
   - 9️⃣🪕 Musical Instrument: Burczybas  <i>(Burczybas / Mrëczk)</i>
-- 🧝 Legacy of Pomeranians <i>(Pomorzanie / Pòmòrzónie)</i>
+- 👲 Legacy of Pomeranians <i>(Pomorzanie / Pòmòrzónie)</i>
 - 🏰 Heritage of the Duchy of Pomerania <i>(Księstwo Pomorskie / Herzogtum Pommern)</i>
 - 🏰 Heritage of the Free City of Danzig <i>(Wolne Miasto Gdańsk / Freie Stadt Danzig)</i>
 <br> 
@@ -284,7 +285,7 @@ Hej! Here's a glimpse into my experiences in incredible Poland, which I visited 
   - 🔟🎑 Leading the Bear Ritual <i>(Wodzenie Niedźwiedzia / Wodzynie Bera)</i>
   - 🔟💃 Trojak Dance <i>(Trojak / Trojok)</i>
   - 🔟👘 Garb: Strój Rozbarski <i>(Strój Rozbarski / Rozbarske Ôblyczynie)</i>
-- 🧝 Legacy of Ancient Silesians <i>(Ślężanie)</i>
+- 👲 Legacy of Ancient Silesians <i>(Ślężanie)</i>
 - 🏰 Heritage of the Duchy of Silesia <i>(Księstwo Śląskie / Ślōnski Firsztyntōm)</i>
 <br> 
 <u>Lesser Poland - Regional Special:</u>
@@ -301,7 +302,8 @@ Hej! Here's a glimpse into my experiences in incredible Poland, which I visited 
   - 🔢🎨 Parzenica Embroidery <i>(Parzenica)</i>
   - 🔢💃 Góralski Dance <i>(Taniec Góralski)</i>
   - 🔢👘 Garb: Goral Hat <i>(Kapelusz Góralski)</i>
-- 🧝 Legacy of Vistulans <i>(Wiślanie)</i>  
+- 👲 Legacy of Vistulans <i>(Wiślanie)</i>  
+- 👲 Legacy of Lendians <i>(Lędzianie)</i>  
 - 🏰 Heritage of the Duchy of Kraków <i>(Księstwo Krakowskie)</i>
 - 🏰 Heritage of the Republic of Cracow <i>(Rzeczpospolita Krakowska)</i>
 

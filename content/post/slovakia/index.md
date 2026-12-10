@@ -161,7 +161,6 @@ Hej! Here's a glimpse into my experiences in enchanting Slovakia, which I visite
    - 🛅💃 Karčmaročka Dance <i>(Karčmaročka / Карчмарочка)</i>
    - 🛅🎙️ Prostopinije Chant <i>(Prostopinije / Простопѣніє)</i> 
    - 🛅👘 Garb: Krywulka <i>(Krywulka / Кривулька)</i> 
-- 🧝 Legacy of Ruthenians <i>(Ruteni)</i>
 - 🏰 Heritage of the Principality of Nitra <i>(Nitrianske Kniežatstvo)</i><br>
 <u>Banská Bystrica - Regional Special:</u> 
 - 🏘️ Klopačka Towers <i>(Klopačky)</i>

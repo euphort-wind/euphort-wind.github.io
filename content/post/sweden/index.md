@@ -624,7 +624,7 @@ Hej! I’m sharing a glimpse into my life in charming Sweden. I have been living
 <u>Halland - Regional Special:</u> 
 - 🎨 Bonad Painting <i>(Bonadsmålning)</i><br>
 <u>Uppsala - Regional Special:</u> 
-- 👲 Legacy of Swedes <i>(Svear / ᛊᚠᛖᚨᚱ)</i><br>
+- 👲 Legacy of Ancient Swedes <i>(Svear / ᛊᚠᛖᚨᚱ)</i><br>
 <u>Västra Götaland - Regional Special:</u> 
 - 🏘️ Landshövding Houses <i>(Landshövdingehus)</i>
 - 👲 Legacy of Geates <i>(Götar / ᚷᚨᚢᛏᚨᛉ)</i>

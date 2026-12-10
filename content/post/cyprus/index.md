@@ -158,6 +158,7 @@ Hej! Here's a glimpse into my experiences in vibrant Cyprus, which I visited in 
 - 💃 Karsilamades Dance <i>(Καρσιλαμάδες)</i>
 - 🪕 Musical Instrument: Laouto <i>(Λαούτο)</i>
 - 👘 Garb: Cypriot Sayia & Worry Beads <i>(Σαγιά και Κομπολόι)</i>
+- 🧝 Legacy of Eteocypriots <i>(Ετεοκύπριοι)</i>
 - 🏰 Heritage of the Ten City-Kingdoms of Cyprus <i>(Δέκα Πόλεις-βασίλεια της Κύπρου)</i>
   - 📜 Cypriot Syllabary <i>(Κυπριακό Συλλαβάριο / 𐠀𐠁𐠂𐠃)</i>
   - 🏺 Cypro-Archaic Votive Figurines <i>(Κυπρο-Αρχαϊκά Ειδώλια από Τερακότα)</i>

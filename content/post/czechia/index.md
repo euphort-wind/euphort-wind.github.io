@@ -185,8 +185,8 @@ Hej! Here's a glimpse into my experiences in legendary Czech Republic, which I v
 - 💃 Polka Dance <i>(Polka)</i>
 - 🪕 Musical Instrument: Bohemian Harp <i>(Harfa)</i>
 - 👘 Garb: Czech Kroj <i>(Kroje)</i>
-- 🧝 Legacy of Bohemian Slavs <i>(České Kmeny)</i>
-- 🧝 Legacy of Moravian Slavs <i>(Starověcí Moravané)</i>
+- 👲 Legacy of Bohemian Slavs <i>(České Kmeny)</i>
+- 👲 Legacy of Moravian Slavs <i>(Starověcí Moravané)</i>
 - 🏰 Heritage of the Samo's Realm <i>(Sámova Říše)</i>
 - 🏰 Heritage of Great Moravia <i>(Velkomoravská Říše / Ⰿⱁⱃⰰⰲⰰ)</i>
   - 🐦‍🔥 Legend of Svatopluk’s Three Twigs <i>(Svatoplukovy Tři Pruty / Ⱄⰲⰰⱅⱁⱂⰾⱆⰽⱁⰲⱏⰹ Ⱅⱃⰵ Ⱂⱃⱆⱅⱏ)</i>

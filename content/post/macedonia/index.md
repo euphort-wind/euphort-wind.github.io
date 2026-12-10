@@ -139,6 +139,7 @@ Hej! Here's a glimpse into my experiences in lush North Macedonia, which I visit
 - 🪕 Musical Instrument: Šupelka <i>(Шупелка)</i> 
 - 👲 Culture of Aromanians <i>(Македонски Власи / Armãnji)</i>
 - 🧝 Legacy of Paeonians <i>(Пајонци)</i>
+- 👲 Legacy of Berziti <i>(Берзити)</i>
 - 🏰 Heritage of the Empire of Samuel <i>(Самоилово Царство)</i><br>
 <u>Skopje - Regional Special:</u>
 - 🏛️ Macedonian Neoclassical Architecture <i>(Македонска Неокласична Архитектура)</i>

@@ -246,6 +246,7 @@ Hej! Here's a glimpse into my experiences in fabulous Romania, which I visited i
   - #️⃣🎙️ Lăutari & Lăutărească Music <i>(Lăutari și Muzica Lăutărească / Baśavne thaj Lavutărengi Muzika)</i> 
   - #️⃣👘 Garb: Romani Dress & Diklo <i>(Portul Romilor și Diklo / Romane Gada thaj Diklo)</i> 
 - 🧝 Legacy of Dacians <i>(Dacii)</i>
+- 👲 Legacy of Gepids <i>(Gepizi)</i>
 - 🏰 Heritage of the Principality of Wallachia <i>(Țara Românească / Цѣра Рꙋмѫнѣскъ)</i>
 - 🏰 Heritage of the Principality of Transylvania <i>(Principatul Transilvaniei / Erdélyi Fejedelemség)</i>
 - 🏰 Heritage of the Principality of Moldavia <i>(Țara Moldovei / Цара Мѡлдѡвєй)</i>

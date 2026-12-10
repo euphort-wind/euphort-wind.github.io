@@ -341,7 +341,6 @@ Hej! Here's a glimpse into my experiences in prosperous Germany, which I visited
 - 🧝 Legacy of Suebi <i>(Sueben / ᛊᚹᛖᛒᚨᛉ)</i>
 - 👲 Legacy of Saxons <i>(Sachsen / ᛊᚨᚺᛊᛟᚾᛁᛉ)</i>
 - 👲 Legacy of Thuringians <i>(Thüringer / ᚦᚢᚱᛁᛜᛟᛉ)</i>
-- 👲 Legacy of Ripuarian Franks <i>(Rheinfranken / ᚱᛁᛒᚢᚨᚱᛁᛁ)</i>
 - 🏰 Heritage of the Holy Roman Empire <i>(Heiliges Römisches Reich / Sacrum Imperium Romanum)</i>
   - 🏺 Imperial Eagle Beakers <i>(Reichsadlerhumpen)</i>
   - 🏛️ Ottonian Architecture <i>(Ottonische Architektur)</i>
@@ -361,7 +360,6 @@ Hej! Here's a glimpse into my experiences in prosperous Germany, which I visited
 - 🏘️ Apple Wine Taverns <i>(Apfelweinwirtschaften)</i>
 - 💃 Schwälmer Dance <i>(Schwälmer Tanz)</i>
 - 👘 Garb: Hinterländer Trachten and Schwälmer Tracht <i>(Hinterländer Trachten und Schwälmer Tracht)</i>
-- 👲 Legacy of Chatti <i>(Chatten)</i>
 - 🏰 Heritage of the Grand Duchy of Hesse <i>(Großherzogtum Hessen und bei Rhein)</i>
 <br>
 <u>Rhineland-Palatinate - Regional Special:</u>

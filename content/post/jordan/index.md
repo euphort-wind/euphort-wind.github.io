@@ -134,6 +134,8 @@ Hej! Here's a glimpse into my experiences in ancient Jordan, which I visited in 
   - 🚹🏃🏻 Camel Racing Tradition <i>(<bdi style="direction: rtl;">سباق الهجن</bdi>)</i> 
   - 🚹🎭 As-Samer Performance <i>(<bdi style="direction: rtl;">السامر</bdi>)</i> 
   - 🚹💃 Al-Daha Dance <i>(<bdi style="direction: rtl;">الدَّحّة</bdi>)</i>
+- 👲 Legacy of Judham <i>(<bdi style="direction: rtl;">بنو جذام</bdi>)</i>
+- 👲 Legacy of Ghassanids <i>(<bdi style="direction: rtl;">الغساسنة</bdi>)</i>
 - 🏰 Heritage of Ammon <i>(<bdi style="direction: rtl;">مملكة عمون</bdi> / <bdi style="direction: rtl;">𐤏𐤌𐤍</bdi>)</i>
 - 🏰 Heritage of Moab <i>(<bdi style="direction: rtl;">مملكة موآب</bdi> / <bdi style="direction: rtl;">𐤌𐤀𐤁</bdi>)</i>
 - 🏰 Heritage of Edom <i>(<bdi style="direction: rtl;">مملكة إدوم</bdi> / <bdi style="direction: rtl;">𐤀𐤃𐤌</bdi>)</i> 
