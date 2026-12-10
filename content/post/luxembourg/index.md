@@ -120,7 +120,7 @@ Hej! Here's a glimpse into my experiences in elegant Luxembourg, which I visited
 - 🛠️ Villeroy & Boch Porcelain Manufacturing <i>(Faïencerie de Septfontaines)</i>
 - 🃏 Konter a Matt Card Game <i>(Konter a Matt)</i>
 - 🎑 Hämmelsmarsch Ritual <i>(Hämmelsmarsch)</i>
-- 🎑 Echternach Hopping Procession Ritual <i>(D'Iechternacher Sprangpressessioun)
+- 🎑 Echternach Hopping Procession Ritual <i>(D'Iechternacher Sprangpressessioun)</i>
 - 🎙️ Haupeschbléiser Horn Playing <i>(Haupeschbléiser)</i>
 - 🏰 Heritage of the County of Luxembourg <i>(Grofschaft Lëtzebuerg / Grafschaft Luxemburg)</i>
 - 🏰 Heritage of the Duchy of Luxembourg <i>(Herzogtum Lëtzebuerg / Herzogtum Luxemburg)</i>

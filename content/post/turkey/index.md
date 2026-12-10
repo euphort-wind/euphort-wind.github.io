@@ -323,6 +323,7 @@ Hej! Here's a glimpse into my experiences in magnificent Türkiye, which I visit
 <u>İzmir - Regional Special:</u> 
 - 🎨 Tire Beledi Weaving <i>(Tire Beledi Dokuması)</i>
 - 💃 İzmir Zeybek Dance <i>(İzmir Zeybek)</i>
+- 🧝 Legacy of Lydians <i>(Lidyalılar / 𐤮𐤱𐤠𐤭𐤣𐤶𐤫𐤴)</i>
 
 
 <b>🎊 Authentic holidays & celebrations:</b>
