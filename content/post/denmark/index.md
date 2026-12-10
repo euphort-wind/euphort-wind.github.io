@@ -170,8 +170,8 @@ Hej! Here's a glimpse into my experiences in marvelous Denmark, which I visited 
 - 💃 Sønderhoning Dance <i>(Sønderhoning)</i>
 - 🎙️ Danish Fiddle Music <i>(Spillemandsmusik)</i>
 - 🪕 Musical Instrument: Lur <i>(Lur)</i>
-- 🧝 Legacy of Jutes <sup>germanic</sup> <i>(Jyder / ᛁᚢᛏᛅᚱ)</i>
-- 🧝 Legacy of Ancient Danes <sup>germanic</sup> <i>(Daner / ᛏᛅᚾᛁᛦ)</i>
+- 👲 Legacy of Jutes <sup>germanic</sup> <i>(Jyder / ᛁᚢᛏᛅᚱ)</i>
+- 👲 Legacy of Ancient Danes <sup>germanic</sup> <i>(Daner / ᛏᛅᚾᛁᛦ)</i>
 - 🏰 Heritage of the Kalmar Union <i>(Kalmarunionen)</i>
 - 🏰 Heritage of the Danish-Norwegian Union <i>(Danmark–Norge)</i>
 - ⛰️ Fur Formations <i>(Fur Formationen)</i><br>

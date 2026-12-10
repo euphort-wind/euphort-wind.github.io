@@ -144,9 +144,9 @@ Hej! Here's a glimpse into my experiences in cozy Estonia, which I visited in 20
 - 🎙️ Estonian Runic Singing <i>(Regilaul)</i>
 - 🪕 Musical Instrument: Kannel <i>(Kannel)</i>
 - 👘 Garb: Kirivöö & Kihnu Kört <i>(Eesti Kirivöö ja Kihnu Kört)</i>
-- 🧝 Legacy of Oeselians <sup>finnic</sup> <i>(Saarlased)</i>
-- 🧝 Legacy of Ugaunians <sup>finnic</sup> <i>(Ugalased)</i>
-- 🧝 Legacy of Vironians <sup>finnic</sup> <i>(Virulased)</i>
+- 👲 Legacy of Oeselians <sup>finnic</sup> <i>(Saarlased)</i>
+- 👲 Legacy of Ugaunians <sup>finnic</sup> <i>(Ugalased)</i>
+- 👲 Legacy of Vironians <sup>finnic</sup> <i>(Virulased)</i>
 <br>
 <u>Võru - Regional Special:</u> 
 - 🏘️ Võro Smoke Saunas <i>(Suitsusaun / Savvusann)</i>

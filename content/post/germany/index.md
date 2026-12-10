@@ -339,9 +339,9 @@ Hej! Here's a glimpse into my experiences in prosperous Germany, which I visited
 - 🪕 Musical Instrument: Zither <i>(Zither)</i>
 - 👘 Garb: German Tracht <i>(Tracht)</i>
 - 🧝 Legacy of Suebi <sup>germanic</sup> <i>(Sueben / ᛊᚹᛖᛒᚨᛉ)</i>
-- 🧝 Legacy of Saxons <sup>germanic</sup> <i>(Sachsen / ᛊᚨᚺᛊᛟᚾᛁᛉ)</i>
-- 🧝 Legacy of Thuringians <sup>germanic</sup> <i>(Thüringer / ᚦᚢᚱᛁᛜᛟᛉ)</i>
-- 🧝 Legacy of Ripuarian Franks <sup>germanic</sup> <i>(Rheinfranken / ᚱᛁᛒᚢᚨᚱᛁᛁ)</i>
+- 👲 Legacy of Saxons <sup>germanic</sup> <i>(Sachsen / ᛊᚨᚺᛊᛟᚾᛁᛉ)</i>
+- 👲 Legacy of Thuringians <sup>germanic</sup> <i>(Thüringer / ᚦᚢᚱᛁᛜᛟᛉ)</i>
+- 👲 Legacy of Ripuarian Franks <sup>germanic</sup> <i>(Rheinfranken / ᚱᛁᛒᚢᚨᚱᛁᛁ)</i>
 - 🏰 Heritage of the Holy Roman Empire <i>(Heiliges Römisches Reich / Sacrum Imperium Romanum)</i>
   - 🏺 Imperial Eagle Beakers <i>(Reichsadlerhumpen)</i>
   - 🏛️ Ottonian Architecture <i>(Ottonische Architektur)</i>
@@ -361,7 +361,7 @@ Hej! Here's a glimpse into my experiences in prosperous Germany, which I visited
 - 🏘️ Apple Wine Taverns <i>(Apfelweinwirtschaften)</i>
 - 💃 Schwälmer Dance <i>(Schwälmer Tanz)</i>
 - 👘 Garb: Hinterländer Trachten and Schwälmer Tracht <i>(Hinterländer Trachten und Schwälmer Tracht)</i>
-- 🧝 Legacy of Chatti <sup>germanic</sup> <i>(Chatten)</i>
+- 👲 Legacy of Chatti <sup>germanic</sup> <i>(Chatten)</i>
 - 🏰 Heritage of the Grand Duchy of Hesse <i>(Großherzogtum Hessen und bei Rhein)</i>
 <br>
 <u>Rhineland-Palatinate - Regional Special:</u>
@@ -393,7 +393,7 @@ Hej! Here's a glimpse into my experiences in prosperous Germany, which I visited
   - 3️⃣💃 Zwiefacher Dance <i>(Zwiefacher / Zwiefacher)</i>
   - 3️⃣🎙️ Gstanzl Singing <i>(Gstanzl / Gestanzel)</i>
   - 3️⃣👘 Garb: Lederhosen & Dirndl <i>(Lederhose und Dirndl / Lederhosn un Diandl)</i>
-- 🧝 Legacy of Baiuvarii <sup>germanic</sup> <i>(Bajuwaren / Bajuwarn)</i>
+- 👲 Legacy of Baiuvarii <sup>germanic</sup> <i>(Bajuwaren / Bajuwarn)</i>
 - 🏰 Heritage of the Duchy of Bavaria <i>(Herzogtum Bayern / Herzogtum Boarn)</i>
 - 🏰 Heritage of the Electorate of Bavaria <i>(Kurfürstentum Bayern / Kurfürstentum Boarn)</i>
 - 🏰 Heritage of the Kingdom of Bavaria <i>(Königreich Bayern / Kinereich Bayern)</i>

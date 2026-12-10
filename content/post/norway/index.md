@@ -198,7 +198,7 @@ Hej! Here's a glimpse into my experiences in magical Norway, which I visited in 
 - 💃 Halling Dance <i>(Lausdans)</i>
 - 🪕 Musical Instrument: Hardanger Fiddle <i>(Hardingfele)</i>
 - 👘 Garb: Bunad & Sølje <i>(Bunad og Sølje)</i>
-- 🧝 Legacy of Norðmenn <sup>germanic</sup> <i>(Nordboere / ᚾᚢᚱᚦᛒᚢᛅᚱ)</i>
+- 👲 Legacy of Norðmenn <sup>germanic</sup> <i>(Nordboere / ᚾᚢᚱᚦᛒᚢᛅᚱ)</i>
   - 🦉 Concept: Urðr <i>(Urd / ᚢᚱᚦᛦ)</i>
   - 🦉 Concept: Skuld <i>(Skuld / ᛋᚴᚢᛚᛏ)</i>
   - 🦉 Concept: Verðandi <i>(Verdande / ᚢᛁᚱᚦᛅᚾᛏᛁ)</i>

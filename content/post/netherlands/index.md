@@ -264,7 +264,7 @@ Hej! Here's a glimpse into my experiences in the vibrant Netherlands, which I vi
 - 💃 Klompen Dance <i>(Klompendansen)</i>
 - 🪕 Musical Instrument: Dutch Barrel Organ <i>(Draaiorgel)</i> 
 - 👘 Garb: Dutch Cap & Klomps <i>(Nederlandse Hul en Klompen)</i>
-- 🧝 Legacy of Salian Franks <sup>germanic</sup> <i>(Salische Franken / ᛊᚨᛚᛁᛁ)</i>
+- 👲 Legacy of Salian Franks <sup>germanic</sup> <i>(Salische Franken / ᛊᚨᛚᛁᛁ)</i>
 - 🏰 Heritage of the Dutch Republic <i>(Republiek der Zeven Verenigde Nederlanden)</i>
   - 🕯️ Arminianism <i>(Arminianisme)</i>
   - 🐦‍🔥 Folklore of the Low Countries <i>(Volksverhalen van Nederland)</i>
@@ -303,7 +303,7 @@ Hej! Here's a glimpse into my experiences in the vibrant Netherlands, which I vi
   - 7️⃣🏓 Klootschieten <i>(Klootschieten / Klootsjitten)</i> 
   - 7️⃣🏓 Frisian Draughts <i>(Fries Dammen / Frysk Damjen)</i> 
   - 7️⃣👘 Garb: Frisian Oorijzer <i>(Oorijzer / Earizer)</i>
-- 🧝 Legacy of Frisii <i>(Frisii / Frisii)</i>
+- 👲 Legacy of Frisii <i>(Frisii / Frisii)</i>
 - 🏰 Heritage of the Frisian Peasant Republics <i>(Friese Vrijheid / Fryske Frijheid)</i>
 - ⛰️ Frisian Terps <i>(Friese Terpen / Fryske Terpen)</i>
 
