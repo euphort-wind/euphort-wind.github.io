@@ -365,7 +365,7 @@ Hej! Here's a glimpse into my experiences in beautiful France, which I visited i
 - 🎙️ Chanson Music <i>(Chanson Française)</i> 
 - 🪕 Musical Instrument: Flageolet <i>(Flageolet)</i>
 - 👘 Garb: Faluche & Marinière <i>(Faluche et Tricot Rayé)</i> 
-- 🧝 Legacy of Gauls <i>(Gaulois)</i>  
+- 🧝 Legacy of Gauls <sup>celtic</sup> <i>(Gaulois)</i>
 - 🏰 Heritage of the Frankish Kingdom <i>(Royaume des Francs / Regnum Francorum)</i>
 - 🏰 Heritage of the Carolingian Empire <i>(Empire Carolingien / Universum Regnum)</i>
 - 🏰 Heritage of the Kingdom of France <i>(Royaume de France / Reaume de France)</i>

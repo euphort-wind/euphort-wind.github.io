@@ -181,9 +181,9 @@ Hej! Here's a glimpse into my experiences in majestic Finland, which I visited i
   - 2️⃣🎙️ Joik Singing <i>(Joiku / Luohte)</i>
   - 2️⃣🪕 Musical Instrument: Fadno <i>(Fadno / Fadno)</i>
   - 2️⃣👘 Garb: Beaska & Four Winds Hat <i>(Beaska ja Neljäntuulenlakki / Muoddá ja Čiehgahpir)</i>
-- 🧝 Legacy of Finns Proper<sup>finnic</sup> <i>(Varsinaissuomalaiset)</i>
-- 🧝 Legacy of Tavastians<sup>finnic</sup> <i>(Hämäläiset)</i>
-- 🧝 Legacy of Karelians<sup>finnic</sup> <i>(Karjalaiset)</i>
+- 🧝 Legacy of Finns Proper <sup>finnic</sup> <i>(Varsinaissuomalaiset)</i>
+- 🧝 Legacy of Tavastians <sup>finnic</sup> <i>(Hämäläiset)</i>
+- 🧝 Legacy of Karelians <sup>finnic</sup> <i>(Karjalaiset)</i>
 
 
 <b>🎊 Authentic holidays & celebrations:</b>

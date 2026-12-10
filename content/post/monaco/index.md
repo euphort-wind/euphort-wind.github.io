@@ -109,6 +109,7 @@ Hej! Here's a glimpse into my experiences in luxurious Monaco, which I visited i
 - 🎑 Ciaraviyù Ritual <i>(Ciaraviyù)</i>
 - 💃 La Palladienne's Folk Dance <i>(Danse de la Palladienne)</i>
 - 🏰 Heritage of the Lordship of Monaco <i>(Seigneurie de Monaco)</i>
+- 🧝 Legacy of Ligures <sup>ligurian</sup> <i>(Ligures)</i> 
 
 
 <b>🎊 Authentic holidays & celebrations:</b>

@@ -190,7 +190,8 @@ Hej! Here's a glimpse into my experiences in elegant Austria, which I visited in
 - 🎑 Ebenseer Glöcklerlauf Ritual <i>(Ebenseer Glöcklerlauf)</i>
 - 💃 Ländler Dance <i>(Ländler)</i> 
 - 🪕 Musical Instrument: Steirische Harmonika <i>(Steirische Harmonika)</i> 
-- 👘 Garb: Steireranzug & Bregenzerwälder Juppe <i>(Steireranzug und Bregenzerwälder Juppe)</i> 
+- 👘 Garb: Steireranzug & Bregenzerwälder Juppe <i>(Steireranzug und Bregenzerwälder Juppe)</i>
+- 🏰 Heritage of the Kingdom of Noricum <i>(Königreich Norikum)</i> 
 - 🏰 Heritage of the Duchy of Austria <i>(Herzogtum Österreich / Ducatus Austriae)</i>
 - 🏰 Heritage of the Archduchy of Austria <i>(Erzherzogtum Österreich / Archiducatus Austriae)</i> 
   - 👑 Title of Archduke <i>(Erzherzog)</i> 

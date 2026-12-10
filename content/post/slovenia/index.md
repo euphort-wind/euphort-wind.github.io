@@ -129,6 +129,7 @@ Hej! Here's a glimpse into my experiences in tranquil Slovenia, which I visited 
 - 🎑 Kurentija Ritual <i>(Kurentija)</i>
 - 💃 Štajeriš Dance <i>(Štajeriš)</i>
 - 👘 Garb: Gorenjska Avba <i>(Gorenjska Avba)</i> 
+- 🧝 Legacy of Carantanians <i>(Karantanci)</i> 
 - 🏰 Heritage of the Carantanian Principality <i>(Karantanija / *Korǫtanъ)</i>
 <br>
 <u>Upper Carniola - Regional Special:</u> 
