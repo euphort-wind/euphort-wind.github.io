@@ -45,6 +45,29 @@ jobs:
       - name: Setup Pages
         id: pages
         uses: actions/configure-pages@v3
+      - name: Resize gallery photos for the web
+        run: |
+          photos="assets/media/albums"
+          if [[ ! -d "$photos" ]]; then
+            echo "::error::Gallery folder $photos is missing. Check the album path."
+            exit 1
+          fi
+          matches=(-type f '(' -iname '*.jpg' -o -iname '*.jpeg' ')')
+          count=$(find "$photos" "${matches[@]}" -printf '.' | wc -c)
+          echo "Found $count gallery JPEGs in $photos"
+          if (( count == 0 )); then
+            echo "::error::No JPEGs found in the gallery folder."
+            exit 1
+          fi
+          if ! command -v mogrify >/dev/null; then
+            sudo apt-get update -qq
+            sudo apt-get install -y imagemagick
+          fi
+          echo "Album size before resizing"
+          du -sh "$photos"
+          find "$photos" "${matches[@]}" -exec mogrify -auto-orient -resize '1920x1920>' -quality 82 {} +
+          echo "Album size after resizing"
+          du -sh "$photos"
       - name: Build with Hugo
         env:
           HUGO_ENVIRONMENT: production
