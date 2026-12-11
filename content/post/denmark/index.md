@@ -163,7 +163,7 @@ Hej! Here's a glimpse into my experiences in marvelous Denmark, which I visited 
 - 🎨 Tønder Lace <i>(Tønderknipling)</i>
 - 🎨 Hedebo Embroidery <i>(Hedebosyning)</i>
 - 🎑 Gækkebrev Easter Ritual <i>(Gækkebrev)</i>
-- 🎑 Cinnamon Birthday Ritual <i>(Kanelsvend)</i>
+- 🎑 Cinnamon 25<sup>th</sup> Birthday Ritual <i>(Kanelsvend)</i>
 - 🏓 Daldøs Game <i>(Daldøs)</i>
 - 🏓 Danish Longball Game <i>(Langbold)</i>
 - 🃏 Call-Ace Whist Card Game <i>(Esmakker Whist)</i>

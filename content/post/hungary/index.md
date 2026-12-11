@@ -166,8 +166,8 @@ Hej! Here's a glimpse into my experiences in picturesque Hungary, which I visite
 - 🛠️ Zsolnay Porcelain Manufacturing <i>(Zsolnay Porcelánmanufaktúra)</i>
 - 🎨 Halas Lace <i>(Halasi Csipke)</i>
 - 🎨 Kalocsa Embroidery <i>(Kalocsai Hímzés)</i>
+- 🏃🏻 Táncház Dancing Tradition <i>(Táncház)</i>
 - 🃏 Ulti Card Game <i>(Rablóulti)</i>
-- 🎑 Táncház Dance Ritual <i>(Táncház)</i>
 - 🎑 Busó-Walking Ritual <i>(Busójárás)</i>
 - 💃 Csárdás Dance <i>(Csárdás)</i>
 - 💃 Verbunkos Dance <i>(Verbunkos)</i>

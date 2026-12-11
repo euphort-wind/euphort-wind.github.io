@@ -194,7 +194,7 @@ Hej! Here's a glimpse into my experiences in magical Norway, which I visited in 
 - 🏃🏻 Telemark Skiing Tradition <i>(Telemarkskjøring)</i>
 - 🏓 Basse Game <i>(Basse)</i>
 - 🃏 Gnav Card Game <i>(Gnav)</i>
-- 🎑 Julebukking Ritual <i>(Julebukking)</i>
+- 🎑 Julebukking Christmas Ritual <i>(Julebukking)</i>
 - 💃 Halling Dance <i>(Lausdans)</i>
 - 🪕 Musical Instrument: Hardanger Fiddle <i>(Hardingfele)</i>
 - 👘 Garb: Bunad & Sølje <i>(Bunad og Sølje)</i>

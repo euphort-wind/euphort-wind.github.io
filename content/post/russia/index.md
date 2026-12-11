@@ -426,7 +426,6 @@ Hej! Below are some notes on what I tasted, saw, and listened to in Russia.
 - 🏓 Gorodki Game <i>(Городки)</i>
 - 🏓 Lapta Game <i>(Лапта)</i>
 - 🃏 Durak Card Game <i>(Дурак)</i>
-- 🎑 Sit-before-a-Trip Ritual <i>("Посидеть на Дорожку")</i>
 - 💃 Khorovod Dance <i>(Хоровод)</i>
 - 🎙️ Chastushka Songs <i>(Частушки)</i>
 - 🪕 Musical Instrument: Balalaika <i>(Балалайка)</i>  
