@@ -161,7 +161,6 @@ Hej! Here's a glimpse into my experiences in enchanting Croatia, which I visited
 - 🎑 Zvončari Ritual <i>(Zvončari)</i>
 - 🪕 Musical Instrument: Tamburica <i>(Tamburica)</i>
 - 👘 Garb: Cravat & Šibenik Cap <i>(Kravata i Šibenska Kapa)</i>  
-- 🧝 Legacy of Illyrians <i>(Iliri)</i>
 - 🏰 Heritage of the Duchy of Croatia <i>(Kneževina Hrvatska / ⰽⰐⰵⰶⰵⰲⰻⰐⰰ ⱈⱃⰲⰰⱅⱄⰽⰰ)</i>
   - 📜 Glagolitic Script <i>(Hrvatska Glagoljica / ⰳⰾⰰⰳⱁⰾⰻⱌⰰ)</i>
   - 🏛️ Croatian Pre-Romanesque Architecture <i>(Starohrvatska Arhitektura / ⰰⱃⱈⰻⱅⰵⰽⱅⱆⱃⰰ)</i>

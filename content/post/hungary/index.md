@@ -173,7 +173,7 @@ Hej! Here's a glimpse into my experiences in picturesque Hungary, which I visite
 - 💃 Verbunkos Dance <i>(Verbunkos)</i>
 - 🪕 Musical Instrument: Cimbalom <i>(Cimbalom)</i>
 - 👘 Garb: Bocskai Coat & Attila <i>(Bocskai Öltöny és Atilla)</i>
-- 👲 Legacy of Ancient Magyars <i>(Ősmagyarok / <bdi style="direction: rtl;">𐳘𐳀𐳍𐳀𐳢𐳛𐳐</bdi>)</i>
+- 👲 Legacy of Ancient Magyar Tribes <i>(Ősmagyarok / <bdi style="direction: rtl;">𐳘𐳀𐳍𐳀𐳢𐳛𐳐</bdi>)</i>
   - 🦉 Concept: Égig Érő Fa <i>(Égig Érő Fa / <bdi style="direction: rtl;">𐳉𐳍𐳉𐳍 𐳉𐳢𐳛 𐳙𐳀</bdi>)</i>
   - 🕯️ Old Hungarian Shamanism <i>(Táltoshit / <bdi style="direction: rtl;">𐳓𐳀𐳗𐳓𐳞𐳤𐳋𐳓</bdi>)</i>
   - 📜 Old Hungarian Runic Alphabet <i>(Székely-Magyar Rovásírás / <bdi style="direction: rtl;">𐲥𐳋𐳓𐳉𐳗-𐳘𐳀𐳎𐳀𐳢 𐳢𐳛𐳮𐳁𐳤</bdi>)</i>

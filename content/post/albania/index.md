@@ -151,17 +151,25 @@ Hej! Here's a glimpse into my experiences in picturesque Albania, which I visite
 - 🎙️ Albanian Iso-Polyphonic Music <i>(Iso-Polifonia Shqiptare)</i>
 - 🪕 Musical Instrument: Çifteli <i>(Çiftelia)</i>
 - 👘 Garb: Xhubleta & Xhamadan <i>(Xhubleta dhe Xhamadan)</i>
+- 🧝 Legacy of Illyrians <i>(Ilirët)</i>
 - 🏰 Heritage of the Principality of Arbanon <i>(Principata e Arbrit / Arbanum)</i>
 - 🏰 Heritage of the League of Lezhë <i>(Lidhja e Lezhës)</i>
 - 🏰 Heritage of the Kingdom of Albania <i>(Mbretëria e Arbërisë)</i>
 
 <b>🎊 Authentic holidays & celebrations:</b>
 - 🫕 Dita e Verës <i>(Verëza)</i>. Month: March
-- 🗽 Independence Day of Albania <i>(Dita e Pavarësisë)</i>. Month: November
+- 🗽 Alphabet Day <i>(Dita e Alfabetit)</i>. Month: November
+- 🗽 Independence Day of Albania <i>(Dita e Pavarësisë)</i>. Month: November</br>
+<u>Tirana - Regional Special:</u> 
+- 🗽 Peza n'Fest <i>(Peza n’Fest)</i>. Month: September</br>
+<u>Durrës - Regional Special:</u>
+- 🫕 Olive Festival <i>(Festa e Ullirit)</i>. Month: October 
+- 💃 International Folk Dance and Music Festival <i>(Durrës Fest)</i>. Month: August or September 
+- 🎪 Krujë Skanderbeg Festival <i>(Festivali Gjergj Kastrioti Skënderbeu)</i>. Month: August 
 
 
-<b>💐 National flower: </b> 
-- Red Poppy <i>(Lulëkuqe)</i>
+<b>💐 National flower:</b> 
+- <b>Red Poppy <i>(Lulëkuqe)</i></b> 
 
 
 <b>🦉 Local wisdom:</b> "Only two men can disrupt an assembly: one who know and doesn't speak, and the other who doesn't know and speak." / <i>"Dy burra mund ta prishin kuvendin: njëri që di dhe nuk flet dhe tjetri që s’di dhe flet."</i> — Albanian proverb
