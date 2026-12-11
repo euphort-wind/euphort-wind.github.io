@@ -265,8 +265,8 @@ Hej! Here's a glimpse into my experiences in resplendent Spain, which I visited 
   - 🏘️ Masies <i>(Masías / Masies)</i>
   - 🏛️ Catalan Modernisme Architecture <i>(Modernismo Catalán / Modernisme Català)</i>
   - 🎨 Trencadís Mosaics <i>(Trencadís / Trencadís)</i>
+  - 🏃🏻 Catalan Human Tower Tradition <i>(Castells / Castells)</i>
   - 🏓 Patacó Game <i>(Patacó / Patacó)</i>
-  - 🎑 Catalan Human Tower Ritual <i>(Castells / Castells)</i>
   - 🎭 Els Pastorets Performance <i>(Los Pastorcillos / Els Pastorets)</i>
   - 💃 Sardana Dance <i>(Sardana / Sardana)</i>
   - 💃 Catalan Rumba Dance <i>(Rumba Catalana / Rumba Catalana)</i>
