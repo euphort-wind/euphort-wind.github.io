@@ -37,9 +37,9 @@ outputs:
   section: [HTML, RSS]
 imaging:
   resampleFilter: lanczos
-  quality: 100
+  quality: 90
   anchor: center 
-timeout: 600000
+timeout: 700000
 taxonomies:
   tag: tags
   category: categories

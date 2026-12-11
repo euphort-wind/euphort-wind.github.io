@@ -64,27 +64,31 @@ Hej! Here's a glimpse into my experiences in charming Andorra, which I visited i
 1. Andorra la Vella
     - Old Town Andorra la Vella <i>(Barri Antic)</i>
     - Rec del Solà Trail <i>(Rec del Solà)</i>
+    - Rec de l'Obac Trail <i>(Rec de l'Obac)</i>
     - Casa de la Vall <i>(Casa de la Vall)</i>
-    - Església de Sant Esteve <i>(Església de Sant Esteve)</i>
-    - Ball del Contrapàs Monument <i>(Ball del Contrapàs)</i>
     - Meritxell Avenue <i>(Avinguda Meritxell)</i>
     - Plaça del Poble <i>(Plaça del Poble)</i>
     - Central Park <i>(Parc Central)</i>
-    - Nobility of Time Monument <i>(La Noblesse du Temps)</i>
-    - Paris Bridge <i>(Pont de París)</i>
+    - Pont de París  <i>(Pont de París)</i>
     - Seven Poets Monument <i>(7 Poetes)</i>
+    - Espai Columba Museum <i>(Espai Columba)</i> 
+    - Nobility of Time Monument <i>(La Noblesse du Temps)</i>
+    - Església de Sant Esteve <i>(Església de Sant Esteve)</i>
+    - Ball del Contrapàs Monument <i>(Ball del Contrapàs)</i>
+    - Parliament of Andorra <i>(Nova seu del Consell General)</i>
 2. Escaldes-Engordany
     - Carlemany Avenue <i>(Avinguda Carlemany)</i>
-    - Caldea Spa Complex <i>(Centre Termolúdic Caldea)</i>
     - Pont d'Engordany <i>(Pont d'Engordany)</i>
     - Plaça Santa Anna <i>(Plaça Santa Anna)</i>
+    - Caldea Spa Complex <i>(Centre Termolúdic Caldea)</i>
     - Església de Sant Pere Màrtir <i>(Església de Sant Pere Màrtir)</i>
+    - Infantil Prat del Roure Park <i>(Parc Infantil Prat del Roure)</i>  
     - Escaldes-Engordany Centre of Art <i>(Centro de Arte de Escaldes-Engordany)</i>
-    - Infantil Prat del Roure Park <i>(Parc Infantil Prat del Roure)</i>    
 3. La Massana
-    - Casa Raubert Cheese Factory <i>(Casa Raubert)</i>
     - Museo del Comic <i>(Museo del Comic)</i>
     - Farga Rossell <i>(Farga de Rossell)</i>
+    - Casa Rull Museum <i>(Museu Casa Rull)</i>
+    - Casa Raubert Cheese Factory <i>(Casa Raubert)</i>
     - Església de Sant Iscle i Santa Victòria <i>(Església de Sant Iscle i Santa Victòria)</i>
 {{< /spoiler >}}
 
@@ -109,40 +113,39 @@ Hej! Here's a glimpse into my experiences in charming Andorra, which I visited i
 
 
 <b>🎬 Local movies:</b>
-- Impacto <i>(Impacto)</i>. Year: 2017. Genre: short / drama
-- Le Blizzard <i>(Le Blizzard)</i>. Year: 2019. Genre: short / drama 
-- Under the Ice <i>(Under the Ice)</i>. Year: 2021. Genre: short / horror
+- 🕵️ Impacto <i>(Impacto)</i>. Year: 2017. Genre: short / thriller
+- 🪄 Le Blizzard <i>(Le Blizzard)</i>. Year: 2019. Genre: short / fantasy 
+- 🥲 Under the Ice <i>(Under the Ice)</i>. Year: 2021. Genre: short / drama
  
 
 <b>🪔 Authentic features:</b>
 - 🐦‍🔥 Andorran Folklore <i>(Folklore d'Andorra)</i>
 - 👑 Title of Co-Prince <i>(Copríncep)</i>
+- ⛩️ Andorran Creus de Terme <i>(Creus de Terme d'Andorra)</i>
 - 🏘️ Andorran Bordes <i>(Bordes)</i>
-- 🏛️ Andorran Romanesque Architecture <i>(Arquitectura Romànica Andorrana)</i>
 - 🏃🏻 Hiking Tradition <i>(Senderisme)</i>
 - 🎑 Ball de l’Ossa d’Encamp Ritual <i>(Ball de l’Ossa d’Encamp)</i>
 - 🎑 Ball de l'Última Ossa d'Ordino Ritual <i>(Ball de l'Última Ossa d'Ordino)</i>
 - 💃 Marratxa Dance <i>(Marratxa)</i>
 - 💃 Contrapàs Dance <i>(Contrapàs)</i>
 - 🪕 Musical Instrument: Sac de Gemecs <i>(Buna)</i>
-- 🏰 Heritage of the Hispanic March <i>(Marca Hispànica)</i>
 
 
 
 <b>🎊 Authentic holidays & celebrations:</b>
-- National Day of Andorra <i>(Mare de Déu de Meritxell)</i>. Month: September
-- Constitution Day <i>(Dia de la Constitució)</i>. Month: March
-- Falles of the Pyrenees <i>(Falles del Pirineu)</i>. Month: June<br> 
+- 🗽 National Day of Andorra <i>(Mare de Déu de Meritxell)</i>. Month: September
+- 🗽 Constitution Day <i>(Dia de la Constitució)</i>. Month: March
+- 🏃🏻 Falles of the Pyrenees <i>(Falles del Pirineu)</i>. Month: June<br> 
 <u>Andorra la Vella - Regional Special:</u> 
-- Andorra la Vella Annual Festival <i>(Festa Major de Sant Vicenç)</i>. Month: August<br>
+- 🎪 Andorra la Vella Annual Festival <i>(Festa Major de Sant Vicenç)</i>. Month: August<br>
 <u>Escaldes-Engordany - Regional Special:</u> 
-- Escaldes–Engordany Annual Festival <i>(Festa Major d’Escaldes-Engordany)</i>. Month: August<br>
+- 🎪 Escaldes–Engordany Annual Festival <i>(Festa Major d’Escaldes-Engordany)</i>. Month: August<br>
 <u>La Massana - Regional Special:</u> 
-- La Massana Annual Festival <i>(Festa Major de la Massana)</i>. Month: August
+- 🎪 La Massana Annual Festival <i>(Festa Major de la Massana)</i>. Month: August
 
 
 <b>💐 National flower: </b>
-- Poet's Narcissus <i>(Grandalla)</i>
+- <b>Poet's Narcissus <i>(Grandalla)</i></b>
 
 
 <b>🦉 Local wisdom:</b> "If the peak is covered in clouds, bad weather will come to the capital." / <i>"Quan Carroi es posa el capell, pluja o neu a la vall del Consell."</i> — Andorran proverb
