@@ -121,7 +121,7 @@ Hej! Here's a glimpse into my experiences in tranquil Slovenia, which I visited 
 
 
 <b>🪔 Authentic features:</b>
-- 🐦‍🔥 Slovene Mythology <i>(Slovenska Mitologija)</i>
+- 🐦‍🔥 Slovene Folklore <i>(Slovenska Folklora)</i>
 - 🏺 Painted Beehive Panels <i>(Panjske Končnice)</i>
 - 🏘️ Slovene Hayracks <i>(Kozólci)</i>
 - 🎨 Idrija Lace <i>(Idrijska Čipka)</i>

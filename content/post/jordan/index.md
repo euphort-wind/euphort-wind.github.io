@@ -125,14 +125,14 @@ Hej! Here's a glimpse into my experiences in ancient Jordan, which I visited in 
 - 🚹 Culture of Bedouins <i>(<bdi style="direction: rtl;">البدو</bdi>)</i>
   - 🚹🦉 Concept: Sharaf <i>(<bdi style="direction: rtl;">شرف</bdi>)</i> 
   - 🚹🦉 Concept: Ird <i>(<bdi style="direction: rtl;">عرض</bdi>)</i>
-  - 🚹🐦‍🔥 Nabaṭī Poetry <i>(<bdi style="direction: rtl;">الشعر النبطي</bdi>)</i>
   - 🚹👑 Title of Bedouin Sheikh <i>(<bdi style="direction: rtl;">شيخ بدوي</bdi>)</i>
   - 🚹👑 System of Bedouin Tribes <i>(<bdi style="direction: rtl;">عشائر البدو</bdi>)</i>
   - 🚹🏺 Bedouin Camel Saddles <i>(<bdi style="direction: rtl;">سروج الجِمال البدوية</bdi>)</i>
   - 🚹🏘️ Bedouin Tents <i>(<bdi style="direction: rtl;">بيت الشَّعَر</bdi>)</i>
   - 🚹🎨 Al Sadu Weaving <i>(<bdi style="direction: rtl;">حياكة السدو</bdi>)</i>
   - 🚹🏃🏻 Camel Racing Tradition <i>(<bdi style="direction: rtl;">سباق الهجن</bdi>)</i> 
-  - 🚹🎭 As-Samer Performance <i>(<bdi style="direction: rtl;">السامر</bdi>)</i> 
+  - 🚹🎭 As-Samer Performance <i>(<bdi style="direction: rtl;">السامر</bdi>)</i>
+  - 🚹🎭 Sha'irs & Nabaṭī Poetry <i>(<bdi style="direction: rtl;">الشعراء والشعر النبطي</bdi>)</i>
   - 🚹💃 Al-Daha Dance <i>(<bdi style="direction: rtl;">الدَّحّة</bdi>)</i>
 - 👲 Legacy of Judham <i>(<bdi style="direction: rtl;">بنو جذام</bdi>)</i>
 - 👲 Legacy of Ghassanids <i>(<bdi style="direction: rtl;">الغساسنة</bdi>)</i>

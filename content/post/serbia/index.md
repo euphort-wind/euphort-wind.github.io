@@ -168,9 +168,9 @@ Hej! Here's a glimpse into my experiences in fascinating Serbia, which I visited
 - 👘 Garb: Šajkača & Opanci <i>(Шајкача и Опанци)</i>
 - 🏰 Heritage of the Grand Principality of Serbia <i>(Великожупанска Србија)</i>
 - 🏰 Heritage of the Kingdom of Serbia <i>(Краљевина Србија)</i>
-  - 🐦‍🔥 Serbian Epic Poetry <i>(Српске Епске Народне Песме)</i>
   - 👑 System of Zadrugas <i>(Задруге)</i>
   - 🏛️ Raška-Style Architecture <i>(Рашки Стил)</i>
+  - 🎭 Guslars & Serbian Epic Poetry <i>(Гуслари и Српске Епске Народне Песме)</i>
 - 🏰 Heritage of the Serbian Empire <i>(Српско Царство)</i>
 - 🏰 Heritage of the Serbian Despotate <i>(Српска Деспотовина)</i>
 - 🏰 Heritage of the Principality of Serbia <i>(Књажество Србија)</i>

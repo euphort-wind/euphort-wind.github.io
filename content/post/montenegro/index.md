@@ -149,14 +149,14 @@ Hej! Here's a glimpse into my experiences in unique Montenegro, which I visited 
 - 🏰 Heritage of the Kingdom of Duklja <i>(Дукља / Διόκλεια)</i>
 - 🏰 Heritage of the Kingdom of Zeta <i>(Зета)</i>
 - 🏰 Heritage of the Prince-Bishopric of Montenegro <i>(Митрополство Црногорско)</i>
-  - 🐦‍🔥 Montenegrin Epic Poetry <i>(Црногорска Епска Поезија)</i>
   - 👑 System of Montenegrin Tribes <i>(Племена Црне Горе)</i>
   - 👑 Title of Vladika <i>(Владика)</i>
+  - 🎭 Guslars & Montenegrin Epic Poetry <i>(Гуслари и Црногорска Епска Поезија)</i>
 - 🏰 Heritage of the Principality of Montenegro <i>(Књажевина Црна Гора)</i>
 - 🏰 Heritage of the Kingdom of Montenegro <i>(Краљевина Црна Гора)</i>
 <br>
 <u>Coastal Montenegro - Regional Special:</u> 
-- 🐦‍🔥 Legends of Kotor <i>(Легенде о Настанку Котора)</i>
+- 🐦‍🔥 Legend of Kotor <i>(Легенде о Настанку Котора)</i>
 - 🎨 Dobrota Lace <i>(Добротска Чипка)</i>
 
 

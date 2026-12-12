@@ -153,7 +153,6 @@ Hej! Here's a glimpse into my experiences in enchanting Croatia, which I visited
 <b>🪔 Authentic features:</b>
 - 🦉 Concept: Fjaka <i>(Fjaka)</i>
 - 🎙️ Ojkanje Singing <i>(Ojkanje)</i>
-- 🐦‍🔥 Story of Klepetan & Malena <i>(Klepetan i Malena)</i>
 - 🐦‍🔥 Croatian Folklore <i>(Hrvatski Folklor)</i>
 - 🏘️ Kažun Buildings <i>(Kažuni)</i>
 - 🎨 Sicanje Tattooing <i>(Sicanje)</i>

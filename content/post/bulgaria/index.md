@@ -195,7 +195,7 @@ Hej! Here's a glimpse into my experiences in spectacular Bulgaria, which I visit
 
 <b>🪔 Authentic features:</b>
 - 📜 Cyrillic Alphabet <i>(Кирилица)</i>
-- 🐦‍🔥 Bulgarian Mythology <i>(Българската Митология)</i>
+- 🐦‍🔥 Bulgarian Folklore <i>(Български Фолклор)</i>
 - 🏺 Rose-Oil Muskals <i>(Мускали)</i>
 - 🏘️ Chitalishte Buildings <i>(Читалища)</i>
 - 🏛️ Bulgarian Revival Architecture <i>(Възрожденска Архитектура)</i>

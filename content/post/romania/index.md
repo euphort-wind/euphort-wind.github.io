@@ -242,8 +242,8 @@ Hej! Here's a glimpse into my experiences in fabulous Romania, which I visited i
   - #️⃣🏘️ Romani Wagons <i>(Căruțe Rome / Vurdona)</i>
   - #️⃣🏘️ Romani Palaces <i>(Palate Rome / Romane Palata)</i>
   - #️⃣🛠️ Kalderash Coppersmithing <i>(Căldărărie Kalderash / Kalderash Sastripe)</i>
-  - #️⃣🎭 Drabardi and Fortune-Telling <i>(Drabardi și Prezicerea Viitorului / Drabardi thaj Drabaripen)</i> 
-  - #️⃣🎙️ Lăutari & Lăutărească Music <i>(Lăutari și Muzica Lăutărească / Baśavne thaj Lavutărengi Muzika)</i> 
+  - #️⃣🎭 Drabardi & Fortune-Telling <i>(Drabardi și Prezicerea Viitorului / Drabardi thaj Drabaripen)</i> 
+  - #️⃣🎙️ Lăutărească Music <i>(Muzica Lăutărească / Lavutărengi Muzika)</i> 
   - #️⃣👘 Garb: Romani Dress & Diklo <i>(Portul Romilor și Diklo / Romane Gada thaj Diklo)</i> 
 - 🧝 Legacy of Dacians <i>(Dacii)</i>
 - 👲 Legacy of Gepids <i>(Gepizi)</i>
@@ -254,13 +254,13 @@ Hej! Here's a glimpse into my experiences in fabulous Romania, which I visited i
 - 🏰 Heritage of the Kingdom of Romania <i>(Regatul României)</i><br>
 <u>Covasna - Regional Special:</u> 
 - *️⃣ Culture of Székelys <i>(Secui / Székelyek)</i>
-  - *️⃣🐦‍🔥 Székely Ballads <i>(Balade Secuiești / Székely Balladák)</i>
   - *️⃣👑 System of Székely Clans <i>(Clanurile Secuiești / Székely Nemzetségek)</i>
   - *️⃣👑 Title of Primor <i>(Primor Secuiesc / Lófő)</i>
   - *️⃣⛩️ Székely Gates <i>(Porți Secuiești / Székelykapuk)</i>
   - *️⃣⛩️ Kopjafa Wooden Pillars <i>(Stâlpi Funerari / Kopjafák)</i>
   - *️⃣🏘️ Borvíz Pavilions <i>(Pavilioane de apă Minerală / Borvízpavilonok)</i>
   - *️⃣💃 Legényes Dance <i>(Feciorească / Legényes)</i>
+  - *️⃣🎙️ Székely Ballads <i>(Balade Secuiești / Székely Balladák)</i>
   - *️⃣🪕 Musical Instrument: Ütőgardon <i>(Gordună / Ütőgardon)</i>
   - *️⃣👘 Garb: Székely Hat <i>(Pălărie Secuiască / Székely Kalap)</i>
 - ⛰️ Covasna Mofettes <i>(Mofetele din Covasna / Kovásznai Mofetták)</i><br>

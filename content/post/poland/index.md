@@ -268,7 +268,7 @@ Hej! Here's a glimpse into my experiences in incredible Poland, which I visited 
 <u>Pomerania - Regional Special:</u>
 - 🛠️ Baltic Amber Crafting <i>(Bursztyniarstwo)</i>
 - 9️⃣ Culture of Kashubians <i>(Kaszubi / Kaszëbi)</i>
-  - 9️⃣🐦‍🔥 Kashubian Mythology <i>(Mitologia Kaszubska / Kaszëbskô Mitologiô)</i>
+  - 9️⃣🐦‍🔥 Kashubian Folklore <i>(Folklor Kaszubski / Kaszëbsczi Folklór)</i>
   - 9️⃣🎨 Kashubian Embroidery <i>(Haft Kaszubski / Kaszëbsczi Wësziwk)</i>
   - 9️⃣🃏 Baśka Card Game <i>(Baśka / Baszka)</i>
   - 9️⃣🎑 Kashubian Gwiôzdka Ritual <i>(Kaszubska Gwiazdka / Gwiôzdka)</i>
@@ -281,6 +281,7 @@ Hej! Here's a glimpse into my experiences in incredible Poland, which I visited 
 <u>Silesia - Regional Special:</u>
 - ⛩️ Katowice Beboks <i>(Katowickie Beboki / Katowicke Beboki)</i>
 - 🔟 Culture of Silesians <i>(Ślązacy / Ślůnzoki)</i>
+  - 🔟🐦‍🔥 Silesian Folklore <i>(Folklor Śląski / Ślōnski Folklor)</i>
   - 🔟🏘️ Familok Houses <i>(Familoki / Familoki)</i>
   - 🔟🎑 Leading the Bear Ritual <i>(Wodzenie Niedźwiedzia / Wodzynie Bera)</i>
   - 🔟💃 Trojak Dance <i>(Trojak / Trojok)</i>
@@ -297,6 +298,7 @@ Hej! Here's a glimpse into my experiences in incredible Poland, which I visited 
 - 💃 Krakowiak Dance <i>(Krakowiak)</i>
 - 👘 Garb: Krakuska Hat <i>(Czapka Krakowska)</i>
 - 🔢 Culture of Gorals <i>(Górale / Górole)</i>
+  - 🔢🐦‍🔥 Goral Folklore <i>(Folklor Góralski)</i>
   - 🔢🏺 Goral Shepherd’s Axes <i>(Ciupagi)</i>
   - 🔢🏛️ Zakopane-Style Architecture <i>(Styl Zakopiański)</i>
   - 🔢🎨 Parzenica Embroidery <i>(Parzenica)</i>

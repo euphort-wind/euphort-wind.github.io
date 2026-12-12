@@ -63,37 +63,51 @@ Hej! Here's a glimpse into my experiences in resilient Bosnia and vibrant Herzeg
 {{< spoiler text="Click to view" >}}
 1. Sarajevo
     - Baščaršija <i>(Baščaršija)</i>
-    - Latin Bridge <i>(Latinska Ćuprija)</i>
-    - National Gallery <i>(Umjetnička Galerija)</i>
-    - Emperor's Mosque <i>(Careva Džamija)</i>
-    - Sarajevo Brewery <i>(Sarajevska Pivara)</i>
+    - Sebilj Fountain <i>(Sebilj)</i>
     - At Mejdan Park <i>(At Mejdan)</i>
+    - Latin Bridge <i>(Latinska Ćuprija)</i>
+    - Emperor's Mosque <i>(Careva Džamija)</i>
     - Ferhadija Street <i>(Ulica Ferhadija)</i>
-    - Gradska Tržnica Markale <i>(Gradska Tržnica Markale)</i>
-    - Sacred Heart Cathedral <i>(Katedrala Srca Isusova)</i>
-    - Gazi Husrev-Beg's Bezistan <i>(Gazi Husrev-Begov Bezistan)</i>
+    - Sarajevo Brewery <i>(Sarajevska Pivara)</i>
+    - National Gallery <i>(Umjetnička Galerija)</i>
     - Sarajevo City Hall <i>(Gradska Vijećnica)</i>
+    - Sarajevo Clock Tower <i>(Sarajevska Sahat-Kula)</i>
+    - Sacred Heart Cathedral <i>(Katedrala Srca Isusova)</i>
+    - Gradska Tržnica Markale <i>(Gradska Tržnica Markale)</i>
+    - Gazi Husrev-Beg Mosque <i>(Gazi Husrev-Begova Džamija)</i>
+    - Gazi Husrev-Beg's Bezistan <i>(Gazi Husrev-Begov Bezistan)</i>
+    - National Museum of Bosnia and Herzegovina <i>(Zemaljski Muzej Bosne i Hercegovine)</i>
 2. Mostar
     - Old Bridge <i>(Stari Most)</i>
+    - Tara Tower <i>(Kula Tara)</i>
+    - Bišćević House <i>(Bišćevića Kuća)</i>
+    - Hadži-Kurtova Mosque <i>(Tabačica)</i>
     - Kujundžiluk Bazaar <i>(Kujundžiluk)</i>
-    - Karađoz Beg Mosque <i>(Karađoz-Begova Džamija)</i>
-    - Muslibegović House <i>(Muslibegovićeva Kuća)</i>
     - Mostar Crooked Bridge <i>(Kriva Ćuprija)</i>
-    - Hadži-Kurtova Mosque <i>(Tabačica)</i> 
-3. Blagaj
-    - Blagaj Tekke <i>(Blagaj Tekija)</i>
+    - Muslibegović House <i>(Muslibegovićeva Kuća)</i>
+    - Karađoz Beg Mosque <i>(Karađoz-Begova Džamija)</i>
+    - Koski Mehmed Pasha Mosque <i>(Koski Mehmed-Pašina Džamija)</i>
+3. Blagaj (Mostar)
     - Vrelo Bune <i>(Vrelo Bune)</i>
-4. Kravice 
+    - Blagaj Tekke <i>(Blagaj Tekija)</i>
+    - Velagić House Complex <i>(Velagićevina)</i>
+    - Karađoz-Beg Bridge <i>(Karađoz-Begov Most)</i>
+    - Stjepan Grad Fortress <i>(Stari Grad Blagaj)</i>
+4. Kravice (Ljubuški)
     - Kravice Waterfalls <i>(Slapovi Kravice)</i>
-5. Počitelj
-    - Počitelj Citadel <i>(Počiteljska Tvrđava)</i>
-    - Gavrankapetanović House <i>(Gavrankapetanovića Kuća)</i>
+5. Počitelj (Čapljina)
     - Počitelj Clock Tower <i>(Sahat Kula)</i>
+    - Počitelj Citadel <i>(Počiteljska Tvrđava)</i>
+    - Hajji Alija Mosque <i>(Hadži Alijina Džamija)</i>
+    - Ottoman Hammam of Počitelj <i>(Hamam u Počitelju)</i>
+    - Gavrankapetanović House <i>(Gavrankapetanovića Kuća)</i>
+    - Šišman Ibrahim Pasha Madrasa <i>(Šišman Ibrahim-Pašina Medresa)</i>
+    - Historic Walled Town of Počitelj <i>(Historijsko Urbano Područje Počitelja)</i>
 {{< /spoiler >}}  
 
 
 <b>🎧 Local musicians: </b>
-- 🇧🇦 Božo Vrećo (singer). Genre: sevdah
+- 🇧🇦 Božo Vrećo (singer). Genre: electronic sevdah
 - 🇧🇦 Letu Štuke (band). Genre: rock
 - 🇧🇦 Džejla Ramović (singer). Genre: pop
 - 🇧🇦 Dino Merlin (singer). Genre: rock
@@ -104,7 +118,9 @@ Hej! Here's a glimpse into my experiences in resilient Bosnia and vibrant Herzeg
 
 
 <b>🎚️ Contribution to Electronic Music: </b>
-- Balkan Beats. Originated: mid-1990s
+- 🇧🇦 Electronic Sevdah. Originated: early-2000s
+- 🌐 Balkan Beats. Originated: mid-1990s
+
 
 
 <b>🍽️ Local food & drinks: </b>
@@ -114,32 +130,40 @@ Hej! Here's a glimpse into my experiences in resilient Bosnia and vibrant Herzeg
 - 🥘 Sataraš <i>(Sataraš)</i>
 - 🥘 Bosnian Pot <i>(Bosanski Lonac)</i>
 - 🥘 Ćevapi <i>(Ćevapi)</i>
+- 🥘 Kljukuša <i>(Kljukuša)</i>
+- 🥘 Bosnian Klepe <i>(Klepe)</i>
+- 🥘 Čimbur <i>(Čimbur s Mesom)</i>
 - 🍰 Tufahija <i>(Tufahija)</i>
 - 🍰 Hurmašice <i>(Hurmašice)</i>
+- 🍰 Jabukovača <i>(Jabukovača)</i>
+- 🍰 Ruske Kape <i>(Ruske Kape)</i>
+- 🧀 Vlašić Cheese <i>(Vlašićki Sir)</i>
+- 🧀 Livno Cheese <i>(Livanjski Sir)</i>
 - 🧀 Bosnian Smoked Cheese <i>(Suhi Dimljeni Sir)</i>
-- 🍶 Bosnian Coffee <i>(Bosanska Kafa)</i>
-</br>
+- 🫓 Somun <i>(Somun)</i>
+- 🍶 Bosnian Coffee <i>(Bosanska Kafa)</i></br>
 <u>Sarajevo - Regional Special:</u> 
-- 🥘 Sarajevo Sahan <i>(Sarajevski Sahan)</i>
-- 🥘 Klepe <i>(Klepe)</i>
-</br>
+- 🥘 Sarajevo Sahan <i>(Sarajevski Sahan)</i></br>
 <u>Herzegovina-Neretva - Regional Special:</u> 
 - 🥘 Buredžići <i>(Buredžići)</i>
-- 🍰 Smokvara <i>(Smokvara)</i>
+- 🍰 Smokvara <i>(Smokvara)</i></br>
+<u>Republic of Srpska - Regional Special:</u> 
+- 🥘 Banjalučki Ćevapi <i>(Banjalučki Ćevapi)</i>
 
 
 <b>🎬 Local movies:</b>
-- No Man's Land <i>(Ničija Zemlja)</i>. Year: 2001. Genre: drama
-- Full Moon <i>(Pun Mjesec)</i>. Year: 2019. Genre: drama
+- 🥲 No Man's Land <i>(Ničija Zemlja)</i>. Year: 2001. Genre: drama
+- 🥲 Full Moon <i>(Pun Mjesec)</i>. Year: 2019. Genre: drama
 
 
 <b>🪔 Authentic features:</b>
 - 🦉 Concept: Ćejf <i>(Ćejf)</i>
 - 🦉 Concept: Merak <i>(Merak)</i>
-- 🐦‍🔥 Bosniak Epic Poetry <i>(Bošnjačke Epske Narodne Pjesme)</i>
+- 🦉 Concept: Komšiluk <i>(Komšiluk)</i>
 - 👑 Title of Tripartite President <i>(Tročlano Predsjedništvo)</i>
 - 🏛️ Bosnian-Style Architecture <i>(Bosanski Stil u Arhitekturi)</i>
 - 🛠️ Konjic Woodcarving <i>(Konjičko Drvorezbarstvo)</i>
+- 🎭 Guslars & Bosniak Epic Poetry <i>(Guslari i Bošnjačka Epska Poezija)</i>
 - 🎙️ Sevdah Music <i>(Sevdah)</i>
 - 🪕 Musical Instrument: Šargija <i>(Šargija)</i> 
 - 🏰 Heritage of the Bosnian Banate <i>(Banovina Bosna / Boszniai Bánság)</i>
@@ -154,7 +178,8 @@ Hej! Here's a glimpse into my experiences in resilient Bosnia and vibrant Herzeg
 - 🏃🏻 Stari Most Diving Tradition <i>(Skokovi sa Starog Mosta)</i>
 - 🏰 Heritage of the Duchy of Saint Sava <i>(Vojvodstvo Svetog Save)</i><br>
 <u>West Herzegovina - Regional Special:</u> 
-- 🎙️ Ganga Singing <i>(Ganga)</i>
+- 🎙️ Ganga Singing <i>(Ganga)</i></br>
+<u>Republic of Srpska - Regional Special:</u> 
 
 
 

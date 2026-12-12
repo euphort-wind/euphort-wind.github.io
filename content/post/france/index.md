@@ -388,8 +388,7 @@ Hej! Here's a glimpse into my experiences in beautiful France, which I visited i
 - 🏰 Heritage of the County of Toulouse <i>(Comté de Toulouse / Comtat de Tolosa)</i>
   - 🦉 Concept: Courtly Love <i>(Amour Courtois / Fin'Amor)</i>
   - 🕯️ Catharism <i>(Catharisme / Catarisme)</i>
-  - 🐦‍🔥 Occitan Lyric Poetry <i>(Poésie Lyrique Occitane / Poesia Lirica Occitana)</i>
-  - 🎭 Troubadours & Floral Games <i>(Troubadours et Jeux Floraux / Trobadors e Jòcs Florals)</i>
+  - 🎭 Troubadours & Occitan Lyric Poetry <i>(Troubadours et Poésie Lyrique Occitane / Trobadors e Poesia Lirica Occitana)</i>
 - ⛰️ Causse Plateaus <i>(Causses / Causses)</i>
 </br>
 <u>Provence-Alpes-Côte d'Azur - Regional Special:</u>

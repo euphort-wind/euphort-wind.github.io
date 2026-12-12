@@ -133,7 +133,7 @@ Hej! Here's a glimpse into my experiences in magnificent Latvia, which I visited
 <b>🪔 Authentic features:</b>
 - 🕯️ Dievturība Religion <i>(Dievturība)</i>
 - 🐦‍🔥 Legend of Lāčplēsis <i>(Lāčplēsis: Eposs)</i>
-- 🐦‍🔥 Latvian Mythology <i>(Latviešu Mitoloģija)</i> 
+- 🐦‍🔥 Latvian Folklore <i>(Latviešu Folklora)</i> 
 - 👑 Title of Dižvadonis <i>(Dižvadonis)</i> 
 - 🚗 Latvian Vans <i>(Brand: "RAF")</i> 
 - 🏘️ Pirtis <i>(Pirtis)</i>

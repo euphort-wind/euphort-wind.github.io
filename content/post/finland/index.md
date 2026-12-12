@@ -154,7 +154,7 @@ Hej! Here's a glimpse into my experiences in majestic Finland, which I visited i
 <b>🪔 Authentic features:</b>
 - 🦉 Concept: Sisu <i>(Sisu)</i>
 - 🐦‍🔥 Epic of Kalevala <i>(Kansalliseepos Kalevala)</i>
-- 🐦‍🔥 Finnish Mythology <i>(Suomalainen Mytologia)</i>
+- 🐦‍🔥 Finnish Folklore <i>(Suomalainen Kansanperinne)</i>
 - 👑 System of Sukuseuras <i>(Sukuseurat)</i>
 - 🏺 Puukko Knives <i>(Puukko)</i>
 - 🏘️ Finnish Saunas <i>(Suomalaiset Saunat)</i>

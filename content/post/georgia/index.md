@@ -200,7 +200,7 @@ Hej! Here's a glimpse into my experiences in resplendent Georgia, which I visite
 - 📜 Asomtavruli Script <i>(ასომთავრული / ႠႱႭႫႧႠႥႰႳႪႨ)</i>
 - 📜 Nuskhuri Script <i>(ნუსხური / ⴌⴓⴑⴞⴓⴐⴈ)</i>
 - 🐦‍🔥 Epic of the Knight in the Panther's Skin <i>(ვეფხისტყაოსანი)</i>
-- 🐦‍🔥 Georgian Mythology <i>(ქართული მითოლოგია)</i>
+- 🐦‍🔥 Georgian Folklore <i>(ქართული ფოლკლორი)</i>
 - 🏺 Kantsi Drinking Horns <i>(ყანწები)</i>
 - 🏺 Khanjali Daggers <i>(ხანჯლები)</i>
 - 🛠️ Qvevri-Based Wine Production <i>(ქვევრის ღვინო)</i>
@@ -211,7 +211,7 @@ Hej! Here's a glimpse into my experiences in resplendent Georgia, which I visite
 - 🏓 Lelo Burti Game <i>(ლელო ბურთი)</i>
 - 🃏 Purti Card Game <i>(ფურთი)</i>
 - 🎑 Supra Ritual <i>(სუფრა)</i>
-- 🎭 Tamadas & Toastmastership <i>(თამადობა და სუფრის გაძღოლა)</i>
+- 🎭 Tamadas & Sadgegrdzelos <i>(თამადობა და სადღეგრძელო)</i>
 - 💃 Kartuli Dance <i>(ქართული ცეკვა)</i>
 - 💃 Khorumi Dance <i>(ხორუმი)</i>
 - 🎙️ Georgian Polyphonic Singing <i>(ქართული მრავალხმიანობა)</i>
@@ -226,6 +226,7 @@ Hej! Here's a glimpse into my experiences in resplendent Georgia, which I visite
 - 🏰 Heritage of the Kingdom of Iberia <i>(იბერია)</i>
   - 🕯️ Armazic Religion <i>(არმაზის რელიგია)</i>
   - 🐦‍🔥 Legend of Amirani <i>(ამირანის ლეგენდა)</i>
+  - 🐦‍🔥 Old Georgian Mythology <i>(ქართული მითოლოგია)</i>
   - 👑 Title of Eristavi <i>(ერისთავი)</i>
   - 🏘️ Darbazi Houses <i>(დარბაზი)</i>
   - 🎭 Berikaoba Theatre <i>(ბერიკაობა)</i>

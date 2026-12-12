@@ -154,7 +154,7 @@ Hej! Here's a glimpse into my experiences in vibrant Cyprus, which I visited in 
 - 🏓 Ziziros Game <i>(Ζίζιρος Παιχνίδι)</i>
 - 🃏 Pilotta Card Game <i>(Πιλόττα)</i>
 - 🎑 Allamata Wedding Ritual <i>(Αλλαμάτα)</i>
-- 🎭 Tsiattistés and Tsiattistá Poetic Duels <i>(Τσιαττιστάς και Τσιαττιστά)</i>
+- 🎭 Tsiattistés & Tsiattistá Poetry <i>(Τσιαττιστάς και Τσιαττιστά)</i>
 - 💃 Karsilamades Dance <i>(Καρσιλαμάδες)</i>
 - 🪕 Musical Instrument: Laouto <i>(Λαούτο)</i>
 - 👘 Garb: Cypriot Sayia & Worry Beads <i>(Σαγιά και Κομπολόι)</i>

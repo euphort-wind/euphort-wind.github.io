@@ -67,10 +67,10 @@ Hej! Here's a glimpse into my experiences in picturesque Albania, which I visite
     - Pyramid of Tirana <i>(Piramida e Tiranës)</i> 
     - Skanderbeg Square <i>(Sheshi Skënderbej)</i>
     - Et'hem Bey Mosque <i>(Xhamia e Et'hem Beut)</i>
-    - House of Leaves Museum <i>(Muzeu i Gjethes)</i>
-    - Grand Park of Tirana <i>(Parku i Madh i Tiranës)</i>
+    - House of Leaves Museum <i>(Muzeu i Gjetheve)</i>
     - Fortress of Justinian <i>(Kalaja e Justinianit)</i>
     - Murat Toptani Street <i>(Rruga Murat Toptani)</i>
+    - Grand Park of Tirana <i>(Parku i Madh i Tiranës)</i>
     - National Historical Museum <i>(Muzeu Historik Kombëtar)</i>
     - Clock Tower of Tirana <i>(Kulla e Sahatit të Tiranës)</i>
     - Bektashi World Center <i>(Kryegjyshata Botërore Bektashiane)</i>
@@ -81,16 +81,16 @@ Hej! Here's a glimpse into my experiences in picturesque Albania, which I visite
     - Old Bazaar <i>(Pazari i Vjetër)</i>
     - Kruja Castle <i>(Kalaja e Krujës)</i>
     - Dollma Tekke <i>(Teqeja e Dollmës)</i>
-    - Ottoman Hammam of Krujë <i>(Hamami i Krujës)</i>
     - Bazaar Mosque <i>(Xhamia e Pazarit)</i>
+    - Ottoman Hammam of Krujë <i>(Hamami i Krujës)</i>
     - Watchtower of Krujë <i>(Kulla e Kalasë së Krujës)</i>
     - Sultan Mehmed Fatih Mosque of Krujë <i>(Xhamia e Fet'hijes)</i>
     - Skanderbeg Museum <i>(Muzeu Kombëtar "Gjergj Kastrioti Skënderbeu")</i>    
     - National Ethnographic Museum of Krujë <i>(Muzeu Etnografik Kombëtar i Krujës)</i>
 3. Durrës 
+    - Freedom Square <i>(Sheshi Liria)</i>
     - Venetian Tower <i>(Kulla Veneciane)</i>
     - Byzantine Forum <i>(Forumi Bizantin)</i>
-    - Town Square of Durrës <i>(Sheshi Liria)</i>
     - Durrës Amphitheatre <i>(Amfiteatri i Durrësit)</i>
     - Roman Baths of Durrës <i>(Termat Romake të Durrësit)</i>
     - Byzantine City Walls <i>(Muret Bizantine të Durrësit)</i>
@@ -118,7 +118,7 @@ Hej! Here's a glimpse into my experiences in picturesque Albania, which I visite
 - 🥘 Speca me Maz <i>(Speca me Maz)</i>
 - 🥘 Qifqi <i>(Qifqi)</i>
 - 🥘 Tavë Kosi <i>(Tavë Kosi)</i>
-- 🥘 Qofte Fërguara <i>(Qofte Fërguara)</i>
+- 🥘 Qofte Fërguara <i>(Qofte të Fërguara)</i>
 - 🍰 Ballokume <i>(Ballokumja)</i>
 - 🍰 Krafne <i>(Krafne)</i>
 - 🍰 Petulla <i>(Petulla)</i>
@@ -145,10 +145,10 @@ Hej! Here's a glimpse into my experiences in picturesque Albania, which I visite
 - 🏘️ Albanian Bunkers <i>(Bunkerët Shqiptarë)</i>
 - 🏘️ Albanian Kullas <i>(Kullat Shqiptare)</i>
 - 🛠️ Gjirokastër Stone-Carving <i>(Gdhendja në gur në Gjirokastër)</i>
-- 💃 Vallja e Tropojës Dance <i>(Vallja e Tropojës)</i>
+- 🎭 Lahutars & Albanian Epic Poetry <i>(Lahutarët dhe Poezia Epike Shqiptare)</i>
+- 💃 Tropoja Dance <i>(Vallja e Tropojës)</i>
 - 💃 Shota Dance <i>(Shotë)</i>
-- 🎙️ Lahuta Epic Singing <i>(Këndimi Epik me Lahutë)</i>
-- 🎙️ Albanian Iso-Polyphonic Music <i>(Iso-Polifonia Shqiptare)</i>
+- 🎙️ Albanian Iso-Polyphony <i>(Iso-Polifonia Shqiptare)</i>
 - 🪕 Musical Instrument: Çifteli <i>(Çiftelia)</i>
 - 👘 Garb: Xhubleta & Xhamadan <i>(Xhubleta dhe Xhamadan)</i>
 - 🧝 Legacy of Illyrians <i>(Ilirët)</i>
@@ -172,7 +172,7 @@ Hej! Here's a glimpse into my experiences in picturesque Albania, which I visite
 - <b>Red Poppy <i>(Lulëkuqe)</i></b> 
 
 
-<b>🦉 Local wisdom:</b> "Only two men can disrupt an assembly: one who know and doesn't speak, and the other who doesn't know and speak." / <i>"Dy burra mund ta prishin kuvendin: njëri që di dhe nuk flet dhe tjetri që s’di dhe flet."</i> — Albanian proverb
+<b>🦉 Local wisdom:</b> "Two men can disrupt an assembly: one who knows but does not speak, and the other who does not know but speaks." / <i>"Dy burra mund ta prishin kuvendin: njëri që di dhe nuk flet dhe tjetri që s’di dhe flet."</i> — Albanian proverb
 
 
 <b>👨‍🎓 The oldest university:</b> The Polytechnic University of Tirana <i>(Universiteti Politeknik i Tiranës)</i>, Tirana, est. 1951. 

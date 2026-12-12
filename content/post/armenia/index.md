@@ -224,7 +224,7 @@ Hej! Here's a glimpse into my experiences in welcoming Armenia, which I visited 
 - 🕯️ Oriental Orthodoxy <i>(Արևելյան Ուղղափառ Եկեղեցիներ)</i>
 - 📜 Armenian Alphabet <i>(Հայոց Այբուբեն)</i>
 - 🐦‍🔥 Epic of David of Sassoun <i>(Սասնա Ծռեր)</i>
-- 🐦‍🔥 Armenian Mythology <i>(Հայկական Դիցաբանություն)</i>
+- 🐦‍🔥 Armenian Folklore <i>(Հայկական Բանահյուսություն)</i>
 - 👑 System of Armenian Kins <i>(Գերդաստան)</i>
 - 👑 Title of Armenian Pontiff <i>(Ամենայն Հայոց Կաթողիկոս)</i>
 - ⛩️ Khachkars <i>(Խաչքարեր)</i>
@@ -236,10 +236,10 @@ Hej! Here's a glimpse into my experiences in welcoming Armenia, which I visited 
 - 🎨 Armenian Needlelace <i>(Ժանյակ)</i>
 - 🎨 Armenian Manuscript Illumination <i>(Հայկական Մանրանկարչություն)</i>
 - 🏃🏻 Kokh Wrestling Tradition <i>(Կոխ)</i>
+- 🎭 Gusans & Gusan Songs <i>(Գուսաններ Եվ Գուսան Երգեր)</i>
+- 🎭 Ashughs & Ashugh Songs <i>(Աշուղներ Եվ Աշուղական Երգեր)</i>
 - 💃 Kochari Dance <i>(Քոչարի)</i>
 - 💃 Berd Dance <i>(Բերդ)</i>
-- 🎙️ Gusans & Gusan Songs <i>(Գուսաններ Եվ Գուսան Երգեր)</i>
-- 🎙️ Ashughs & Ashugh Songs <i>(Աշուղներ Եվ Աշուղական Երգեր)</i>
 - 🪕 Musical Instrument: Armenian Duduk <i>(Դուդուկ)</i>
 - 👘 Garb: Armenian Taraz <i>(Տարազ)</i>
 - 🧝 Legacy of Etiuni <i>(Էթիունի)</i>

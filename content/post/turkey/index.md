@@ -256,7 +256,7 @@ Hej! Here's a glimpse into my experiences in magnificent Türkiye, which I visit
 <b>🪔 Authentic features:</b>
 - 🦉 Concept: Hüzün <i>(Hüzün)</i>
 - 🕯️ Alevism <i>(Alevilik)</i>
-- 🐦‍🔥 Turkic Mythology <i>(Türk Mitolojisi)</i>
+- 🐦‍🔥 Turkish Folklore <i>(Türk Folkloru)</i>
 - 🏺 Cezves <i>(Cezveler)</i>
 - 🏺 Tulip-Shaped Tea Glasses <i>(İnce Belli Bardaklar)</i>
 - 🏘️ Turkish Hammams <i>(Hamamlar)</i>
@@ -294,7 +294,7 @@ Hej! Here's a glimpse into my experiences in magnificent Türkiye, which I visit
   - 🎨 Ottoman Miniature <i>(Osmanlı Minyatürü / <bdi style="direction: rtl;">تصویرِ عثمانی</bdi>)</i>
   - 🏃🏻 Matrak Tradition <i>(Matrak / <bdi style="direction: rtl;">ماتراق</bdi>)</i>
   - 🎭 Karagöz Shadow Play <i>(Karagöz / <bdi style="direction: rtl;">قراقوز</bdi>)</i>
-  - 🎙️ Köçekçe & Köçeks <i>(Köçekçe ve Köçekler / <bdi style="direction: rtl;">کوچکچه و کوچک‌لر</bdi>)</i>
+  - 🎭 Köçeks & Köçekçe <i>(Köçekler ve Köçekçe / <bdi style="direction: rtl;">کوچکچه و کوچک‌لر</bdi>)</i>
   - 🪕 Musical Instrument: Çeng <i>(Çeng / <bdi style="direction: rtl;">چنگ</bdi>)</i> 
   - 👘 Garb: Fez & Kaftan <i>(Fes ve Kaftan / <bdi style="direction: rtl;">قفطان و فَس</bdi>)</i>
 - ⛰️ Turkish Hoodoos <i>(Peribacaları)</i><br>

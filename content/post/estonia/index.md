@@ -136,7 +136,7 @@ Hej! Here's a glimpse into my experiences in cozy Estonia, which I visited in 20
 - 🕯️ Maausk Religion <i>(Maausk)</i>
 - 🕯️ Taaraism <i>(Taarausk)</i>
 - 🐦‍🔥 Epic of Kalevipoeg <i>(Rahvuseepos Kalevipoeg)</i>
-- 🐦‍🔥 Estonian Mythology <i>(Eesti Mütoloogia)</i>
+- 🐦‍🔥 Estonian Folklore <i>(Eesti Rahvaluule)</i>
 - ⛵ Haabjas Boats <i>(Haabjad)</i>
 - 🏘️ Rehielamu Houses <i>(Rehielamud)</i>
 - 🏃🏻 Kiiking Tradition <i>(Kiiking)</i>

@@ -144,7 +144,7 @@ Hej! Here's a glimpse into my experiences in majestic Lithuania, which I visited
 
 <b>🪔 Authentic features:</b>
 - 🕯️ Romuva Religion <i>(Romuva)</i>
-- 🐦‍🔥 Lithuanian Mythology <i>(Lietuvių Mitologija)</i>
+- 🐦‍🔥 Lithuanian Folklore <i>(Lietuvių Tautosaka)</i>
 - 👑 Title of Kriwe <i>(Krivis)</i>
 - ⛩️ Roofed Poles <i>(Stogastulpiai)</i>
 - 🛠️ Lithuanian Cross Crafting <i>(Lietuvos Kryždirbystė)</i>

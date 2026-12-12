@@ -24,7 +24,7 @@ gallery_item:
     caption: The Nobility of Time
   - album: andorra
     image: 7stone.jpeg
-    caption: Traditional Andorran Vernacular Houses
+    caption: Andorran Vernacular Houses
   - album: andorra
     image: 8fooda.jpeg
     caption: Andorran Escudella and Trinxat
@@ -62,7 +62,7 @@ Hej! Here's a glimpse into my experiences in charming Andorra, which I visited i
 
 {{< spoiler text="Click to view" >}}
 1. Andorra la Vella
-    - Old Town Andorra la Vella <i>(Barri Antic)</i>
+    - Andorra la Vella Old Town <i>(Barri Antic)</i>
     - Rec del Solà Trail <i>(Rec del Solà)</i>
     - Rec de l'Obac Trail <i>(Rec de l'Obac)</i>
     - Casa de la Vall <i>(Casa de la Vall)</i>
@@ -72,20 +72,20 @@ Hej! Here's a glimpse into my experiences in charming Andorra, which I visited i
     - Pont de París  <i>(Pont de París)</i>
     - Seven Poets Monument <i>(7 Poetes)</i>
     - Espai Columba Museum <i>(Espai Columba)</i> 
-    - Nobility of Time Monument <i>(La Noblesse du Temps)</i>
+    - Nobility of Time Monument <i>(La Noblesa del Temps)</i>
     - Església de Sant Esteve <i>(Església de Sant Esteve)</i>
     - Ball del Contrapàs Monument <i>(Ball del Contrapàs)</i>
-    - Parliament of Andorra <i>(Nova seu del Consell General)</i>
+    - Andorran Parliament Building <i>(Nova seu del Consell General)</i>
 2. Escaldes-Engordany
     - Carlemany Avenue <i>(Avinguda Carlemany)</i>
     - Pont d'Engordany <i>(Pont d'Engordany)</i>
     - Plaça Santa Anna <i>(Plaça Santa Anna)</i>
     - Caldea Spa Complex <i>(Centre Termolúdic Caldea)</i>
     - Església de Sant Pere Màrtir <i>(Església de Sant Pere Màrtir)</i>
-    - Infantil Prat del Roure Park <i>(Parc Infantil Prat del Roure)</i>  
-    - Escaldes-Engordany Centre of Art <i>(Centro de Arte de Escaldes-Engordany)</i>
+    - Prat del Roure Children's Park <i>(Parc Infantil Prat del Roure)</i>  
+    - Escaldes-Engordany Centre of Art <i>(Centre d'Art d'Escaldes-Engordany)</i>
 3. La Massana
-    - Museo del Comic <i>(Museo del Comic)</i>
+    - Museo del Comic <i>(Museu del Còmic)</i>
     - Farga Rossell <i>(Farga de Rossell)</i>
     - Casa Rull Museum <i>(Museu Casa Rull)</i>
     - Casa Raubert Cheese Factory <i>(Casa Raubert)</i>
@@ -105,7 +105,7 @@ Hej! Here's a glimpse into my experiences in charming Andorra, which I visited i
 - 🍲 Andorran Escudella <i>(Escudella)</i>
 - 🥘 Truites De Carreroles <i>(Truites De Carreroles)</i>
 - 🥘 Trinxat <i>(Trinxat)</i>
-- 🥘 Trucha a la Andorrana <i>(Trucha a l'Andorrana)</i>
+- 🥘 Trucha a la Andorrana <i>(Truita a l'Andorrana)</i>
 - 🍰 Crema a la Andorrana <i>(Crema a l'Andorrana)</i>
 - 🍰 Andorran Orelletes <i>(Orelletes)</i>
 - 🍰 Coca Pastry <i>(Coca)</i>
@@ -137,9 +137,9 @@ Hej! Here's a glimpse into my experiences in charming Andorra, which I visited i
 - 🗽 Constitution Day <i>(Dia de la Constitució)</i>. Month: March
 - 🏃🏻 Falles of the Pyrenees <i>(Falles del Pirineu)</i>. Month: June<br> 
 <u>Andorra la Vella - Regional Special:</u> 
-- 🎪 Andorra la Vella Annual Festival <i>(Festa Major de Sant Vicenç)</i>. Month: August<br>
+- 🎪 Andorra la Vella Annual Festival <i>(Festa Major d'Andorra la Vella)</i>. Month: August<br>
 <u>Escaldes-Engordany - Regional Special:</u> 
-- 🎪 Escaldes–Engordany Annual Festival <i>(Festa Major d’Escaldes-Engordany)</i>. Month: August<br>
+- 🎪 Escaldes–Engordany Annual Festival <i>(Festa Major d'Escaldes-Engordany)</i>. Month: July<br>
 <u>La Massana - Regional Special:</u> 
 - 🎪 La Massana Annual Festival <i>(Festa Major de la Massana)</i>. Month: August
 

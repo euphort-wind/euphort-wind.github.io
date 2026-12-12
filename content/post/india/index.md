@@ -183,11 +183,12 @@ Hej! Here's a glimpse into my experiences in contrasting and spectacular India, 
 - 👲 Culture of Kannadigas <i>(कन्नड़ लोग / ಕನ್ನಡಿಗರು)</i>
   - 📜 Kannada Script <i>(कन्नड लिपि / ಕನ್ನಡ ಲಿಪಿ)</i>
   - 🐦‍🔥 Legend of Naale Ba <i>(कल आना / ನಾಳೆ ಬಾ)</i>
-  - 🐦‍🔥 Dasa Sahitya Poetry <i>(दसा साहित्य / ದಾಸ ಸಾಹಿತ್ಯ)</i>
+  - 🐦‍🔥 Kannada Folklore <i>(कन्नड़ लोकसाहित्य / ಕನ್ನಡ ಜನಪದ ಸಾಹಿತ್ಯ)</i>
   - 🛠️ Bidriware Handicraft <i>(बिदरी कला / ಬಿದ್ರಿ ಕಲೆ)</i>
   - 💃 Dollu Kunitha Dance <i>(डोल्लू कुनिथा / ಡೊಳ್ಳು ಕುಣಿತ)</i>
   - 🏃🏻 Kambala Buffalo Race Tradition <i>(कंबाला / ಕಂಬಳ)</i>
   - 🏓 Alaguli Mane Game <i>(पल्लांगुझी / ಅಳಗುಳಿ ಮನೆ)</i>
+  - 🎭 Haridasas & Dasa Sahitya Poetry <i>(हरिदास और दास साहित्य / ಹರಿದಾಸರು ಮತ್ತು ದಾಸ ಸಾಹಿತ್ಯ)</i>
   - 🪕 Musical Instrument: Tamate <i>(ढोल / ತಮಟೆ)</i><br>
 - 🏰 Heritage of the Kadamba Kingdom <i>(कदंब राजवंश / ಕದಂಬ ರಾಜವಂಶ)</i>
 - 🏰 Heritage of the Western Ganga Kingdom <i>(पश्चिम गंग वंश / ಗಂಗರು)</i>

@@ -469,6 +469,7 @@ Hej! I’m sharing a glimpse into my life in charming Sweden. I have been living
 - 🇸🇪 Kent (band). Genre: alt-rock
 - 🇸🇪 Stiftelsen (band). Genre: pop rock
 - 🇸🇪 Darin (singer). Genre: pop
+- 🇸🇪 Peter LeMarc (singer). Genre: pop
 - 🇸🇪 Albin Lee Meldau (singer). Genre: pop
 - 🇸🇪 Basshunter (DJ). Genre: eurodance
 - 🌐 Da Buzz (band). Genre: eurodance
@@ -610,7 +611,7 @@ Hej! I’m sharing a glimpse into my life in charming Sweden. I have been living
 - 🃏 Bräus Card Game <i>(Bräus)</i>
 - 🛠️ Gotland Sheepskin Rug Production <i>(Gotländska Fårskinnsmattor Tillverkning)</i>
 - 👲 Legacy of Gutes <i>(Gutar / ᚷᚢᛏᛟᛉ)</i>
-    - 🐦‍🔥 Guta Saga <i>(Gutasagan / ᚷᚢᛏᚨ ᛋᚨᚷᚨ)</i>
+    - 🐦‍🔥 Gutasaga <i>(Gutasagan / ᚷᚢᛏᚨ ᛋᚨᚷᚨ)</i>
     - ⛩️ Gotland Picture Stones <i>(Bildstenar / ᛒᛁᛚᛞᚨᛋᛏᚨᛁᚾᚨᛉ)</i>
     - 🏓 Pärk Game <i>(Pärk / ᛈᚨᚱᚲ)</i>
     - 🏓 Varpa Game <i>(Varpa / ᚹᚨᚱᛈᚨ)</i>

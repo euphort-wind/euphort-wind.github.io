@@ -437,13 +437,12 @@ Hej! Below are some notes on what I tasted, saw, and listened to in Russia.
 - 👲 Legacy of Varangian Rus' <i>(Русы / ᚱᚢᛋ)</i>
 - 🏰 Heritage of the Novgorod Republic <i>(Новгородская Республика / Господинъ Великiй Новгородъ)</i>
 - 🏰 Heritage of the Grand Principality of Moscow <i>(Великое Княжество Московское / Вели́кое Кнꙗ́женїе Моско́вьское)</i>
-    - 🐦‍🔥 Bylina Epic Poetry <i>(Былины)</i>
     - 🏺 Painted Kovshes <i>(Расписные Ковши)</i>
     - ⛩️ Russian Stoves <i>(Русские Печи)</i>
     - 🏘️ Terems <i>(Терема)</i>
     - 🏛️ Russian Wooden Architecture <i>(Древнерусское Деревянное Зодчество)</i>
     - 🎨 Novgorod Icon Painting <i>(Новгородская Иконопись)</i>
-    - 🎭 Skomorokh Performance <i>(Выступления Скоморохов)</i>
+    - 🎭 Skomorokhs & Potekhi <i>(Скоморохи и Потехи)</i>
     - 🎙️ Znamenny Chant <i>(Знаменное Пение)</i>
     - 👘 Garb: Bast Shoes & Kokoshnik <i>(Лапти и Кокошник)</i>
 - 🏰 Heritage of the Tsardom of Russia <i>(Русское Царство / Рꙋ́ськое Ца́рьство)</i>
@@ -469,7 +468,7 @@ Hej! Below are some notes on what I tasted, saw, and listened to in Russia.
     - ▶️🐦‍🔥 Legend of Salavat Yulaev <i>(Легенда о Салавате Юлаеве / Салауат Юлаев Тураһында Легенда)</i>
     - ▶️🐦‍🔥 Bashkir Folklore <i>(Башкирский Фольклор / Башҡорт Фольклоры)</i>
     - ▶️👑 System of Bashkir Tribes <i>(Башкирские Племена / Башҡорт Ырыуҙары)</i>
-    - ▶️🎭 Sėsėns and Bashkir Poetry <i>(Сэсэны и Башкирская Поэзия / Сәсәндәр һәм Башҡорт Шиғриәте)</i>
+    - ▶️🎭 Sėsėns & Bashkir Poetry <i>(Сэсэны и Башкирская Поэзия / Сәсәндәр һәм Башҡорт Шиғриәте)</i>
     - ▶️💃 Baiyq Dance <i>(Байык / Байыҡ)</i>
     - ▶️🪕 Musical Instrument: Quray <i>(Курай / Ҡурай)</i>
     - ▶️👘 Garb: Kashmau <i>(Кашмау / Ҡашмау)</i>
@@ -478,9 +477,10 @@ Hej! Below are some notes on what I tasted, saw, and listened to in Russia.
 - 🏧 Culture of Balkars <i>(Балкары и Карачаевцы / Малкъарлыла)</i>
     - 🏧🦉 Concept: Taulu Namys <i>(Намыс / Таулу Намыс)</i>
     - 🏧🐦‍🔥 Balkar Nart Saga <i>(Нартский Эпос / Нарт Таурухла)</i>
+    - 🏧🐦‍🔥 Balkar Folklore <i>(Балкарский Фольклор / Малкъар Фольклор)</i>
     - 🏧🏺 Balkar Bychak Knives <i>(Бичаки / Бычакы)</i>
     - 🏧🏘️ Balkar Saklyas <i>(Сакли / Тау Юйле)</i>
-    - 🏧🎭 Zhyrchy and Balkar Poetry <i>(Жырчи и Балкарская Поэзия / Жырчыла эм Балкар Поэзия)</i>
+    - 🏧🎭 Zhyrchy & Balkar Poetry <i>(Жырчи и Балкарская Поэзия / Жырчыла эм Балкар Поэзия)</i>
     - 🏧💃 Tüz Tepseu Dance <i>(Тюз Тепсеу / Тюз Тепсеу)</i>
     - 🏧🪕 Musical Instrument: Balkar Sybyzgy <i>(Сыбызгы / Сыбызгъы)</i>
 - 🏰 Heritage of the Princedom of Kabardia <i>(Кабарда / Къэбэрдей Пщыгъуэ)</i>
@@ -490,6 +490,7 @@ Hej! Below are some notes on what I tasted, saw, and listened to in Russia.
     - 🅿️🦉 Concept: Circassian Xabze <i>(Хабза / Адыгэ Хабзэ)</i>
     - 🅿️🕯️ Circassian Paganism <i>(Черкесская Религия / ТхьэлъэӀу)</i>
     - 🅿️🐦‍🔥 Circassian Nart Saga <i>(Нартский Эпос / Нартхэр)</i>
+    - 🅿️🐦‍🔥 Circassian Folklore <i>(Черкесский Фольклор / Адыгэ ӀорыӀуатэ)</i>
     - 🅿️👑 System of Circassian Tribes <i>(Черкесские Племена / Адыгэ Лъэпкъхэр)</i>
     - 🅿️👑 Title of Pshi <i>(Пши / Пщы)</i>
     - 🅿️👑 Title of Thamaté <i>(Тхьэматэ / Тхьэматэ)</i>
@@ -497,7 +498,7 @@ Hej! Below are some notes on what I tasted, saw, and listened to in Russia.
     - 🅿️🏃🏻 Dzhigitovka Tradition <i>(Джигитовка / Шыгъажэ)</i>
     - 🅿️🎑 Nyseishe Ritual <i>(Нысашэ / Нысэишэ)</i>
     - 🅿️🎑 Azheghafe Ritual <i>(Ажегаф / Ажэгъафэ)</i>
-    - 🅿️🎭 Dzheguakos and Circassian Poetry <i>(Джегуаки и Черкесская Поэзия / ДжэгуакӀуэхэр и Адыгэ Усэхэр)</i>
+    - 🅿️🎭 Dzheguakos & Circassian Poetry <i>(Джегуаки и Черкесская Поэзия / ДжэгуакӀуэхэр и Адыгэ Усэхэр)</i>
     - 🅿️💃 Kafa Dance <i>(Танец Кафа / Къафэ)</i>
     - 🅿️💃 Udzh Dance <i>(Танец Удж / Удж)</i>
     - 🅿️🪕 Musical Instrument: Pkhachich <i>(Пхачич / Пхъэцӏыч)</i>
@@ -510,7 +511,7 @@ Hej! Below are some notes on what I tasted, saw, and listened to in Russia.
     - 🈳🦉 Concept: Ægdau <i>(Агдау / Æгъдау)</i>
     - 🈳🕯️ Assianism <i>(Уасдин / Уацдин)</i>
     - 🈳🐦‍🔥 Ossetian Nart Saga <i>(Нартский Эпос / Нарты Кадджытæ)</i>
-    - 🈳🐦‍🔥 Ossetian Mythology <i>(Осетинская Мифология / Ирон Мифологи)</i>
+    - 🈳🐦‍🔥 Ossetian Folklore <i>(Осетинский Фольклор / Ирон Фольклор)</i>
     - 🈳👑 System of Ossetian Clans <i>(Осетинские Роды / Ирон Æфтаудтæ)</i>
     - 🈳👑 Title of Dzuary Læg <i>(Дзуары Лаг / Дзуары Лæг)</i>
     - 🈳🏺 Ossetian Hearth Chains <i>(Рахысы / Рахыстæ)</i>

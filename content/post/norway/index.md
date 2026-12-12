@@ -204,8 +204,7 @@ Hej! Here's a glimpse into my experiences in magical Norway, which I visited in 
   - 🦉 Concept: Verðandi <i>(Verdande / ᚢᛁᚱᚦᛅᚾᛏᛁ)</i>
   - 🕯️ Norse Paganism <i>(Norrøn Religion / ᚾᚢᚱᚢᛅᚾ ᛋᛁᚦᛦ)</i>
   - 📜 Younger Futhark Runic Alphabet <i>(Den Yngre Futharken / ᚠᚢᚦᚬᚱᚴ)</i>
-  - 🐦‍🔥 Skaldic Poetry <i>(Skaldekvad / ᛋᚴᛅᛚᛏᛋᚴᛅᛒᛦ)</i>
-  - 🐦‍🔥 Norse Mythology <i>(Norrøn Mytologi / ᚴᚢᚦᛅ ᛋᚢᚴᚢᛦ)</i> 
+  - 🐦‍🔥 Old Norse Mythology <i>(Norrøn Mytologi / ᚴᚢᚦᛅ ᛋᚢᚴᚢᛦ)</i> 
   - 👑 System of Old Norse Clans <i>(Ættir / ᛅᛏᛏᛁᛦ)</i>
   - 👑 Title of Jarl <i>(Jarl / ᛁᛅᛚᛦ)</i>
   - 👑 Title of Gothi <i>(Gode / ᚴᚢᚦᛁ)</i>
@@ -221,6 +220,7 @@ Hej! Here's a glimpse into my experiences in magical Norway, which I visited in 
   - 🏓 Knattleikr Game <i>(Knattleikr / ᚴᚾᛅᛏᛚᛁᛁᚴᛦ)</i> 
   - 🎑 Seiðr Ritual <i>(Seid / ᛋᛅᛁᚦᛦ)</i> 
   - 🎑 Blót Ritual <i>(Blot / ᛒᛚᚢᛏ)</i> 
+  - 🎭 Skalds & Skaldic Poetry <i>(Skalder og Skaldekvad / ᛋᚴᛅᛚᛏ᛬ᛅᚢᚴ᛬ᚴᚢᛅᚦᛁ᛬ᛋᚴᛅᛚᛏ)</i>
   - 👘 Garb: Kyrtill & Hangaroc <i>(Kyrtill og Hangaroc / ᚴᚢᚱᛏᛁᛚ ᛅᚢᚴ ᚼᛅᚾᚴᛅᚱᚢᚴ)</i> 
 - ⛰️ Strandflat Landforms <i>(Strandflate)</i>
 - ⛰️ Norwegian Fjords <i>(Fjorder)</i> 

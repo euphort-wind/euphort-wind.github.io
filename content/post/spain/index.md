@@ -259,7 +259,7 @@ Hej! Here's a glimpse into my experiences in resplendent Spain, which I visited 
 - 👲 Culture of Catalans <i>(Catalanes / Catalans)</i>
   - 🦉 Concept: Seny <i>(Seny / Seny)</i>
   - 🦉 Concept: Rauxa <i>(Rauxa / Rauxa)</i>
-  - 🐦‍🔥 Catalan Mythology <i>(Mitología Catalana / Mitologia Catalana)</i>
+  - 🐦‍🔥 Catalan Folklore <i>(Folclore Catalán / Folklore Català)</i>
   - 🏺 Porrons <i>(Porrones / Porrons)</i>
   - ⛵ Llagut Boats <i>(Llagutes / Llaguts)</i>
   - 🏘️ Masies <i>(Masías / Masies)</i>
