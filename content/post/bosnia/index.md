@@ -56,7 +56,7 @@ Hej! Here's a glimpse into my experiences in resilient Bosnia and vibrant Herzeg
 
 <b>Important:</b> I only share my own experiences and recommend the things I personally tried. Therefore, everything written below is extremely subjective and does not cover all the wonderful local features and places ☺️.
 
-<b>🗺 Places:</b> Sarajevo, Mostar, Blagaj, Kravice, Počitelj.<br>
+<b>🗺 Places:</b> Sarajevo, Mostar, Blagaj, Kravice, Počitelj, Banja Luka.<br>
 
 <b>🏛 Top sights visited: </b>
 
@@ -103,6 +103,16 @@ Hej! Here's a glimpse into my experiences in resilient Bosnia and vibrant Herzeg
     - Gavrankapetanović House <i>(Gavrankapetanovića Kuća)</i>
     - Počitelj Old Town <i>(Historijsko Urbano Područje Počitelja)</i>
     - Šišman Ibrahim Pasha Madrasa <i>(Šišman Ibrahim-Pašina Medresa)</i>
+6. Banja Luka
+    - Banski Dvor <i>(Banski Dvor)</i>
+    - Kastel Fortress <i>(Tvrđava Kastel)</i>
+    - Gospodska Street <i>(Gospodska Ulica)</i>
+    - Palace of the Republic <i>(Palata Republike)</i>
+    - Ferhad Pasha Mosque <i>(Ferhat-Pašina Džamija)</i>
+    - Banja Luka City Hall <i>(Gradska Uprava Banja Luka)</i>
+    - Museum of Republika Srpska <i>(Muzej Republike Srpske)</i>
+    - Cathedral of Christ the Saviour <i>(Hram Hrista Spasitelja)</i>
+    - Cathedral of Saint Bonaventure <i>(Katedrala Sv. Bonaventure)</i>
 {{< /spoiler >}}  
 
 
