@@ -191,7 +191,7 @@ Hej! Here's a glimpse into my experiences in majestic Finland, which I visited i
 - 🎪 Kalevala Day <i>(Kalevalan Päivä)</i>. Month: February
 - 🏃🏻 Laskiainen <i>(Laskiainen)</i>. Month: January to February
 - 🏃🏻 Wife-Carrying Contest <i>(Eukonkanto)</i>. Month: July 
-- 2️⃣ Sámi National Day <i>(Saamelaisten Kansallispäivä / Sámi Álbmotbeaivi)</i>. Month: February<br>
+- 2️⃣🗽 Sámi National Day <i>(Saamelaisten Kansallispäivä / Sámi Álbmotbeaivi)</i>. Month: February<br>
 <u>Uusimaa - Regional Special:</u>
 - 🗽 Helsinki Day <i>(Helsinki-Päivä)</i>. Month: June  
 - 🎪 Lux Helsinki <i>(Lux Helsinki)</i>. Month: December to January  
