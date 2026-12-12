@@ -276,7 +276,7 @@ Hej! Here's a glimpse into my experiences in magnificent Türkiye, which I visit
 - 🧝 Legacy of Hattians <i>(Hattiler / 𒄩𒀜𒋾𒇷𒅕)</i>
 - 🧝 Legacy of Luwians <i>(Luviler / 𒇻𒌑𒄿𒅀)</i>
 - 🧝 Legacy of Kaskians <i>(Kaşkalar / 𒂵𒀸𒂵)</i>
-- 👲 Legacy of Oghuz Turkic Tribes <i>(Oğuzlar / 𐰆𐰍𐰔𐰞𐰺)</i>
+- 👲 Legacy of Oghuz Turks <i>(Oğuzlar / 𐰆𐰍𐰔𐰞𐰺)</i>
 - 🏰 Heritage of the Hittite Empire <i>(Hitit İmparatorluğu / 𒄩𒀜𒌅𒊭)</i>
 - 🏰 Heritage of the Kingdom of Lydia <i>(Lidya / 𐤮𐤱𐤠𐤭𐤣𐤠)</i>
 - 🏰 Heritage of the Seljuk Sultanate of Rum <i>(Anadolu Selçukluları / <bdi style="direction: rtl;">سلجوقیان روم</bdi>)</i>

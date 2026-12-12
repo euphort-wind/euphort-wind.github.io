@@ -167,6 +167,9 @@ Hej! Here's a glimpse into my experiences in resilient Bosnia and vibrant Herzeg
 - 🎭 Guslars & Bosniak Epic Poetry <i>(Guslari i Bošnjačka Epska Poezija)</i>
 - 🎙️ Sevdah Music <i>(Sevdah)</i>
 - 🪕 Musical Instrument: Šargija <i>(Šargija)</i> 
+- 🧝 Legacy of Pannonians <i>(Panoni)</i>
+- 🏰 Heritage of the Principality of Zachlumia <i>(Zahumlje)</i>
+- 🏰 Heritage of the Principality of Travunia <i>(Travunija)</i>
 - 🏰 Heritage of the Bosnian Banate <i>(Banovina Bosna / Boszniai Bánság)</i>
     - 👑 Title of Ban <i>(Ban)</i>
     - 🕯️ Bosnian Church Christianity <i>(Crkva Bosanska)</i>
