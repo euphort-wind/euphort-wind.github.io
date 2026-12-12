@@ -15,7 +15,7 @@ gallery_item:
     caption: Mostar
   - album: bosnia
     image: 4isam.jpg
-    caption: Muslibegovic House 
+    caption: Muslibegović House 
   - album: bosnia
     image: 5shop.jpg
     caption: Kujundžiluk Bazaar
@@ -73,7 +73,7 @@ Hej! Here's a glimpse into my experiences in resilient Bosnia and vibrant Herzeg
     - Sarajevo City Hall <i>(Gradska Vijećnica)</i>
     - Sarajevo Clock Tower <i>(Sarajevska Sahat-Kula)</i>
     - Sacred Heart Cathedral <i>(Katedrala Srca Isusova)</i>
-    - Gradska Tržnica Markale <i>(Gradska Tržnica Markale)</i>
+    - Markale City Market Hall <i>(Gradska Tržnica Markale)</i>
     - Gazi Husrev-Beg Mosque <i>(Gazi Husrev-Begova Džamija)</i>
     - Gazi Husrev-Beg's Bezistan <i>(Gazi Husrev-Begov Bezistan)</i>
     - National Museum of Bosnia and Herzegovina <i>(Zemaljski Muzej Bosne i Hercegovine)</i>
@@ -101,8 +101,8 @@ Hej! Here's a glimpse into my experiences in resilient Bosnia and vibrant Herzeg
     - Hajji Alija Mosque <i>(Hadži Alijina Džamija)</i>
     - Ottoman Hammam of Počitelj <i>(Hamam u Počitelju)</i>
     - Gavrankapetanović House <i>(Gavrankapetanovića Kuća)</i>
+    - Počitelj Old Town <i>(Historijsko Urbano Područje Počitelja)</i>
     - Šišman Ibrahim Pasha Madrasa <i>(Šišman Ibrahim-Pašina Medresa)</i>
-    - Historic Walled Town of Počitelj <i>(Historijsko Urbano Područje Počitelja)</i>
 {{< /spoiler >}}  
 
 
@@ -118,7 +118,7 @@ Hej! Here's a glimpse into my experiences in resilient Bosnia and vibrant Herzeg
 
 
 <b>🎚️ Contribution to Electronic Music: </b>
-- 🇧🇦 Electronic Sevdah. Originated: early-2000s
+- 🇧🇦 Electronic Sevdah. Originated: late 1990s
 - 🌐 Balkan Beats. Originated: mid-1990s
 
 
@@ -139,16 +139,16 @@ Hej! Here's a glimpse into my experiences in resilient Bosnia and vibrant Herzeg
 - 🍰 Ruske Kape <i>(Ruske Kape)</i>
 - 🧀 Vlašić Cheese <i>(Vlašićki Sir)</i>
 - 🧀 Livno Cheese <i>(Livanjski Sir)</i>
-- 🧀 Bosnian Smoked Cheese <i>(Suhi Dimljeni Sir)</i>
+- 🧀 Bosnian Dried Smoked Cheese <i>(Suhi Dimljeni Sir)</i>
 - 🫓 Somun <i>(Somun)</i>
-- 🍶 Bosnian Coffee <i>(Bosanska Kafa)</i></br>
+- 🍶 Bosnian Coffee <i>(Bosanska Kafa)</i><br>
 <u>Sarajevo - Regional Special:</u> 
-- 🥘 Sarajevo Sahan <i>(Sarajevski Sahan)</i></br>
+- 🥘 Sarajevo Sahan <i>(Sarajevski Sahan)</i><br>
 <u>Herzegovina-Neretva - Regional Special:</u> 
 - 🥘 Buredžići <i>(Buredžići)</i>
-- 🍰 Smokvara <i>(Smokvara)</i></br>
+- 🍰 Smokvara <i>(Smokvara)</i><br>
 <u>Republic of Srpska - Regional Special:</u> 
-- 🥘 Banjalučki Ćevapi <i>(Banjalučki Ćevapi)</i>
+- 🥘 Banjalučki Ćevapi <i>(Banjalučki Ćevapi / Бањалучки Ћевапи)</i>
 
 
 <b>🎬 Local movies:</b>
@@ -161,38 +161,61 @@ Hej! Here's a glimpse into my experiences in resilient Bosnia and vibrant Herzeg
 - 🦉 Concept: Merak <i>(Merak)</i>
 - 🦉 Concept: Komšiluk <i>(Komšiluk)</i>
 - 👑 Title of Tripartite President <i>(Tročlano Predsjedništvo)</i>
+- ⛵ Unska Ladja Boats <i>(Unske Lađe)</i>
 - 🏛️ Bosnian-Style Architecture <i>(Bosanski Stil u Arhitekturi)</i>
 - 🛠️ Konjic Woodcarving <i>(Konjičko Drvorezbarstvo)</i>
 - 🎭 Guslars & Bosniak Epic Poetry <i>(Guslari i Bošnjačka Epska Poezija)</i>
 - 🎙️ Sevdah Music <i>(Sevdah)</i>
 - 🪕 Musical Instrument: Šargija <i>(Šargija)</i> 
 - 🏰 Heritage of the Bosnian Banate <i>(Banovina Bosna / Boszniai Bánság)</i>
+    - 👑 Title of Ban <i>(Ban)</i>
     - 🕯️ Bosnian Church Christianity <i>(Crkva Bosanska)</i>
     - 📜 Bosančica Script <i>(Bosančica)</i>
     - ⛩️ Stećci <i>(Stećci)</i>
+    - 🎨 Bosnian Manuscript Illumination <i>(Iluminacija Bosanskih Rukopisa)</i>
 - 🏰 Heritage of the Bosnian Kingdom <i>(Kraljevina Bosna / Краљевина Босна)</i>
 - ⛰️ Karst Poljes <i>(Kraška Polja)</i><br>
 <u>Sarajevo - Regional Special:</u> 
-- ⛩️ Sarajevo Roses <i>(Sarajevske Ruže)</i><br>
+- 🏺 Engraved Sarajevo Shell Casings <i>(Gravirane Sarajevske Čahure)</i>
+- ⛩️ Sarajevo Roses <i>(Sarajevske Ruže)</i>
+- 🛠️ Sarajevo Coppersmithing <i>(Sarajevsko Kazandžijstvo)</i><br>
 <u>Herzegovina-Neretva - Regional Special:</u>
 - 🏃🏻 Stari Most Diving Tradition <i>(Skokovi sa Starog Mosta)</i>
 - 🏰 Heritage of the Duchy of Saint Sava <i>(Vojvodstvo Svetog Save)</i><br>
 <u>West Herzegovina - Regional Special:</u> 
-- 🎙️ Ganga Singing <i>(Ganga)</i></br>
+- 🎙️ Ganga Singing <i>(Ganga)</i><br>
 <u>Republic of Srpska - Regional Special:</u> 
-
-
+- ⛵ Dajak Boats <i>(Dajak Čamci / Дајак Чамци)</i>
+- 🎨 Zmijanje Embroidery <i>(Zmijanjski Vez / Змијањски Вез)</i>
+- 🎨 Banja Luka Lace <i>(Banjalučka Kera / Бањалучка Кера)</i>
+- 🎑 Ozren Iva Harvesting Ritual <i>(Branje Trave Ive na Ozrenu / Берба Ива Траве на Планини Озрен)</i>
 
 
 <b>🎊 Authentic holidays & celebrations:</b>
-- Statehood Day of Bosnia <i>(Dan Državnosti)</i>. Month: November
-- Independence Day of Bosnia <i>(Dan Nezavisnosti)</i>. Month: March
+- 🗽 Statehood Day of Bosnia and Herzegovina <i>(Dan Državnosti)</i>. Month: November
+- 🗽 Independence Day of Bosnia and Herzegovina <i>(Dan Nezavisnosti)</i>. Month: March
+- 🫕 Čimburijada <i>(Čimburijada)</i>. Month: March<br>
+<u>Sarajevo - Regional Special:</u> 
+- 🗽 Sarajevo City Day <i>(Dan Grada Sarajeva)</i>. Month: April
+- 🎪 Baščaršija Nights <i>(Baščaršijske Noći)</i>. Month: July
+<br>
+<u>Herzegovina-Neretva - Regional Special:</u>
+- 🎸 Mostar Spring Festival <i>(Mostarsko Proljeće)</i>. Month: April to May
+- 🎸 Mostar Summer Festival <i>(Mostarsko Ljeto)</i>. Month: July
+- 🏃🏻 Stari Most Diving Competition <i>(Skokovi sa Starog Mosta)</i>. Month: July
+<br>
+<u>West Herzegovina - Regional Special:</u> 
+- 🎪 Ljubuški Carnival <i>(Ljubuški Karneval)</i>. Month: February or March
+<br>
+<u>Republic of Srpska - Regional Special:</u> 
+- 🗽 Republika Srpska Day <i>(Dan Republike Srpske / Дан Републике Српске)</i>. Month: January
+- 💃 Kozara Ethno Festival <i>(Kozara Etno / Козара Етно)</i>. Month: July
+- 🏃🏻 Nevesinje Traditional Olympics <i>(Nevesinjska Olimpijada / Невесињска Олимпијада)</i>. Month: August
 
-
-
-<b>💐 National flower: </b> 
-- Bosnian Lily <i>(Bosanski Ljiljan)</i>
-
+<b>💐 National flower:</b> 
+- <b>Bosnian Lily <i>(Bosanski Ljiljan)</i></b><br>
+<u>Republic of Srpska - Regional Special:</u>
+- Natalie’s Ramonda <i>(Natalijina Ramonda / Наталијина Рамонда)</i>
 
 <b>🦉 Local wisdom:</b> "He who does not have time to listen will have a lot of time to regret." / <i>"Ko nema vremena za slušanje, imaće puno vremena za kajanje."</i> — Bosnian proverb
 
