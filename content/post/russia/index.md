@@ -545,23 +545,23 @@ Hej! Below are some notes on what I tasted, saw, and listened to in Russia.
 <u>Sverdlovsk - Regional Special:</u> 
 - 🎸 Ural Music Night <i>(Ночь Музыки)</i>. Month: June<br>
 <u>Bashkortostan - Regional Special:</u> 
-- ▶️ Sabantuy <i>(Сабантуй / Һабантуй)</i>. Month: June or July
-- ▶️ Bashkir Language Day <i>(День Башкирского Языка / Башҡорт Теле Көнө)</i>. Month: December<br>
+- ▶️🎪 Sabantuy <i>(Сабантуй / Һабантуй)</i>. Month: June or July
+- ▶️🗽 Bashkir Language Day <i>(День Башкирского Языка / Башҡорт Теле Көнө)</i>. Month: December<br>
 <u>Kabardino-Balkaria - Regional Special:</u>
-- 🏧 Balkar Day <i>(День Возрождения Балкарского Народа / Малкъар Халкъны Жангырыууну Кюню)</i>. Month: March<br>
+- 🏧🗽 Balkar Day <i>(День Возрождения Балкарского Народа / Малкъар Халкъны Жангырыууну Кюню)</i>. Month: March<br>
 <u>Karachay-Cherkessia - Regional Special:</u>
-- 🅿️ Circassian Day <i>(День Черкесов / Адыгэхэм я Махуэ)</i>. Month: May<br>
+- 🅿️🗽 Circassian Day <i>(День Черкесов / Адыгэхэм я Махуэ)</i>. Month: May<br>
 <u>North Ossetia - Regional Special:</u>
-- 🈳 Rekom Shrine Festival <i>(Праздник Святилища Реком / Рекомы Бæрæгбон)</i>. Month: June
-- 🈳 Khetag's Day <i>(День Хетага / Хетæджы Уастырджи)</i>. Month: July
-- 🈳 Uacilla Celebration <i>(Праздник Уацилла / Уациллайы Бæрæгбон)</i>. Month: June or July
-- 🈳 Dzheorguyba <i>(Джеоргуба / Уастырджийы Бонтæ)</i>. Month: November
-- 🈳 Ossetian Beer Festival <i>(Фестиваль Осетинского Пива / Ирон Бæгæны)</i>. Month: September<br>
+- 🈳🗽 Rekom Shrine Festival <i>(Праздник Святилища Реком / Рекомы Бæрæгбон)</i>. Month: June
+- 🈳🗽 Khetag's Day <i>(День Хетага / Хетæджы Уастырджи)</i>. Month: July
+- 🈳🎪 Uacilla Celebration <i>(Праздник Уацилла / Уациллайы Бæрæгбон)</i>. Month: June or July
+- 🈳🗽 Dzheorguyba <i>(Джеоргуба / Уастырджийы Бонтæ)</i>. Month: November
+- 🈳🫕 Ossetian Beer Festival <i>(Фестиваль Осетинского Пива / Ирон Бæгæны)</i>. Month: September<br>
 <u>St. Petersburg-City - Regional Special:</u>
 - 🎪 Scarlet Sails Festival <i>(Алые Паруса)</i>. Month: June
 - 🎪 White Nights Festival <i>(Белые Ночи Санкт-Петербурга)</i>. Month: June to July<br>
 <u>Leningrad - Regional Special:</u>
-- 🛂 Tree of Life: Vepsian Cultural Festival <i>(Древо Жизни / Elon Pu)</i>. Month: June<br>
+- 🛂🎪 Tree of Life: Vepsian Cultural Festival <i>(Древо Жизни / Elon Pu)</i>. Month: June<br>
 <u>Krasnodar - Regional Special:</u>
 - 🫕 Kuban Kvass Festival <i>(Фестиваль Кубанского Кваса)</i>. Month: May
 

@@ -415,9 +415,9 @@ Hej! Here's a glimpse into my experiences in prosperous Germany, which I visited
 - 🎪 Cologne Carnival <i>(Kölner Karneval)</i>. Month: February
 - 🎪 Düsseldorf Carnival <i>(Düsseldorfer Karneval)</i>. Month: February<br>
 <u>Bavaria - Regional Special:</u> 
-- 3️⃣ Oktoberfest <i>(Oktoberfest / D'Wiesn)</i>. Month: September to  October
-- 🫕 Strong Beer Season <i>(Starkbierzeit / Stoakbiazeid)</i>. Month: February
-- 🎪 Gäubodenvolksfest <i>(Gäubodenvolksfest / Gaibodnvoiksfest)</i>. Month: August
+- 3️⃣🎪 Oktoberfest <i>(Oktoberfest / D'Wiesn)</i>. Month: September to  October
+- 3️⃣🫕 Strong Beer Season <i>(Starkbierzeit / Stoakbiazeid)</i>. Month: February
+- 3️⃣🎪 Gäubodenvolksfest <i>(Gäubodenvolksfest / Gaibodnvoiksfest)</i>. Month: August
 
 
 <b>💐 National flower: </b>

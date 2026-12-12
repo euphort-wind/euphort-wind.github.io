@@ -316,18 +316,18 @@ Hej! Here's a glimpse into my experiences in incredible Poland, which I visited 
 - 🗽 Independence Day of Poland <i>(Narodowe Święto Niepodległości)</i>. Month: November
 - 🗽 Third May Constitution Day <i>(Święto Konstytucji 3 Maja)</i>. Month: May<br>
 <u>Pomerania - Regional Special:</u>
-- 9️⃣ Wdzydze Fair <i>(Jarmark Wdzydzki / Wdzëcczi Jarmark)</i>. Month: July
-- 9️⃣ Kashubian Unity Day <i>(Dzień Jedności Kaszubów / Dzéń Jednotë Kaszëbów)</i>. Month: March
+- 9️⃣🎪 Wdzydze Fair <i>(Jarmark Wdzydzki / Wdzëcczi Jarmark)</i>. Month: July
+- 9️⃣🗽 Kashubian Unity Day <i>(Dzień Jedności Kaszubów / Dzéń Jednotë Kaszëbów)</i>. Month: March
 - 🎪 St. Dominic's Fair <i>(Gdański Jarmark św. Dominika)</i>. Month: July to August
 <br> 
 <u>Silesia - Regional Special:</u> 
-- 🔟 Silesian Days (Święto Śląska). Month: June to July
-- 🎪 Barbórka (Barbórka / Barbůrka). Month: December<br> 
+- 🔟🎪 Święto Śląska <i>(Święto Śląska)</i>. Month: June to July
+- 🔟🗽 Barbórka <i>(Barbórka / Barbůrka)</i>. Month: December<br> 
 <u>Lesser Poland - Regional Special:</u> 
-- 🎪 Rękawka (Rękawka). Month: March or April
-- 🎪 Wianki Festival (Wianki). Month: June
-- 🔢 Góralski Carnival (Karnawał Góralski). Month: February
-- 🔢 Festival of Goral Folklore (Festiwal Folkloru Ziem Górskich). Month: August 
+- 🎪 Rękawka <i>(Rękawka)</i>. Month: March or April
+- 🎪 Wianki Festival <i>(Wianki)</i>. Month: June
+- 🔢🎪 Góralski Carnival <i>(Karnawał Góralski)</i>. Month: February
+- 🔢🎪 Festival of Goral Folklore <i>(Festiwal Folkloru Ziem Górskich)</i>. Month: August 
 
 <b>💐 National flower: </b> 
 - <b>Red Poppy <i>(Mak Polny)</i></b><br>

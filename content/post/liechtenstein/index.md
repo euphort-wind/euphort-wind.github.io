@@ -142,7 +142,7 @@ Hej! Here's a glimpse into my experiences in prosperous Liechtenstein, which I v
 - 🎪 Funkensonntag <i>(Funkensonntag)</i>. Month: February or March
 - 🗽 National Day of Liechtenstein <i>(Staatsfeiertag)</i>. Month: August<br>
 <u>Triesenberg - Regional Special:</u> 
-- 6️⃣ Walsertreffen <i>(Walsertreffen)</i>. Month: September
+- 6️⃣🗽 Walsertreffen <i>(Walsertreffen)</i>. Month: September
 
 <b>💐 National flower: </b> 
 - <b>Yellow Lily <i>(Gelbe Lilie)</i></b> 

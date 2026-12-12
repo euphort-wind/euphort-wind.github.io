@@ -172,7 +172,7 @@ Hej! Here's a glimpse into my experiences in cozy Estonia, which I visited in 20
 - 🎪 Tartu Student Days <i>(Tartu Tudengipäevad)</i>. Month: April and September
 <br>
 <u>Võru - Regional Special:</u> 
-- 0️⃣ Seto Kingdom Day <i>(Seto Kuningriigi Päev / Seto Kuningriik)</i>. Month: August
+- 0️⃣🗽 Seto Kingdom Day <i>(Seto Kuningriigi Päev / Seto Kuningriik)</i>. Month: August
 - 🎪 Võru Folk Festival <i>(Võru Folkloorifestival  / Võro Folkloorifestival)</i>. Month: July
 
 

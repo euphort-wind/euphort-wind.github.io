@@ -171,7 +171,7 @@ Hej! Here's a glimpse into my experiences in enchanting Slovakia, which I visite
 - 🎪 Fašiangy <i>(Fašiangy)</i>. Month: January to February
 - 🎪 Jánošík's Days <i>(Jánošíkove Dni)</i>. Month: July
 - 🗽 Day of the Establishment of the Slovak Republic <i>(Deň Vzniku Slovenskej Republiky)</i>. Month: January
-- 🛅 Day of Rusyns in Slovakia <i>(Deň Rusínov na Slovensku / День Русинів)</i>. Month: June<br>
+- 🛅🗽 Day of Rusyns in Slovakia <i>(Deň Rusínov na Slovensku / День Русинів)</i>. Month: June<br>
 <u>Banská Bystrica - Regional Special:</u> 
 - 🎪 Detva Folklore Festival <i>(Folklórne Slávnosti pod Poľanou)</i>. Month: July
 - 🎪 Salamander Days <i>(Salamandrové Dni)</i>. Month: September

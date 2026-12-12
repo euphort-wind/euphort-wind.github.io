@@ -276,16 +276,16 @@ Hej! Here's a glimpse into my experiences in fabulous Romania, which I visited i
 - 🎪 Dragobete <i>(Dragobete)</i>. Month: February
 - 🗽 National Day of Romania <i>(Ziua Națională a României)</i>. Month: December
 - 🗽 Day of the Unification of the Romanian Principalities <i>(Ziua Unirii Principatelor Române)</i>. Month: January
-- #️⃣ International Romani Day <i>(Ziua Internațională a Romilor / Maśkarthemutno Rromenqo Dives)</i>. Month: April<br>
+- #️⃣🗽 International Romani Day <i>(Ziua Internațională a Romilor / Maśkarthemutno Rromenqo Dives)</i>. Month: April<br>
 <u>Covasna - Regional Special:</u> 
-- *️⃣ Szeklerland Days <i>(Zilele Ținutului Secuiesc / Székelyföld Napok)</i>. Month: May
-- *️⃣ Székely Freedom Day <i>(Ziua Libertății Secuilor / Székely Szabadság Napja)</i>. Month: March
-- *️⃣ Szekler Sausage Parade <i>(Parada Cârnaților Secuiești / Székely Kolbászparádé)</i>. Month: November<br>
+- *️⃣🗽 Szeklerland Days <i>(Zilele Ținutului Secuiesc / Székelyföld Napok)</i>. Month: May
+- *️⃣🗽 Székely Freedom Day <i>(Ziua Libertății Secuilor / Székely Szabadság Napja)</i>. Month: March
+- *️⃣🫕 Szekler Sausage Parade <i>(Parada Cârnaților Secuiești / Székely Kolbászparádé)</i>. Month: November<br>
 <u>Brașov - Regional Special:</u> 
 - 🎪 Junii Brașoveni <i>(Junii Brașoveni)</i>. Month: April or May
 - 🫕 Prejmer Pancake Festival <i>(Festivalul Clătitelor)</i>. Month: February to March
-- ⏏️ Kronenfest <i>(Sărbătoarea Cununii / Siebenbürger Kronenfest)</i>. Month: June
-- ⏏️ Haferland Week <i>(Săptămâna Haferland / Kulturwoche Haferland)</i>. Month: August<br>
+- ⏏️🎪 Kronenfest <i>(Sărbătoarea Cununii / Siebenbürger Kronenfest)</i>. Month: June
+- ⏏️🗽 Haferland Week <i>(Săptămâna Haferland / Kulturwoche Haferland)</i>. Month: August<br>
 <u>Mureș - Regional Special:</u>
 - 🎪 Mureș Valley Festival <i>(Festivalul Văii Mureșului)</i>. Month: July
 - 🎪 Sighișoara Medieval Festival <i>(Festivalul Sighișoara Medievală)</i>. Month: July<br>

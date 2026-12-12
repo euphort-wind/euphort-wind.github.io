@@ -236,9 +236,9 @@ Hej! Here's a glimpse into my experiences in beautiful multifaceted Belgium, whi
 - 🎪 Flower Carpet  <i>(Tapis de Fleurs / Bloementapijt)</i>. Month: August 
 - 🎪 Ommegang of Brussels <i>(Ommegang de Bruxelles / Ommegang van Brussel)</i>. Month: July<br> 
 <u>Flanders - Regional Special:</u> 
-- 5️⃣ Flemish Community Day <i>(Feestdag van de Vlaamse Gemeenschap)</i>. Month: July 
-- 🎪 Carnival of Aalst <i>(Aalst Carnaval)</i>. Month: February or March
-- 🎪 Kattenstoet <i>(Kattenstoet)</i>. Month: May
+- 5️⃣🗽 Flemish Community Day <i>(Feestdag van de Vlaamse Gemeenschap)</i>. Month: July 
+- 5️⃣🎪 Carnival of Aalst <i>(Aalst Carnaval)</i>. Month: February or March
+- 5️⃣🎪 Kattenstoet <i>(Kattenstoet)</i>. Month: May
 
 
 
