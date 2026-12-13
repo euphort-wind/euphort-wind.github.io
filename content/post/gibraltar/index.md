@@ -68,12 +68,12 @@ Hej! Here's a glimpse into my experiences in bustling Gibraltar, which I visited
     - The Convent
     - Rock of Gibraltar
     - Europa Point
-    - Gibraltar Upper Rock Nature Reserve 
     - Apes Den
     - St. Michael's Cave
     - Gibraltar National Museum 
     - Cathedral of the Holy Trinity 
     - Cathedral of St. Mary the Crowned
+    - Gibraltar Upper Rock Nature Reserve 
     - Europa Waterfall
     - Coaling Island 
 {{< /spoiler >}}
@@ -97,8 +97,8 @@ Hej! Here's a glimpse into my experiences in bustling Gibraltar, which I visited
 
 
 <b>🎬 Local movies:</b>
-- Gibraltar: My Rock. Year: 2013. Genre: documentary
-- People of the Rock: The Llanitos of Gibraltar. Year: 2009. Genre: documentary
+- 📝 Gibraltar: My Rock. Year: 2013. Genre: documentary
+- 📝 People of the Rock: The Llanitos of Gibraltar. Year: 2009. Genre: documentary
 
 
 <b>🪔 Authentic features:</b>
@@ -112,12 +112,15 @@ Hej! Here's a glimpse into my experiences in bustling Gibraltar, which I visited
 
 
 <b>🎊 Authentic holidays & celebrations:</b>
-- Gibraltar National Day. Month: September
-- Three Kings' Cavalcade. Month: January
+- 🗽 Gibraltar National Day. Month: September
+- 🗽 Three Kings' Cavalcade. Month: January
+- 🫕 Calentita Food Festival. Month: June
+- 🎪 Gibraltar Spring Festival. Month: May to June
+- 🎪 Gibraltar Annual Fair. Month: August
 
 
 <b>💐 National flower: </b> 
-- Gibraltar Candytuft
+- <b>Gibraltar Candytuft</b> 
 
 
 <b>🦉 Local wisdom:</b> "Better a small port with peace than a grand harbor with war." — Gibraltarian proverb
