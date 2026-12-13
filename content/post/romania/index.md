@@ -73,7 +73,7 @@ Hej! Here's a glimpse into my experiences in fabulous Romania, which I visited i
     - Curtea Veche Church <i>(Biserica Curtea Veche)</i>
     - National Museum of Art <i>(Muzeul Național de Artă)</i>
     - Stavropoleos Monastery <i>(Mănăstirea Stavropoleos)</i>
-    - Old Town Bucharest <i>(Centrul Istoric al Bucureștiului)</i>
+    - Bucharest Old Town <i>(Centrul Istoric al Bucureștiului)</i>
     - National History Museum of Romania <i>(Muzeul Național de Istorie)</i>
 2. Sinaia
     - Peleș Castle <i>(Castelul Peleș)</i>

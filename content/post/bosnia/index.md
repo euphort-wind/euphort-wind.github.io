@@ -149,7 +149,7 @@ Hej! Here's a glimpse into my experiences in resilient Bosnia and vibrant Herzeg
 - 🍰 Ruske Kape <i>(Ruske Kape)</i>
 - 🧀 Vlašić Cheese <i>(Vlašićki Sir)</i>
 - 🧀 Livno Cheese <i>(Livanjski Sir)</i>
-- 🧀 Bosnian Dried Smoked Cheese <i>(Suhi Dimljeni Sir)</i>
+- 🧀 Bosnian Smoked Cheese <i>(Suhi Dimljeni Sir)</i>
 - 🫓 Somun <i>(Somun)</i>
 - 🍶 Bosnian Coffee <i>(Bosanska Kafa)</i><br>
 <u>Sarajevo - Regional Special:</u> 

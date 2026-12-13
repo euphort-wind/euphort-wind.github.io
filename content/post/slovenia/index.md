@@ -73,7 +73,7 @@ Hej! Here's a glimpse into my experiences in tranquil Slovenia, which I visited 
     - Tivoli City Park <i>(Mestni Park Tivoli)</i>
     - Ljubljana Opera House <i>(Ljubljanska Operna Hiša)</i>  
 2. Kranj
-    - Old Town Kranj <i>(Staro Mestno Jedro)</i>
+    - Kranj Old Town <i>(Staro Mestno Jedro)</i>
     - St. Kancijan’s Church <i>(Cerkev sv. Kancijana)</i>
     - Kranj Town Hall <i>(Mestna Hiša Kranj)</i>
     - Kieselstein Castle <i>(Grad Kieselstein)</i>

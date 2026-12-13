@@ -128,7 +128,7 @@ Hej! Here's a glimpse into my experiences in beautiful multifaceted Belgium, whi
 - 🌐 Lost Frequencies (DJ). Genre: pop
 - 🌐 Charlotte de Witte (DJ). Genre: dark techno
 - 🌐 Essyla (singer). Genre: dance pop
-- 🌐 Technotronic (DJ project). Genre: new beat
+- 🌐 Technotronic (project). Genre: new beat
 - 🌐 Frank de Wulf (DJ). Genre: belgian techno
 - 🌐 Da Rick (DJ). Genre: jumpstyle
 - 🌐 Lethal MG (DJ). Genre: tekstyle

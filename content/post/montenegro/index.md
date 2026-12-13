@@ -62,7 +62,7 @@ Hej! Here's a glimpse into my experiences in unique Montenegro, which I visited 
 
 {{< spoiler text="Click to view" >}}
 1. Kotor
-    - Old Town Kotor <i>(Стари Град Котор)</i>
+    - Kotor Old Town <i>(Стари Град Котор)</i>
     - Kotor Fortress <i>(Которска Тврђава)</i>
     - Kotor Cathedral <i>(Катедрала Светог Трипуна)</i>
     - Pima Palace <i>(Палата Пима)</i>

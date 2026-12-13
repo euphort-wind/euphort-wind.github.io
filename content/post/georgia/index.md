@@ -67,7 +67,7 @@ Hej! Here's a glimpse into my experiences in resplendent Georgia, which I visite
     - Kartlis Deda <i>(ქართლის დედა)</i>
     - Anchiskhati Basilica <i>(ანჩისხატი)</i>
     - Narikala Fortress <i>(ნარიყალა)</i>
-    - Old Town Tbilisi <i>(ძველი თბილისი)</i>
+    - Tbilisi Old Town <i>(ძველი თბილისი)</i>
     - Bridge of Peace <i>(მშვიდობის ხიდი)</i>
     - Gabriadze Theatre <i>(გაბრიაძის თეატრი)</i>
     - Public Service Hall <i>(იუსტიციის სახლი)</i>
@@ -83,7 +83,7 @@ Hej! Here's a glimpse into my experiences in resplendent Georgia, which I visite
     - Jvari Monastery <i>(ჯვრის მონასტერი)</i>
     - Bebristsikhe Fortress <i>(ბებრისციხე)</i>
     - Samtavro Monastery <i>(სამთავროს მონასტერი)</i>
-    - Old Town Mtskheta <i>(მცხეთის ძველი ქალაქი)</i>
+    - Mtskheta Old Town <i>(მცხეთის ძველი ქალაქი)</i>
     - Armaztsikhe Archaeological Site <i>(არმაზციხე)</i>
     - Svetitskhoveli Cathedral <i>(სვეტიცხოვლის საკათედრო ტაძარი)</i>
 3. Signagi

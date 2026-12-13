@@ -91,7 +91,7 @@ Hej! Here's a glimpse into my experiences in magical Norway, which I visited in 
     - Flåm Railway Museum <i>(Flåmsbanemuseet)</i>
     - Brekkefossen Waterfall <i>(Brekkefossen)</i>
 4. Fredrikstad
-    - Old Town Fredrikstad <i>(Gamlebyen)</i>
+    - Fredrikstad Old Town <i>(Gamlebyen)</i>
     - Kongsten Fort <i>(Kongsten)</i>
     - Isegran Fort <i>(Isegran)</i>
     - Fredrikstad Museum <i>(Fredrikstad Museum)</i>

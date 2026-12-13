@@ -84,7 +84,7 @@ Hej! Here's a glimpse into my experiences in graceful Greece, which I visited in
     - Chalkida Promenade <i>(Παραλία Χαλκίδας)</i>
     - Archaeological Museum of Chalkis <i>(Αρχαιολογικό Μουσείο Χαλκίδας)</i>
 3. Rhodes
-    - Old Town Rhodes <i>(Παλιά Πόλη της Ρόδου)</i>
+    - Rhodes Old Town <i>(Παλιά Πόλη της Ρόδου)</i>
     - Palace of the Grand Master of the Knights of Rhodes <i>(Παλάτι του Μεγάλου Μαγίστρου)</i>
     - Street of the Knights <i>(Οδός των Ιπποτών)</i>
     - Ancient Stadium of Rhodes <i>(Αρχαίο Στάδιο της Ρόδου)</i>

@@ -103,7 +103,7 @@ Hej! Here's a glimpse into my experiences in incredible Poland, which I visited 
     - Hel Lighthouse <i>(Latarnia Morska Hel)</i>
     - Fisheries Museum <i>(Muzeum Rybołówstwa)</i>
 6. Kraków
-    - Old Town Kraków <i>(Stare Miasto)</i>
+    - Kraków Old Town <i>(Stare Miasto)</i>
     - Kraków Barbican <i>(Barbakan)</i>
     - Cloth Hall <i>(Sukiennice)</i>
     - Main Market Square <i>(Rynek Główny)</i>
