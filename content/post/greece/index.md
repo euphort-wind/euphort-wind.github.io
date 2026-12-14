@@ -367,7 +367,7 @@ Hej! Here's a glimpse into my experiences in graceful Greece, which I visited in
 
 
 <b>💐 National flower: </b> 
-- Bear's Breech <i>(Άκανθος)</i><br>
+- <b>Bear's Breech <i>(Άκανθος)</i></b><br>
 <u><b>Crete - Regional Special:</b></u> 
 - Cretan Dittany <i>(Δίκταμο / Έρωντας)</i>
 
