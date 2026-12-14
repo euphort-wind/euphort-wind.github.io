@@ -213,19 +213,19 @@ Hej! Here's a glimpse into my experiences in the vibrant Netherlands, which I vi
 - 🧀 Boerenkaas <i>(Boerenkaas)</i>
 - 🥫 Fritessaus <i>(Fritessaus)</i>
 - 🍶 Jenever <i>(Brand: "Bols Zeer Oude")</i></br>
-<u>North Holland - Regional Special:</u> 
+<u><b>North Holland - Regional Special:</b></u> 
 - 🥓 Ossenworst <i>(Ossenworst)</i>
 - 🧀 Gouda <i>(Goudse Kaas)</i>
 - 🧀 Edam <i>(Edammer)</i></br>
-<u>Utrecht - Regional Special:</u> 
+<u><b>Utrecht - Regional Special:</b></u> 
 - 🍰 Utrechtse Spritsen <i>(Utrechtse Spritsen)</i>
 - 🧀 Leerdammer <i>(Leerdammer)</i>  </br>
-<u>South Holland - Regional Special:</u> 
+<u><b>South Holland - Regional Special:</b></u> 
 - 🥘 Hutspot <i>(Hutspot)</i>
 - 🥘 Kapsalon <i>(Kapsalon)</i>
 - 🍰 Haagse Bluf <i>(Haagse Bluf)</i>
 - 🧀 Maasdam <i>(Maasdamer)</i></br>
-<u>Friesland - Regional Special:</u>
+<u><b>Friesland - Regional Special:</b></u>
 - 7️⃣🍰 Oranjekoek <i>(Oranjekoek / Oranjekoeke)</i>
 - 7️⃣🍰 Fryske Dúmkes <i>(Fryske Dúmkes / Dúmkes)</i>
 - 7️⃣🍰 Suikerbrood <i>(Suikerbrood / Sûkerbôle)</i>
@@ -278,18 +278,18 @@ Hej! Here's a glimpse into my experiences in the vibrant Netherlands, which I vi
   - 💃 Matelotte Dance <i>(Matelotte-Dans)</i>
 - ⛰️ Dutch Canals <i>(Kanalen)</i>
 - ⛰️ Dutch Polders <i>(Polders)</i><br>
-<u>North Holland - Regional Special:</u>
+<u><b>North Holland - Regional Special:</b></u>
 - 🏛️ Amsterdam School Architecture <i>(Amsterdamse School Architectuur)</i><br>
-<u>South Holland - Regional Special:</u>
+<u><b>South Holland - Regional Special:</b></u>
 - 🏺 Gouda Clay Pipes <i>(Goudse Pijpen)</i>
 - 🏛️ New Hague School Architecture <i>(Nieuwe Haagse School Architectuur)</i>
 - 🎨 Leiden Wall Poems <i>(Muurgedichten in Leiden)</i>
 - 🎨 Delftware <i>(Delfts Blauw)</i>
 - 👘 Garb: Scheveningse Klederdracht <i>(Scheveningse Klederdracht)</i>
 - 🏰 Heritage of the County of Holland <i>(Graafschap Holland / Comitatus Hollandiae)</i><br>
-<u>Utrecht - Regional Special:</u> 
+<u><b>Utrecht - Regional Special:</b></u> 
 - 🏰 Heritage of the Prince-Bishopric of Utrecht <i>(Sticht Utrecht / Episcopatus Ultraiectensis)</i><br>
-<u>Friesland - Regional Special:</u> 
+<u><b>Friesland - Regional Special:</b></u> 
 - 7️⃣ Culture of Frisians <i>(Friezen / Frysken)</i>
   - 7️⃣🦉 Concept: Frisian Freedom <i>(Friese Vrijheid / Fryske Frijheid)</i>
   - 7️⃣🏺 Frisian Chair Clocks <i>(Friese Stoelklokken  / Fryske Stoelklokken)</i>
@@ -312,16 +312,16 @@ Hej! Here's a glimpse into my experiences in the vibrant Netherlands, which I vi
 - 🗽 King's Day <i>(Koningsdag)</i>. Month: April
 - 🎪 Sinterklaas Feast <i>(Sinterklaas)</i>. Month: December
 - 🏃🏻 Unox New Year's Dive <i>(Nieuwjaarsduik)</i>. Month: January<br>
-<u>North Holland - Regional Special:</u> 
+<u><b>North Holland - Regional Special:</b></u> 
 - 🎪 National Tulip Day <i>(Nationale Tulpendag)</i>. Month: January
 - 🎪 Holland Festival <i>(Holland Festival)</i>. Month: June<br>
-<u>South Holland - Regional Special:</u> 
+<u><b>South Holland - Regional Special:</b></u> 
 - 🎪 3 October Festival <i>(Leidens Ontzet)</i>. Month: October
 - 🫕 Flag Day Scheveningen <i>(Vlaggetjesdag)</i>. Month: June
 - 🎪 Rotterdam Summer Carnival <i>(Zomercarnaval)</i>. Month: July<br>
-<u>Utrecht - Regional Special:</u> 
+<u><b>Utrecht - Regional Special:</b></u> 
 - 🎸 Utrecht Early Music Festival <i>(Festival Oude Muziek)</i>. Month: August to September<br>
-<u>Friesland - Regional Special:</u> 
+<u><b>Friesland - Regional Special:</b></u> 
 - 7️⃣🎪 Oerol Festival <i>(Oerol / Oerol)</i>. Month: June
 - 7️⃣🏃🏻 Skûtsjesilen <i>(Skûtsjesilen / Skûtsjesilen)</i>. Month: July or August
 - 7️⃣🏃🏻 Elfstedentocht <i>(Elfstedentocht / Alvestêdetocht)</i>. Month: January or February
@@ -330,7 +330,7 @@ Hej! Here's a glimpse into my experiences in the vibrant Netherlands, which I vi
 <b>💐 National flower: </b> 
 - Historically: <b>Tulip <i>(Tulp)</i></b>  
 - Officially: <b>Daisy <i>(Madeliefje)</i></b> <br>
-<u>Friesland - Regional Special:</u> 
+<u><b>Friesland - Regional Special:</b></u> 
 - Fringed Water-Lily <i>(Pompeblêd)</i>
 
 

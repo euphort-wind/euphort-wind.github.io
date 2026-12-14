@@ -168,7 +168,7 @@ Hej! Here's a glimpse into my experiences in resplendent Spain, which I visited 
 - 🍶 Tinto de Verano Cocktail <i>(Tinto de Verano)</i>
 - 🍶 Sangria Cocktail <i>(Sangría)</i>
 </br>
-<u>Catalonia - Regional Special:</u>
+<u><b>Catalonia - Regional Special:</b></u>
 - 🥓 Fuet Sausage <i>(Fuet / Fuet)</i>
 - 🥗 Samfaina <i>(Samfaina / Samfaina)</i>
 - 🥗 Esqueixada <i>(Esqueixada / Esqueixada)</i>
@@ -185,7 +185,7 @@ Hej! Here's a glimpse into my experiences in resplendent Spain, which I visited 
 - 🥫 Romesco Sauce <i>(Romesco / Romesco)</i>
 - 🥫 Xató Sauce <i>(Cható / Xató)</i>
 </br>
-<u>Andalusia - Regional Special:</u>
+<u><b>Andalusia - Regional Special:</b></u>
 - 🥓 Mojama <i>(Mojama)</i>
 - 🥗 Pipirrana Salad <i>(Pipirrana)</i>
 - 🍲 Gazpacho <i>(Gazpacho)</i>
@@ -255,7 +255,7 @@ Hej! Here's a glimpse into my experiences in resplendent Spain, which I visited 
 - 🏰 Heritage of the Crown of Castile <i>(Corona de Castilla / Corona Castellae)</i>
 - 🏰 Heritage of the Crown of Aragon <i>(Corona de Aragón / Corona d'Aragón)</i>
 - 🏰 Heritage of the Spanish Republic <i>(República Española)</i><br>
-<u>Catalonia - Regional Special:</u> 
+<u><b>Catalonia - Regional Special:</b></u> 
 - 👲 Culture of Catalans <i>(Catalanes / Catalans)</i>
   - 🦉 Concept: Seny <i>(Seny / Seny)</i>
   - 🦉 Concept: Rauxa <i>(Rauxa / Rauxa)</i>
@@ -273,7 +273,7 @@ Hej! Here's a glimpse into my experiences in resplendent Spain, which I visited 
   - 🪕 Musical Instrument: Flabiol <i>(Flabiol / Flabiol)</i>
   - 👘 Garb: Espadrilles & Barretina <i>(Alpargatas y Barretina / Espardenyes i Barretina)</i>
 - 🏰 Heritage of the Principality of Catalonia <i>(Principado de Cataluña / Principat de Catalunya)</i><br>
-<u>Andalusia - Regional Special:</u> 
+<u><b>Andalusia - Regional Special:</b></u> 
 - 🦉 Concept: Duende <i>(Duende)</i>
 - 🏺 Biznaga Bouquets <i>(Biznagas Malagueñas)</i>
 - ⛵ Jábega Boats <i>(Jábegas)</i>
@@ -296,12 +296,12 @@ Hej! Here's a glimpse into my experiences in resplendent Spain, which I visited 
 - National Day of Spain <i>(Fiesta Nacional de España)</i>. Month: October
 - Constitution Day of Spain <i>(Día de la Constitución Española)</i>. Month: December
 - La Tomatina <i>(La Tomatina)</i>. Month: August<br>
-<u>Catalonia - Regional Special:</u>
+<u><b>Catalonia - Regional Special:</b></u>
 - Day of Books and Roses <i>(Día de San Jorge / Diada de Sant Jordi)</i>. Month: April
 - La Patum <i>(Patum de Berga / Patum de Berga)</i>. Month: May or June
 - National Day of Catalonia <i>(Día de Cataluña / Diada Nacional de Catalunya)</i>. Month: September
 - La Mercè <i>(Fiestas de la Merced / La Mercè)</i>. Month: September<br>
-<u>Andalusia - Regional Special:</u> 
+<u><b>Andalusia - Regional Special:</b></u> 
 - Seville Fair <i>(Feria de Abril de Sevilla)</i>. Month: April
 - Patios Festival of Córdoba <i>(Festival de los Patios Cordobeses)</i>. Month: May
 - Carnival of Cádiz <i>(Carnaval de Cádiz)</i>. Month: February
@@ -310,9 +310,9 @@ Hej! Here's a glimpse into my experiences in resplendent Spain, which I visited 
 
 <b>💐 National flower: </b>
 - Red Carnation <i>(Clavel Rojo)</i><br>
-<u>Catalonia - Regional Special:</u> 
+<u><b>Catalonia - Regional Special:</b></u> 
 - Weaver's Broom <i>(Retama / Ginesta)</i><br>
-<u>Andalusia - Regional Special:</u> 
+<u><b>Andalusia - Regional Special:</b></u> 
 - Wide-Leaved Iris <i>(Iris Planifolia)</i>
 
 

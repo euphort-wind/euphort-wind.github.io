@@ -163,12 +163,12 @@ Hej! Here's a glimpse into my experiences in magical Norway, which I visited in 
 - 🍶 Julebrus Soda <i>(Brand: "Hansa")</i>
 - 🍶 Norwegian Akevitt <i>(Brands: "Løiten", "Linie")</i>
 </br>
-<u>Vestland - Regional Special:</u>
+<u><b>Vestland - Regional Special:</b></u>
 - 🍲 Bergen Fish Soup <i>(Bergens Fiskesuppe)</i>
 - 🥘 Bergen Pressed Cod <i>(Persetorsk)</i>
 - 🥘 Plukkfisk <i>(Plukkfisk)</i>
 </br>
-<u>Vestfold - Regional Special:</u> 
+<u><b>Vestfold - Regional Special:</b></u> 
 - 🥫 Sandefjord Sauce <i>(Sandefjordsmør)</i>
 
 
@@ -225,7 +225,7 @@ Hej! Here's a glimpse into my experiences in magical Norway, which I visited in 
 - ⛰️ Strandflat Landforms <i>(Strandflate)</i>
 - ⛰️ Norwegian Fjords <i>(Fjorder)</i> 
 </br>
-<u>Vestland - Regional Special:</u> 
+<u><b>Vestland - Regional Special:</b></u> 
 - 🎨 Hardanger Embroidery <i>(Hardangersøm)</i>
   
   
@@ -235,13 +235,13 @@ Hej! Here's a glimpse into my experiences in magical Norway, which I visited in 
 - 🗽 Olsok <i>(Olsok)</i>. Month: July
 - 🗽 Norwegian Constitution Day <i>(Syttende Mai)</i>. Month: May
 - 🎪 Russefeiring <i>(Russefeiring)</i>. Month: April to May<br>
-<u>Vestland - Regional Special:</u> 
+<u><b>Vestland - Regional Special:</b></u> 
 - 🎸 Bergen International Festival <i>(Festspillene i Bergen)</i>. Month: May to June<br>
-<u>Vestfold - Regional Special:</u> 
+<u><b>Vestfold - Regional Special:</b></u> 
 - 🎪 Midgard Viking Festival <i>(Midgard Vikingfestival)</i>. Month: July<br> 
-<u>Østfold - Regional Special:</u> 
+<u><b>Østfold - Regional Special:</b></u> 
 - 🎸 Glomma Festival <i>(Glommafestivalen)</i>. Month: July<br> 
-<u>Oslo-City - Regional Special:</u> 
+<u><b>Oslo-City - Regional Special:</b></u> 
 - 🎸 Øya Festival <i>(Øyafestivalen)</i>. Month: August
 - 🎪 Oslo Medieval Festival <i>(Oslo Middelalderfestival)</i>. Month: May to June 
 

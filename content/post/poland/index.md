@@ -200,11 +200,11 @@ Hej! Here's a glimpse into my experiences in incredible Poland, which I visited 
 - 🍶 Polish Bison Grass Vodka <i>(Brand: "Żubrówka")</i>
 - 🍶 Polish Nalewka <i>(Brands: "Lubelska Wiśniówka", "Soplica Orzech Laskowy")</i>
 </br>
-<u>Pomerania - Regional Special:</u> 
+<u><b>Pomerania - Regional Special:</b></u> 
 - 9️⃣🥓 Kashubian Pickled  Herring <i>(Śledzie po Kaszubsku / Szledz po Kaszëbskù)</i>
 - 9️⃣🍰 Kashubian Ruchanki with Apples <i>(Kaszubskie Ruchanki / Kaszëbsczé Ruchanki)</i>
 </br>
-<u>Silesia - Regional Special:</u> 
+<u><b>Silesia - Regional Special:</b></u> 
 - 🔟🥓 Krupniok Śląski <i>(Krupniok Śląski / Krupniok)</i>
 - 🔟🥗 Szałot <i>(Szałot / Szałot)</i>
 - 🔟🍲 Wodzianka <i>(Wodzianka / Wodźůnka)</i>
@@ -217,7 +217,7 @@ Hej! Here's a glimpse into my experiences in incredible Poland, which I visited 
 - 🔟🍰 Makówki <i>(Makówki / Makůwki)</i>
 - 🔟🧀 Hauskyjza <i>(Ser Domowy / Hauskyjza)</i>
 </br>
-<u>Lesser Poland - Regional Special:</u> 
+<u><b>Lesser Poland - Regional Special:</b></u> 
 - 🥓 Kraków Sausage <i>(Kiełbasa Krakowska)</i>
 - 🥙 Maczanka Krakowska <i>(Maczanka Krakowska)</i>
 - 🫓 Obwarzanek Krakowski <i>(Obwarzanek)</i>
@@ -265,7 +265,7 @@ Hej! Here's a glimpse into my experiences in incredible Poland, which I visited 
   - 🃏 Mariasz Card Game <i>(Mariasz)</i>
   - 👘 Garb: Delia & Żupan <i>(Delia i Żupan)</i>
 - 🏰 Heritage of the Duchy of Warsaw <i>(Księstwo Warszawskie / Duché de Varsovie)</i><br>
-<u>Pomerania - Regional Special:</u>
+<u><b>Pomerania - Regional Special:</b></u>
 - 🛠️ Baltic Amber Crafting <i>(Bursztyniarstwo)</i>
 - 9️⃣ Culture of Kashubians <i>(Kaszubi / Kaszëbi)</i>
   - 9️⃣🐦‍🔥 Kashubian Folklore <i>(Folklor Kaszubski / Kaszëbsczi Folklór)</i>
@@ -278,7 +278,7 @@ Hej! Here's a glimpse into my experiences in incredible Poland, which I visited 
 - 🏰 Heritage of the Duchy of Pomerania <i>(Księstwo Pomorskie / Herzogtum Pommern)</i>
 - 🏰 Heritage of the Free City of Danzig <i>(Wolne Miasto Gdańsk / Freie Stadt Danzig)</i>
 <br> 
-<u>Silesia - Regional Special:</u>
+<u><b>Silesia - Regional Special:</b></u>
 - ⛩️ Katowice Beboks <i>(Katowickie Beboki / Katowicke Beboki)</i>
 - 🔟 Culture of Silesians <i>(Ślązacy / Ślůnzoki)</i>
   - 🔟🐦‍🔥 Silesian Folklore <i>(Folklor Śląski / Ślōnski Folklor)</i>
@@ -289,7 +289,7 @@ Hej! Here's a glimpse into my experiences in incredible Poland, which I visited 
 - 👲 Legacy of Ancient Silesians <i>(Ślężanie)</i>
 - 🏰 Heritage of the Duchy of Silesia <i>(Księstwo Śląskie / Ślōnski Firsztyntōm)</i>
 <br> 
-<u>Lesser Poland - Regional Special:</u>
+<u><b>Lesser Poland - Regional Special:</b></u>
 - 🐦‍🔥 Legend of the Wawel Dragon <i>(Legenda o Smoku Wawelskim)</i>
 - 🏺 Kraków Szopki <i>(Szopki Krakowskie)</i>
 - 🎑 Lajkonik Ritual <i>(Lajkonik)</i>
@@ -315,15 +315,15 @@ Hej! Here's a glimpse into my experiences in incredible Poland, which I visited 
 - 🎪 Śmigus-Dyngus <i>(Śmigus-Dyngus)</i>. Month: March or April
 - 🗽 Independence Day of Poland <i>(Narodowe Święto Niepodległości)</i>. Month: November
 - 🗽 Third May Constitution Day <i>(Święto Konstytucji 3 Maja)</i>. Month: May<br>
-<u>Pomerania - Regional Special:</u>
+<u><b>Pomerania - Regional Special:</b></u>
 - 9️⃣🎪 Wdzydze Fair <i>(Jarmark Wdzydzki / Wdzëcczi Jarmark)</i>. Month: July
 - 9️⃣🗽 Kashubian Unity Day <i>(Dzień Jedności Kaszubów / Dzéń Jednotë Kaszëbów)</i>. Month: March
 - 🎪 St. Dominic's Fair <i>(Gdański Jarmark św. Dominika)</i>. Month: July to August
 <br> 
-<u>Silesia - Regional Special:</u> 
+<u><b>Silesia - Regional Special:</b></u> 
 - 🔟🎪 Święto Śląska <i>(Święto Śląska)</i>. Month: June to July
 - 🔟🗽 Barbórka <i>(Barbórka / Barbůrka)</i>. Month: December<br> 
-<u>Lesser Poland - Regional Special:</u> 
+<u><b>Lesser Poland - Regional Special:</b></u> 
 - 🎪 Rękawka <i>(Rękawka)</i>. Month: March or April
 - 🎪 Wianki Festival <i>(Wianki)</i>. Month: June
 - 🔢🎪 Góralski Carnival <i>(Karnawał Góralski)</i>. Month: February
@@ -331,11 +331,11 @@ Hej! Here's a glimpse into my experiences in incredible Poland, which I visited 
 
 <b>💐 National flower: </b> 
 - <b>Red Poppy <i>(Mak Polny)</i></b><br>
-<u>Pomerania - Regional Special:</u> 
+<u><b>Pomerania - Regional Special:</b></u> 
 - Kashubian Vetch <i>(Wyka Kaszubska / Kaszëbskô Wika)</i><br>
-<u>Silesia - Regional Special:</u>
+<u><b>Silesia - Regional Special:</b></u>
 - Red Rose <i>(Czerwona Róża / Czyrwōno Rōuza)</i><br>
-<u>Lesser Poland - Regional Special:</u> 
+<u><b>Lesser Poland - Regional Special:</b></u> 
 - Carline Thistle <i>(Dziewięćsił)</i>
 
 

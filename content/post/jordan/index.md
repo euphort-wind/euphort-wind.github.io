@@ -154,9 +154,9 @@ Hej! Here's a glimpse into my experiences in ancient Jordan, which I visited in 
 
 <b>🎊 Authentic holidays & celebrations:</b>
 - 🗽 Independence Day of Jordan <i>(<bdi style="direction: rtl;">عيد الاستقلال</bdi>)</i>. Month: May<br>
-<u>Ma'an - Regional Special:</u> 
+<u><b>Ma'an - Regional Special:</b></u> 
 - 🎪 Petra Cultural Festival <i>(<bdi style="direction: rtl;">مهرجان البترا الثقافي</bdi>)</i>. Month: October<br>
-<u>Aqaba - Regional Special:</u> 
+<u><b>Aqaba - Regional Special:</b></u> 
 - 🚹🎪 Aqaba Traditional Arts Festival <i>(<bdi style="direction: rtl;">مهرجان العقبة للفنون التقليدية</bdi>)</i>. Month: February
 - 🚹🏃🏻 Jordan Camel Racing and Nabati Poetry Festival  <i>(<bdi style="direction: rtl;">مهرجان الأردن لسباقات الهجن والشعر النبطي</bdi>)</i>. Month: October
 

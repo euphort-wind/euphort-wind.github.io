@@ -136,11 +136,11 @@ Hej! Here's a glimpse into my experiences in charming Andorra, which I visited i
 - 🗽 National Day of Andorra <i>(Mare de Déu de Meritxell)</i>. Month: September
 - 🗽 Constitution Day <i>(Dia de la Constitució)</i>. Month: March
 - 🏃🏻 Falles of the Pyrenees <i>(Falles del Pirineu)</i>. Month: June<br> 
-<u>Andorra la Vella - Regional Special:</u> 
+<u><b>Andorra la Vella - Regional Special:</b></u> 
 - 🎪 Andorra la Vella Annual Festival <i>(Festa Major d'Andorra la Vella)</i>. Month: August<br>
-<u>Escaldes-Engordany - Regional Special:</u> 
+<u><b>Escaldes-Engordany - Regional Special:</b></u> 
 - 🎪 Escaldes–Engordany Annual Festival <i>(Festa Major d'Escaldes-Engordany)</i>. Month: July<br>
-<u>La Massana - Regional Special:</u> 
+<u><b>La Massana - Regional Special:</b></u> 
 - 🎪 La Massana Annual Festival <i>(Festa Major de la Massana)</i>. Month: August
 
 

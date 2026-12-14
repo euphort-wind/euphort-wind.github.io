@@ -265,7 +265,7 @@ Hej! Here's a glimpse into my experiences in magical Italy, which I visited in 2
 - 🍶 Vermouth <i>(Brand: "Martini")</i> 
 - 🍶 Italian Liqueur <i>(Brands: "Campari", "Aperol")</i>
 </br>
-<u>Lazio - Regional Special:</u>
+<u><b>Lazio - Regional Special:</b></u>
 - 🥘 Supplì <i>(Supplì)</i>
 - 🥘 Pasta Carbonara <i>(Pasta alla Carbonara)</i>
 - 🥘 Pasta alla Gricia <i>(Pasta alla Gricia)</i>
@@ -276,7 +276,7 @@ Hej! Here's a glimpse into my experiences in magical Italy, which I visited in 2
 - 🥫 Amatriciana Sauce <i>(Amatriciana)</i>
 - 🥫 Arrabbiata Sauce <i>(Arrabbiata)</i>
 </br>
-<u>Emilia-Romagna - Regional Special:</u>
+<u><b>Emilia-Romagna - Regional Special:</b></u>
 - 🍲 Tortellini in Brodo <i>(Tortellini in Brodo)</i>
 - 🥘 Ragù alla Bolognese <i>(Ragù alla Bolognese)</i>
 - 🥘 Cotoletta alla Bolognese <i>(Cotoletta alla Bolognese)</i>
@@ -284,7 +284,7 @@ Hej! Here's a glimpse into my experiences in magical Italy, which I visited in 2
 - 🥘 Tortelli <i>(Tortelli)</i>
 - 🍰 Torta di Riso <i>(Torta di Riso)</i>
 </br>
-<u>Tuscany - Regional Special:</u>
+<u><b>Tuscany - Regional Special:</b></u>
 - 🥓 Finocchiona <i>(Finocchiona)</i>
 - 🥙 Lampredotto Sandwich <i>(Panino con Lampredotto)</i>
 - 🥗 Panzanella <i>(Panzanella)</i>
@@ -296,7 +296,7 @@ Hej! Here's a glimpse into my experiences in magical Italy, which I visited in 2
 - 🍰 Biscotti <i>(Biscotti)</i>
 - 🫓 Panigaccio <i>(Panigaccio)</i>
 </br>
-<u>Sicily - Regional Special:</u>
+<u><b>Sicily - Regional Special:</b></u>
 - 🥙 Pani câ Meusa <i>(Pane con Meusa / Pani câ Meusa)</i>
 - 🥘 Panella <i>(Panella / Panella)</i>
 - 🥘 Caponata <i>(Caponata / Capunata)</i>
@@ -312,7 +312,7 @@ Hej! Here's a glimpse into my experiences in magical Italy, which I visited in 2
 - 🍰 Granita <i>(Granita Siciliana / Granita)</i>
 - 🍰 Frutta Martorana <i>(Frutta di Martorana / Frutta Marturana)</i>
 </br>
-<u>Campania - Regional Special:</u> 
+<u><b>Campania - Regional Special:</b></u> 
 - 🥗 Caprese Salad <i>(Insalata Caprese / Caprese)</i>
 - 🥙 Neapolitan Pizza <i>(Pizza Napoletana / Pizza Napulitana)</i>
   - 🥙 Pizza Marinara <i>(Pizza alla Marinara / Pizza a Marinara)</i>
@@ -326,7 +326,7 @@ Hej! Here's a glimpse into my experiences in magical Italy, which I visited in 2
 - 🍰 Pastiera Napoletana <i>(Pastiera Napoletana / Pastiera Napulitana)</i>
 - 🫓 Taralli <i>(Taralli / Taralle)</i>
 </br>
-<u>Lombardy - Regional Special:</u> 
+<u><b>Lombardy - Regional Special:</b></u> 
 - 🥘 Risotto alla Milanese <i>(Risotto alla Milanese / Risòtt Giald)</i>
 - 🥘 Cassoeula <i>(Cazzoeula / Cassola)</i>
 - 🥘 Ossobuco alla Milanese <i>(Ossobuco alla Milanese / Òss Bus)</i>
@@ -411,9 +411,9 @@ Hej! Here's a glimpse into my experiences in magical Italy, which I visited in 2
 - 🏰 Heritage of the Lombard Kingdom <i>(Regno Longobardo / Regnum Langobardorum)</i>
 - 🏰 Heritage of the Kingdom of Italy <i>(Regno d'Italia)</i>
 <br>
-<u>Lazio - Regional Special:</u> 
+<u><b>Lazio - Regional Special:</b></u> 
 - ⛩️ Nasoni <i>(Nasoni)</i><br> 
-<u>Tuscany - Regional Special:</u>
+<u><b>Tuscany - Regional Special:</b></u>
 - 🏃🏻 Calcio Storico Fiorentino Tradition <i>(Calcio Storico)</i> 
 - 🎑 Scoppio del Carro Ritual <i>(Scoppio del Carro)</i>
 - 🧝 Legacy of Etruscans <i>(Etruschi / 𐌓𐌀𐌔𐌄𐌍𐌍𐌀)</i>
@@ -426,12 +426,12 @@ Hej! Here's a glimpse into my experiences in magical Italy, which I visited in 2
 - 🏰 Heritage of the Republic of Florence <i>(Repubblica di Firenze / Res Publica Florentina)</i>
 - 🏰 Heritage of the Republic of Pisa <i>(Repubblica di Pisa / Res Publica Pisana)</i>
 - 🏰 Heritage of the Grand Duchy of Tuscany <i>(Granducato di Toscana / Magnus Ducatus Etruriae)</i><br> 
-<u>Emilia-Romagna - Regional Special:</u>  
+<u><b>Emilia-Romagna - Regional Special:</b></u>  
 - 🏘️ Porticoes of Bologna <i>(Portici di Bologna)</i>
 - 🏘️ Towers of Bologna <i>(Torri di Bologna)</i>
-- 🛠️ Faenza Potery <i>(Ceramica di Faenza)</i>
+- 🛠️ Faenza Pottery <i>(Ceramica di Faenza)</i>
 - 💃 Liscio Dance <i>(Ballo Liscio)</i><br>
-<u>Sicily - Regional Special:</u> 
+<u><b>Sicily - Regional Special:</b></u> 
 - 👲 Culture of Sicilians <i>(Siciliani / Siciliani)</i> 
   - 🦉 Concept: Omerta <i>(Omertà / Ômertà)</i>
   - 🐦‍🔥 Sicilian Folklore <i>(Folclore Siciliano / Folklori Sicilianu)</i>
@@ -442,7 +442,7 @@ Hej! Here's a glimpse into my experiences in magical Italy, which I visited in 2
   - 🎭 Opera dei Pupi <i>(Opera dei Pupi / Opira î Pupi)</i> 
   - 🪕 Musical Instrument: Ciaramedda <i>(Ciaramedda / Ciarameddha)</i>
 - 🏰 Heritage of the Kingdom of Sicily <i>(Regno di Sicilia / Regnu di Sicilia)</i><br> 
-<u>Campania - Regional Special:</u> 
+<u><b>Campania - Regional Special:</b></u> 
 - 🏺 Cornicello Amulets <i>(Cornicello / Curniciello)</i>
 - ⛩️ Casts of Pompeii <i>(Calchi di Pompei / Calche 'e Pumpeje)</i>  
 - 🏘️ Pizza Parlors <i>(Pizzerie)</i> 
@@ -455,7 +455,7 @@ Hej! Here's a glimpse into my experiences in magical Italy, which I visited in 2
 - 🏰 Heritage of the Principality of Salerno <i>(Principato di Salerno / Principato 'e Salierno)</i> 
 - 🏰 Heritage of the Kingdom of Naples <i>(Regno di Napoli / Regno 'e Napule)</i>
 - 🏰 Heritage of the Kingdom of the Two Sicilies <i>(Regno delle Due Sicilie / Regno d''e Ddoje Sicilie)</i><br> 
-<u>Lombardy - Regional Special:</u>
+<u><b>Lombardy - Regional Special:</b></u>
 - ⛩️ Camunian Rose Rocks <i>(Rosa Camuna / Roeusa Camuna)</i> 
 - 💃 Bergamasca Dance <i>(Bergamasca / Bergamàsca)</i>
 - 🏰 Heritage of the Duchy of Milan <i>(Ducato di Milano / Ducaa de Milan)</i>
@@ -465,33 +465,33 @@ Hej! Here's a glimpse into my experiences in magical Italy, which I visited in 2
 <b>🎊 Authentic holidays & celebrations:</b>
 - Republic Day of Italy <i>(Festa della Repubblica Italiana)</i>. Month: June
 - Ferragosto <i>(Ferragosto)</i>. Month: August<br>
-<u>Lazio - Regional Special:</u> 
+<u><b>Lazio - Regional Special:</b></u> 
 - Natale di Roma <i>(Natale di Roma)</i>. Month: April<br>
-<u>Emilia-Romagna - Regional Special:</u> 
+<u><b>Emilia-Romagna - Regional Special:</b></u> 
 - Palio of Ferrara <i>(Palio di Ferrara)</i>. Month: May<br>
-<u>Tuscany - Regional Special:</u> 
+<u><b>Tuscany - Regional Special:</b></u> 
 Carnival of Viareggio <i>(Carnevale di Viareggio)</i>. Month: February or March<br>
-<u>Sicily - Regional Special:</u> 
+<u><b>Sicily - Regional Special:</b></u> 
 - Festival of Saint Agatha <i>(La Festa di Sant'agata / A Fest' 'i Sant'àjita)</i>. Month: February and August<br>
-<u>Campania - Regional Special:</u> 
+<u><b>Campania - Regional Special:</b></u> 
 - Feast of San Gennaro <i>(La Festa di San Gennaro / Juorno 'e San Gennaro)</i>. Month: September<br>
-<u>Lombardy - Regional Special:</u> 
+<u><b>Lombardy - Regional Special:</b></u> 
 - Ambrosian Carnival <i>(Carnevale Ambrosiano / Carnevalòne di Milano)</i>. Month: February
 
 
 <b>💐 National flower: </b> 
 - Strawberry Tree Blossom <i>(Fiore del Corbezzolo)</i><br>
-<u>Tuscany - Regional Special:</u> 
+<u><b>Tuscany - Regional Special:</b></u> 
 - Sunflower <i>(Girasole)</i><br>
-<u>Emilia-Romagna - Regional Special:</u>
+<u><b>Emilia-Romagna - Regional Special:</b></u>
 - Cowslip <i>(Primula Appenninica)</i><br>
-<u>Lazio - Regional Special:</u> 
+<u><b>Lazio - Regional Special:</b></u> 
 - Storax Flower <i>(Fiore di Storace)</i><br>
-<u>Sicily - Regional Special:</u> 
+<u><b>Sicily - Regional Special:</b></u> 
 - Plumeria <i>(Plumeria / Plumeria)</i><br>
-<u>Campania - Regional Special:</u>
+<u><b>Campania - Regional Special:</b></u>
 - Palinuri Primrose <i>(Primula di Palinuro / Primula 'e Palinuro)</i><br>
-<u>Lombardy - Regional Special:</u> 
+<u><b>Lombardy - Regional Special:</b></u> 
 - Elisabetta's Catchfly <i>(Silene di Elisabetta / Silene di Elisabetta)</i> 
 
 

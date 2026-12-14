@@ -353,14 +353,14 @@ Hej! Below are some notes on what I tasted, saw, and listened to in Russia.
 - 🍶 Baikal Herbal Soda <i>(Brand: "Chernogolovka")</i> 
 - 🍶 Russian Draft Wheat Beer <i>(Brand: "Sladovar")</i> 
 - 🍶 Russian Vodka <i>(Brands: "Derevenka", "Tsarskaya")</i></br>
-<u>Moscow-City - Regional Special:</u>
+<u><b>Moscow-City - Regional Special:</b></u>
 - 🍶 Raf Coffee Drink <i>(Раф-Кофе)</i>
 - 🥗 Stolychny Salad <i>(Салат Столичный)</i></br>
-<u>Bashkortostan - Regional Special:</u> 
+<u><b>Bashkortostan - Regional Special:</b></u> 
 - ▶️🥙 Peremech <i>(Беляш / Бәрәмес)</i>
 - ▶️🥙 Bashkir Uchpuchmak <i>(Эчпочмак / Өсбосмаҡ)</i>
 - ▶️🍰 Bashkir Honey <i>(Башкирский Мёд / Башҡорт Балы)</i></br>
-<u>Kabardino-Balkaria - Regional Special:</u> 
+<u><b>Kabardino-Balkaria - Regional Special:</b></u> 
 - 🏧🥙 Balkar Khychin <i>(Хычин / Хычин)</i>
     - 🏧🥙 Khychin with Meat <i>(Хычин с Мясом / Эт Хычин)</i>
     - 🏧🥙 Khychin with Beet Leaves <i>(Хычин с Листьями Свёклы / Чюгюндюр Хычин)</i> 
@@ -368,12 +368,12 @@ Hej! Below are some notes on what I tasted, saw, and listened to in Russia.
 - 🏧🥘 Zhalbaur <i>(Жалбаур / Жау Бауур)</i>
 - 🏧🥘 Byshlak Bishirgen <i>(Бышлак Биширген / Бышлакъ Биширген)</i>
 - 🏧🧀 Balkar Cheese <i>(Балкарский Сыр / Бишлакъ)</i></br>
-<u>Karachay-Cherkessia - Regional Special:</u>
+<u><b>Karachay-Cherkessia - Regional Special:</b></u>
 - 🅿️🥙 Circassian Khalyuzh <i>(Халюж / Хьалыжъо)</i>
 - 🅿️🥘 Circassian Libzhe <i>(Либжа / Либжэ)</i>
 - 🅿️🥘 Circassian Lyagur <i>(Лягур / Лягур)</i>
 </br>
-<u>North Ossetia - Regional Special:</u>
+<u><b>North Ossetia - Regional Special:</b></u>
 - 🈳🥙 Ossetian Pie <i>(Осетинский Пирог / Чъири)</i>
     - 🈳🥙 Ossetian Pie with Cheese <i>(Осетинский Пирог с Сыром / Уæлибæх)</i>
     - 🈳🥙 Ossetian Pie with Meat <i>(Осетинский Пирог с Мясом / Фыдджын)</i>
@@ -462,7 +462,7 @@ Hej! Below are some notes on what I tasted, saw, and listened to in Russia.
     - 💃 Kamarinskaya Dance <i>(Камаринская Пляска)</i>
     - 👘 Garb: Kosovorotka & Russian Court Dress <i>(Косоворотка и Русское Придворное Платье)</i>
 - 🏰 Heritage of the Russian Republic <i>(Российская Республика / Россійская Республика)</i><br>
-<u>Bashkortostan - Regional Special:</u> 
+<u><b>Bashkortostan - Regional Special:</b></u> 
 - ▶️ Culture of Bashkirs <i>(Башкиры / Башҡорттар)</i>
     - ▶️🐦‍🔥 Epic of Ural Batyr <i>(Урал-батыр / Урал Батыр)</i>
     - ▶️🐦‍🔥 Legend of Salavat Yulaev <i>(Легенда о Салавате Юлаеве / Салауат Юлаев Тураһында Легенда)</i>
@@ -473,7 +473,7 @@ Hej! Below are some notes on what I tasted, saw, and listened to in Russia.
     - ▶️🪕 Musical Instrument: Quray <i>(Курай / Ҡурай)</i>
     - ▶️👘 Garb: Kashmau <i>(Кашмау / Ҡашмау)</i>
 - ⛰️ Shikhan Chalk Hills <i>(Шиханы / Шихандар)</i><br>
-<u>Kabardino-Balkaria - Regional Special:</u> 
+<u><b>Kabardino-Balkaria - Regional Special:</b></u> 
 - 🏧 Culture of Balkars <i>(Балкары и Карачаевцы / Малкъарлыла)</i>
     - 🏧🦉 Concept: Taulu Namys <i>(Намыс / Таулу Намыс)</i>
     - 🏧🐦‍🔥 Balkar Nart Saga <i>(Нартский Эпос / Нарт Таурухла)</i>
@@ -485,7 +485,7 @@ Hej! Below are some notes on what I tasted, saw, and listened to in Russia.
     - 🏧🪕 Musical Instrument: Balkar Sybyzgy <i>(Сыбызгы / Сыбызгъы)</i>
 - 🏰 Heritage of the Princedom of Kabardia <i>(Кабарда / Къэбэрдей Пщыгъуэ)</i>
 <br>
-<u>Karachay-Cherkessia - Regional Special:</u> 
+<u><b>Karachay-Cherkessia - Regional Special:</b></u> 
 - 🅿️ Culture of Circassians <i>(Кабардинцы и Черкессы / Адыгэ)</i>
     - 🅿️🦉 Concept: Circassian Xabze <i>(Хабза / Адыгэ Хабзэ)</i>
     - 🅿️🕯️ Circassian Paganism <i>(Черкесская Религия / ТхьэлъэӀу)</i>
@@ -506,7 +506,7 @@ Hej! Below are some notes on what I tasted, saw, and listened to in Russia.
 - 🛗 Culture of Abazins <i>(Абазины / Абаза)</i>
 - 🏰 Heritage of the Kingdom of Zichia <i>(Зихия / Адзыгъуей)</i>
 - 🏰 Heritage of the Kingdom of Circassia <i>(Черкесия / Адыгэ Хэку)</i><br>
-<u>North Ossetia - Regional Special:</u> 
+<u><b>North Ossetia - Regional Special:</b></u> 
 - 🈳 Culture of Ossetians <i>(Осетины / Ирæттæ)</i>
     - 🈳🦉 Concept: Ægdau <i>(Агдау / Æгъдау)</i>
     - 🈳🕯️ Assianism <i>(Уасдин / Уацдин)</i>
@@ -525,16 +525,16 @@ Hej! Below are some notes on what I tasted, saw, and listened to in Russia.
     - 🈳🪕 Musical Instrument: Kisyn Fændyr <i>(Хисын Фандыр / Хъисын Фæндыр)</i>
 - 🧝 Legacy of Alans <i>(Аланы / Алантæ)</i>
 - 🏰 Heritage of the Kingdom of Alania <i>(Алания / Ирыстон)</i><br>
-<u>Leningrad - Regional Special:</u> 
+<u><b>Leningrad - Regional Special:</b></u> 
 - 🈂️ Culture of Izhorians <i>(Ижоры / Ižorat)</i>
 - 🛂 Culture of Vepsians <i>(Вепсы / Vepsläižed)</i><br>
-<u>St. Petersburg-City - Regional Special:</u> 
+<u><b>St. Petersburg-City - Regional Special:</b></u> 
 - 🛃 Culture of Votians <i>(Водь / Vađđalaizõd)</i><br>
-<u>Chelyabinsk - Regional Special:</u> 
+<u><b>Chelyabinsk - Regional Special:</b></u> 
 - 🛠️ Kasli Iron Sculpture <i>(Каслинское Литьё)</i>
 - 🛠️ Zlatoust Steel Etching <i>(Златоустовская Гравюра на Стали)</i>
 - 🛄 Culture of Nağaybäks <i>(Нагайбаки / Нагайбәкләр)</i></br>
-<u>Orenburzhie - Regional Special:</u> 
+<u><b>Orenburzhie - Regional Special:</b></u> 
 - 👘 Garb: Orenburg Shawl <i>(Оренбургский Пуховый Платок)</i><br>
 
 
@@ -542,40 +542,40 @@ Hej! Below are some notes on what I tasted, saw, and listened to in Russia.
 <b>🎊 Authentic holidays & celebrations:</b>
 - 🫕 Maslenitsa <i>(Масленица)</i>. Month: February or March
 - 🎪 Tatiana’s Day <i>(Татьянин День)</i>. Month: January<br>
-<u>Sverdlovsk - Regional Special:</u> 
+<u><b>Sverdlovsk - Regional Special:</b></u> 
 - 🎸 Ural Music Night <i>(Ночь Музыки)</i>. Month: June<br>
-<u>Bashkortostan - Regional Special:</u> 
+<u><b>Bashkortostan - Regional Special:</b></u> 
 - ▶️🎪 Sabantuy <i>(Сабантуй / Һабантуй)</i>. Month: June or July
 - ▶️🗽 Bashkir Language Day <i>(День Башкирского Языка / Башҡорт Теле Көнө)</i>. Month: December<br>
-<u>Kabardino-Balkaria - Regional Special:</u>
+<u><b>Kabardino-Balkaria - Regional Special:</b></u>
 - 🏧🗽 Balkar Day <i>(День Возрождения Балкарского Народа / Малкъар Халкъны Жангырыууну Кюню)</i>. Month: March<br>
-<u>Karachay-Cherkessia - Regional Special:</u>
+<u><b>Karachay-Cherkessia - Regional Special:</b></u>
 - 🅿️🗽 Circassian Day <i>(День Черкесов / Адыгэхэм я Махуэ)</i>. Month: May<br>
-<u>North Ossetia - Regional Special:</u>
+<u><b>North Ossetia - Regional Special:</b></u>
 - 🈳🗽 Rekom Shrine Festival <i>(Праздник Святилища Реком / Рекомы Бæрæгбон)</i>. Month: June
 - 🈳🗽 Khetag's Day <i>(День Хетага / Хетæджы Уастырджи)</i>. Month: July
 - 🈳🎪 Uacilla Celebration <i>(Праздник Уацилла / Уациллайы Бæрæгбон)</i>. Month: June or July
 - 🈳🗽 Dzheorguyba <i>(Джеоргуба / Уастырджийы Бонтæ)</i>. Month: November
 - 🈳🫕 Ossetian Beer Festival <i>(Фестиваль Осетинского Пива / Ирон Бæгæны)</i>. Month: September<br>
-<u>St. Petersburg-City - Regional Special:</u>
+<u><b>St. Petersburg-City - Regional Special:</b></u>
 - 🎪 Scarlet Sails Festival <i>(Алые Паруса)</i>. Month: June
 - 🎪 White Nights Festival <i>(Белые Ночи Санкт-Петербурга)</i>. Month: June to July<br>
-<u>Leningrad - Regional Special:</u>
+<u><b>Leningrad - Regional Special:</b></u>
 - 🛂🎪 Tree of Life: Vepsian Cultural Festival <i>(Древо Жизни / Elon Pu)</i>. Month: June<br>
-<u>Krasnodar - Regional Special:</u>
+<u><b>Krasnodar - Regional Special:</b></u>
 - 🫕 Kuban Kvass Festival <i>(Фестиваль Кубанского Кваса)</i>. Month: May
 
 
 
 <b>💐 National flower: </b> 
 - <b>Chamomile <i>(Ромашка Обыкновенная)</i></b><br>
-<u>Bashkortostan - Regional Special:</u> 
+<u><b>Bashkortostan - Regional Special:</b></u> 
 - Pleurospermum Uralense <i>(Реброплодник Уральский / Ҡурай Сәскәһе)</i><br>
-<u>Karachay-Cherkessia - Regional Special:</u> 
+<u><b>Karachay-Cherkessia - Regional Special:</b></u> 
 - Caucasian Rhododendron <i>(Рододендрон Кавказский)</i><br>
-<u>North Ossetia - Regional Special:</u> 
+<u><b>North Ossetia - Regional Special:</b></u> 
 - Military Orchid <i>(Ятрышник / Æнæзæнæджыхос)</i><br>
-<u>Orenburzhie - Regional Special:</u> 
+<u><b>Orenburzhie - Regional Special:</b></u> 
 - Tulipa Schrenkii <i>(Тюльпан Шренка)</i>
 
 

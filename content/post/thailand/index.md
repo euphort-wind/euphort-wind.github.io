@@ -116,7 +116,7 @@ Hej! Here's a glimpse into my experiences in radiant Thailand, which I visited i
 - 🍶 Thai Iced Tea <i>(ชาเย็น)</i>
 - 🍶 Thai Rum <i>(Brand: "SangSom")</i>
 </br>
-<u>Phuket - Regional Special:</u> 
+<u><b>Phuket - Regional Special:</b></u> 
 - 🥘 Grilled Seafood Skewers <i>(ซีฟู้ดย่างเสียบไม้)</i>
   - 🥘 Grilled Shrimp Skewers <i>(กุ้งย่างเสียบไม้)</i>
   - 🥘 Grilled Clam Skewers <i>(หอยย่างเสียบไม้)</i>
@@ -157,7 +157,7 @@ Hej! Here's a glimpse into my experiences in radiant Thailand, which I visited i
 - 🏰 Heritage of the Ayutthaya Kingdom <i>(อาณาจักรอยุธยา)</i>
 - 🏰 Heritage of the Thonburi Kingdom <i>(อาณาจักรธนบุรี)</i>
 - 🏰 Heritage of the Rattanakosin Kingdom <i>(อาณาจักรรัตนโกสินทร์)</i><br>
-<u>Phuket - Regional Special</u>: 
+<u><b>Phuket - Regional Special</b></u>: 
 - 👲 Culture of Urak Lawoi <i>(อูรักลาโว้ย / Orang Laut)</i>
 
 

@@ -115,12 +115,12 @@ Hej! Here's a glimpse into my experiences in lush North Macedonia, which I visit
 - 🧀 Bieno Sirenje Cheese <i>(Биено Сирење)</i>
 - 🍶 Macedonian Mastika <i>(Brand: "Grozd Strumica Mastika")</i>
 </br>
-<u>Jugozapaden - Regional Special:</u> 
+<u><b>Jugozapaden - Regional Special:</b></u> 
 - 🥘 Ohrid Trout with Baked Vegetables <i>(Охридска Пастрмка со Зеленчук)</i>
 - 🥫 Ohrid Garlic Makalo <i>(Охридско Макало)</i>
 - 🫓 Ohrid Gjomleze <i>(Охридско Ѓомлезе)</i>
 </br>
-<u>Pelagonia - Regional Special:</u> 
+<u><b>Pelagonia - Regional Special:</b></u> 
 - 🥙 Bitolski Zelnik <i>(Битолски Зелник)</i>
 
 
@@ -141,7 +141,7 @@ Hej! Here's a glimpse into my experiences in lush North Macedonia, which I visit
 - 🧝 Legacy of Paeonians <i>(Пајонци)</i>
 - 👲 Legacy of Berziti <i>(Берзити)</i>
 - 🏰 Heritage of the Empire of Samuel <i>(Самоилово Царство)</i><br>
-<u>Skopje - Regional Special:</u>
+<u><b>Skopje - Regional Special:</b></u>
 - 🏛️ Macedonian Neoclassical Architecture <i>(Македонска Неокласична Архитектура)</i>
 
 
@@ -150,7 +150,7 @@ Hej! Here's a glimpse into my experiences in lush North Macedonia, which I visit
 - Republic Day of North Macedonia <i>(Ден на Републиката)</i>. Month: August
 - Galičnik Wedding Festival <i>(Галичка Свадба)</i>. Month: July
 - Aromanian National Day <i>(Националниот ден на Власите / Dzua Natsionalã a Armãnjilor)</i>. Month: May<br>
-<u>Pelagonia - Regional Special:</u> 
+<u><b>Pelagonia - Regional Special:</b></u> 
 - Ilinden Days Festival <i>(Илинденски Денови)</i>. Month: July to August
 
 <b>💐 National flower: </b> 

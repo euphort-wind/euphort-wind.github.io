@@ -117,10 +117,10 @@ Hej! Here's a glimpse into my experiences in cozy Estonia, which I visited in 20
 - 🍰 Kama <i>(Kama)</i>
 - 🍰 Kirju Koer <i>(Kirju Koer)</i>
 </br>
-<u>Harju - Regional Special:</u> 
+<u><b>Harju - Regional Special:</b></u> 
 - 🍰 Tallinn Marzipan <i>(Tallinna Martsipan)</i>
 </br>
-<u>Võru - Regional Special:</u> 
+<u><b>Võru - Regional Special:</b></u> 
 - 0️⃣🍲 Seto Cold Soup <i>(Seto Külmsupp / Suulliim)</i>
 - 0️⃣🧀 Seto Sõir <i>(Seto Sõir / Seto Sõir)</i>
 
@@ -148,7 +148,7 @@ Hej! Here's a glimpse into my experiences in cozy Estonia, which I visited in 20
 - 👲 Legacy of Ugaunians <i>(Ugalased)</i>
 - 👲 Legacy of Vironians <i>(Virulased)</i>
 <br>
-<u>Võru - Regional Special:</u> 
+<u><b>Võru - Regional Special:</b></u> 
 - 🏘️ Võro Smoke Saunas <i>(Suitsusaun / Savvusann)</i>
 - 0️⃣ Culture of Setos <i>(Setukesed / Setokõsõq)</i>
   - 0️⃣🐦‍🔥 Epic of Peko <i>(Peko: Setu Eepos / Peko: Seto Eepos)</i>
@@ -163,15 +163,15 @@ Hej! Here's a glimpse into my experiences in cozy Estonia, which I visited in 20
 - 🎸 Estonian National Song Festival <i>(Eesti Üldlaulupidu)</i>. Month: July
 - 🎪 Jaanipäev <i>(Leedopäev)</i>. Month: June
 - 🎪 Kadripäev <i>(Kadripäev)</i>. Month: November<br>
-<u>Harju - Regional Special:</u> 
+<u><b>Harju - Regional Special:</b></u> 
 - 🎸 Tallinn Old Town Days <i>(Tallinna Vanalinna Päevad)</i>. Month: May to June
 - 🎪 Tallinn Medieval Days <i>(Tallinna Keskaja Päevad)</i>. Month: July
 <br>
-<u>Tartu - Regional Special:</u> 
+<u><b>Tartu - Regional Special:</b></u> 
 - 🎪 Tartu Hanseatic Days <i>(Tartu Hansapäevad)</i>. Month: July
 - 🎪 Tartu Student Days <i>(Tartu Tudengipäevad)</i>. Month: April and September
 <br>
-<u>Võru - Regional Special:</u> 
+<u><b>Võru - Regional Special:</b></u> 
 - 0️⃣🗽 Seto Kingdom Day <i>(Seto Kuningriigi Päev / Seto Kuningriik)</i>. Month: August
 - 🎪 Võru Folk Festival <i>(Võru Folkloorifestival  / Võro Folkloorifestival)</i>. Month: July
 

@@ -104,7 +104,7 @@ Hej! Here's a glimpse into my experiences in the beautiful Åland Islands, which
 - 👑 Title of Lantråd <i>(Lantråd)</i>
 - 🏺 Votive Ships <i>(Votivskepp)</i>
 - 🏘️ Åland Boathouses <i>(Åländska Båthus)</i>
-- 🛠️ Åland Shipbuilding <i>(Åländsk Skeppsbyggnad)</i>
+- 🛠️ Åland Ship Building <i>(Åländsk Skeppsbyggnad)</i>
 - 💃 Åland Schottis Dance <i>(Ålandsschottis)</i>
 - ⛰️ Åland Red Granite Roads <i>(Vägar av Röd Åländsk Granit)</i>
 

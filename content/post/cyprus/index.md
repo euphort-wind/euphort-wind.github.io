@@ -165,7 +165,7 @@ Hej! Here's a glimpse into my experiences in vibrant Cyprus, which I visited in 
   - 🛠️ Cypriot Bichrome Pottery <i>(Κυπριακή Δίχρωμη Κεραμική)</i>
   - 🛠️ Tamassos Copper Smelting <i>(Τήξη Χαλκού Ταμασσού)</i>
 - 🏰 Heritage of the Kingdom of Cyprus <i>(Βασίλειο της Κύπρου / Royaume de Chypre)</i><br>
-<u>Larnaca - Regional Special:</u> 
+<u><b>Larnaca - Regional Special:</b></u> 
 - 🎨 Lefkara Lace <i>(Λευκαρίτικα)</i>
 
 
@@ -173,19 +173,19 @@ Hej! Here's a glimpse into my experiences in vibrant Cyprus, which I visited in 
 - 🎪 Anthesteria Flower Festival <i>(Ανθεστήρια)</i>. Month: May
 - 🗽 EOKA Day <i>(Επέτειος 1ης Απριλίου)</i>. Month: April
 - 🗽 Independence Day of Cyprus <i>(Ημέρα Ανεξαρτησίας της Κύπρου)</i>. Month: October<br>
-<u>Famagusta - Regional Special:</u> 
+<u><b>Famagusta - Regional Special:</b></u> 
 - 🫕 Ayia Napa Orange Festival <i>(Γιορτή Πορτοκαλιού)</i>. Month: May
 - 🫕 Sotira Kolokasi Festival <i>(Γιορτή Κολοκασιού)</i>. Month: September to October<br>
-<u>Larnaca - Regional Special:</u> 
+<u><b>Larnaca - Regional Special:</b></u> 
 - 🎪 Lefkara Festival <i>(Φεστιβάλ Λευκάρων)</i>. Month: August
 - 🫕 Kato Drys Traditional Food Festival <i>(Φεστιβάλ Παραδοσιακών Γεύσεων)</i>. Month: October 
 - 🏃🏻 Kataklysmos Festival <i>(Φεστιβάλ Κατακλυσμού στη Λάρνακα)</i>. Month: June
 <br>
-<u>Limassol - Regional Special:</u> 
+<u><b>Limassol - Regional Special:</b></u> 
 - 🎪 Limassol Carnival <i>(Καρναβάλι Λεμεσού)</i>. Month: February or March
 - 🏃🏻 Ancient Greek Drama Festival <i>(Φεστιβάλ Αρχαίου Ελληνικού Δράματος)</i>. Month: June to August
 - 🫕 Kalo Chorio Commandaria Festival <i>(Φεστιβάλ Κουμανδαρίας)</i>. Month: 	September to October<br>
-<u>Nicosia - Regional Special:</u> 
+<u><b>Nicosia - Regional Special:</b></u> 
 - 🎸 Nicosia International Festival<i>(Διεθνές Φεστιβάλ Λευκωσίας)</i>. Month: September to November <br>
 
 

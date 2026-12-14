@@ -140,7 +140,7 @@ Hej! Here's a glimpse into my experiences in marvelous Denmark, which I visited 
 - 🧀 Esrom Cheese <i>(Esrom)</i>
 - 🧀 Danablu Cheese <i>(Danablu)</i>
 - 🍶 Danish Lager Beer <i>(Brands: "Carlsberg", "Tuborg")</i><br>
-<u>Hovedstaden - Regional Special:</u>
+<u><b>Hovedstaden - Regional Special:</b></u>
 - 🧀 Havarti Cheese <i>(Havarti)</i>
 
 
@@ -175,17 +175,17 @@ Hej! Here's a glimpse into my experiences in marvelous Denmark, which I visited 
 - 🏰 Heritage of the Kalmar Union <i>(Kalmarunionen)</i>
 - 🏰 Heritage of the Danish-Norwegian Union <i>(Danmark–Norge)</i>
 - ⛰️ Fur Formations <i>(Fur Formationen)</i><br>
-<u>North Jutland - Regional Special:</u>
+<u><b>North Jutland - Regional Special:</b></u>
 - 🏘️ Tanghuse <i>(Tanghuse)</i><br>
 
 
 <b>🎊 Authentic holidays & celebrations:</b>
 - 🗽 Danish Constitution Day <i>(Grundlovsdag)</i>. Month: June
 - 🎪 Fastelavn Carnival <i>(Fastelavn)</i>. Month: February or March<br>
-<u>Hovedstaden - Regional Special:</u>
+<u><b>Hovedstaden - Regional Special:</b></u>
 - 🎪 Copenhagen Carnival <i>(Københavns Karneval)</i>. Month: May or June
 - 🗽 Folkemødet <i>(Folkemødet)</i>. Month: June<br>
-<u>North Jutland - Regional Special:</u>
+<u><b>North Jutland - Regional Special:</b></u>
 - 🎪 Aalborg Carnival <i>(Aalborg Karneval)</i>. Month: May
 
 

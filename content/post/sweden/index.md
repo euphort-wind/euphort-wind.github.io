@@ -534,45 +534,45 @@ Hej! I’m sharing a glimpse into my life in charming Sweden. I have been living
 - 🍶 Julmust Soda <i>(Brands: "Apotekarnes", "Nygårda")</i>
 - 🍶 Swedish Brännvin <i>(Brands: "O.P. Anderson", "Hallands Fläder")</i>
 </br>
-<u>Västernorrland - Regional Special:</u>
+<u><b>Västernorrland - Regional Special:</b></u>
 - 🥓 Surströmming <i>(Surströmming)</i> 
 - 🥙 Toast with Chanterelles <i>(Norrlandstoast)</i>
 - 🍰 Smolanedi <i>(Bruttu)</i>
 - 🧀 Grevé <i>(Grevé)</i>
 </br>
-<u>Gotland - Regional Special:</u> 
+<u><b>Gotland - Regional Special:</b></u> 
 - 🥙 Ugnstrull <i>(Ugnstrull)</i>
 - 🍲 Gotland Spring Onion Soup <i>(Kajpsoppa)</i>
 - 🥘 Gotland Glödhoppa <i>(Gotländsk Glödhoppa)</i>
 - 🍰 Gotland Saffron Pancake <i>(Gotlandspannkaka)</i>
 </br>
-<u>Västra Götaland - Regional Special:</u> 
+<u><b>Västra Götaland - Regional Special:</b></u> 
 - 🥙 Sausage with Mashed Potatoes <i>(Halv Special)</i>
 - 🥘 Grynkorv <i>(Grynkorv)</i>
 - 🥘 Musselbullar <i>(Musselbullar)</i>
 - 🍰 Äggost <i>(Äggost)</i>
 </br>
-<u>Scania - Regional Special:</u>
+<u><b>Scania - Regional Special:</b></u>
 - 🥘 Skånsk Äggakaka <i>(Skånsk Äggakaka)</i>
 - 🍰 Spettekaka <i>(Spiddekauga)</i>
 </br>
-<u>Jönköping - Regional Special:</u> 
+<u><b>Jönköping - Regional Special:</b></u> 
 - 🍰 Ostkaka <i>(Småländsk Ostkaka)</i>
 - 🍰 Budapest Roll <i>(Budapestbakelse)</i>
 </br>
-<u>Stockholm - Regional Special:</u>
+<u><b>Stockholm - Regional Special:</b></u>
 - 🍰 Sorundatårta <i>(Sorundatårta)</i>
 </br>
-<u>Västerbotten - Regional Special:</u>
+<u><b>Västerbotten - Regional Special:</b></u>
 - 🧀 Västerbottensost <i>(Västerbottensost)</i> 
 </br>
-<u>Halland - Regional Special:</u> 
+<u><b>Halland - Regional Special:</b></u> 
 - 🥘 Långkål <i>(Halländsk Långkål)</i>
 </br>
-<u>Uppsala - Regional Special:</u> 
+<u><b>Uppsala - Regional Special:</b></u> 
 - 🫓 Upplandskubb <i>(Upplandskubb)</i>
 </br>
-<u>Värmland - Regional Special:</u> 
+<u><b>Värmland - Regional Special:</b></u> 
 - 🥘 Nävgröt <i>(Nävgröt)</i>
 
 
@@ -606,7 +606,7 @@ Hej! I’m sharing a glimpse into my life in charming Sweden. I have been living
 - 👘 Garb: Folkdräkt <i>(Svensk Folkdräkt)</i>
 - 🏰 Heritage of the Swedish-Norwegian Union <i>(Sverige-Norge / Norig-Sverike)</i>
 <br>
-<u>Gotland - Regional Special:</u> 
+<u><b>Gotland - Regional Special:</b></u> 
 - ⛵ Gotlandssnipa Boats <i>(Gotlandssnipor)</i>
 - 🃏 Bräus Card Game <i>(Bräus)</i>
 - 🛠️ Gotland Sheepskin Rug Production <i>(Gotländska Fårskinnsmattor Tillverkning)</i>
@@ -617,16 +617,16 @@ Hej! I’m sharing a glimpse into my life in charming Sweden. I have been living
     - 🏓 Varpa Game <i>(Varpa / ᚹᚨᚱᛈᚨ)</i>
 - ⛰️ Rauk Landforms <i>(Raukar)</i>
 <br>
-<u>Jämtland - Regional Special:</u> 
+<u><b>Jämtland - Regional Special:</b></u> 
 - 🐦‍🔥 Legend of Storsjöodjuret <i>(Storsjöodjuret)</i> 
 - 🎨 Överhogdal Tapestry <i>(Överhogdalstapeten)</i>
 - 🏰 Heritage of the Jamtamót Peasant Republic <i>(Jamtamotrepubliken)</i>
 <br>
-<u>Halland - Regional Special:</u> 
+<u><b>Halland - Regional Special:</b></u> 
 - 🎨 Bonad Painting <i>(Bonadsmålning)</i><br>
-<u>Uppsala - Regional Special:</u> 
+<u><b>Uppsala - Regional Special:</b></u> 
 - 👲 Legacy of Ancient Swedes <i>(Svear / ᛊᚠᛖᚨᚱ)</i><br>
-<u>Västra Götaland - Regional Special:</u> 
+<u><b>Västra Götaland - Regional Special:</b></u> 
 - 🏘️ Landshövding Houses <i>(Landshövdingehus)</i>
 - 👲 Legacy of Geates <i>(Götar / ᚷᚨᚢᛏᚨᛉ)</i>
     - 📜 Elder Futhark Runic Alphabet <i>(Äldre Futhark / ᚠᚢᚦᚨᚱᚲ)</i>
@@ -638,59 +638,59 @@ Hej! I’m sharing a glimpse into my life in charming Sweden. I have been living
 - 🎪 Midsummer <i>(Midsommar)</i>. Month: June
 - 🫕 Crayfish Party <i>(Kräftskiva)</i>. Month: August
 - 🗽 National Day of Sweden <i>(Sveriges Nationaldag)</i>. Month: June<br>
-<u>Gotland - Regional Special:</u>
+<u><b>Gotland - Regional Special:</b></u>
 - 🏃🏻 Stånga Games <i>(Stångaspelen)</i>. Month: July
 - 🎪 Visby Medieval Week <i>(Medeltidsveckan)</i>. Month: August
 - 🗽 Almedalen Week <i>(Almedalsveckan)</i>. Month: June<br>
-<u>Västra Götaland - Regional Special:</u> 
+<u><b>Västra Götaland - Regional Special:</b></u> 
 - 🎸 Gothenburg Culture Festival <i>(Göteborgs Kulturkalas)</i>. Month: August.
 - 🫕 Alingsås Potatisfestivalen <i>(Potatisfestivalen)</i>. Month: June
 - 🎪 Lights in Alingsås <i>(Lights in Alingsås)</i>. Month: October to November<br>
-<u>Stockholm - Regional Special:</u>
+<u><b>Stockholm - Regional Special:</b></u>
 - 🎸 Stockholm Culture Festival <i>(Stockholms Kulturfestival)</i>. Month: August<br> 
-<u>Västernorrland - Regional Special:</u>
+<u><b>Västernorrland - Regional Special:</b></u>
 - 🫕 Surströmming Day <i>(Surströmmingspremiär)</i>. Month: August<br> 
-<u>Jämtland - Regional Special:</u> 
+<u><b>Jämtland - Regional Special:</b></u> 
 - 🎸 Storsjöyran <i>(Storsjöyran)</i>. Month: July to August<br>
-<u>Uppsala - Regional Special:</u> 
+<u><b>Uppsala - Regional Special:</b></u> 
 - 🎸 Uppsala Culture Night <i>(Uppsala Kulturnatten)</i>. Month: September
 - 🏃🏻 Uppsala River Rafting Event <i>(Forsränningen i Uppsala)</i>. Month: April<br>
-<u>Örebro - Regional Special:</u> 
+<u><b>Örebro - Regional Special:</b></u> 
 - 🎪 Hindersmässan <i>(Hindersmässan)</i>. Month: January<br>
-<u>Västmanland - Regional Special:</u> 
+<u><b>Västmanland - Regional Special:</b></u> 
 - 🎸 Västerås Cityfestival <i>(Västerås Cityfestival)</i>. Month: June to July<br>
 
 
 
 <b>💐 National flower:</b> 
 - <b>Harebell <i>(Liten Blåklocka)</i></b><br>
-<u>Västra Götaland - Regional Special:</u> 
+<u><b>Västra Götaland - Regional Special:</b></u> 
 - Common Heather <i>(Ljung)</i>
 - Spreading Bellflower <i>(Förgätmigej)</i>
 - Common Honeysuckle <i>(Vildkaprifol)</i><br>
-<u>Västernorrland - Regional Special:</u> 
+<u><b>Västernorrland - Regional Special:</b></u> 
 - Globeflower <i>(Smörboll)</i>
 - Wild Pansy <i>(Styvmorsviol)</i><br>
-<u>Gotland - Regional Special:</u>
+<u><b>Gotland - Regional Special:</b></u>
 - European Ivy <i>(Murgröna)</i><br>
-<u>Halland - Regional Special:</u> 
+<u><b>Halland - Regional Special:</b></u> 
 - Hairy Greenweed <i>(Hårginst)</i><br>
-<u>Scania - Regional Special:</u> 
+<u><b>Scania - Regional Special:</b></u> 
 - Daisy <i>(Prästkrage)</i><br>
-<u>Uppsala - Regional Special:</u>
+<u><b>Uppsala - Regional Special:</b></u>
 - Lily of the Valley <i>(Kungsängslilja)</i><br>
-<u>Jämtland - Regional Special:</u> 
+<u><b>Jämtland - Regional Special:</b></u> 
 - Black Vanilla Orchid <i>(Brunkulla)</i>
 - Arctic Violet <i>(Mosippa)</i><br>
-<u>Värmland - Regional Special:</u> 
+<u><b>Värmland - Regional Special:</b></u> 
 - Arctic Starflower <i>(Skogsstjärna)</i><br>
-<u>Örebro - Regional Special:</u> 
+<u><b>Örebro - Regional Special:</b></u> 
 - Common Cowslip <i>(Gullviva)</i><br>
-<u>Västerbotten - Regional Special:</u> 
+<u><b>Västerbotten - Regional Special:</b></u> 
 - Moor-King Lousewort <i>(Kung Karls Spira)</i><br>
-<u>Västmanland - Regional Special:</u> 
+<u><b>Västmanland - Regional Special:</b></u> 
 - Common Mistletoe <i>(Mistel)</i><br>
-<u>Östergötland - Regional Special:</u> 
+<u><b>Östergötland - Regional Special:</b></u> 
 - Bachelor's Button <i>(Blåklint)</i>
 
 

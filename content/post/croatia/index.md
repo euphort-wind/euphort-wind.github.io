@@ -138,17 +138,17 @@ Hej! Here's a glimpse into my experiences in enchanting Croatia, which I visited
 - 🍰 Međimurska Gibanica <i>(Međimurska Gibanica)</i>
 - 🍶 Maraskino <i>(Brand: "Perković")</i>
 - 🍶 Travarica <i>(Brand: "Velebit")</i>
-<br><u>Zagreb - Regional Special:</u> 
+<br><u><b>Zagreb - Regional Special:</b></u> 
 - 🥘 Zagrebački Odrezak <i>(Zagrebački Odrezak)</i>
 - 🍰 Štrukli <i>(Štrukli)</i> 
-<br><u>Zadar - Regional Special:</u> 
+<br><u><b>Zadar - Regional Special:</b></u> 
 - 🥘 Buzara-Style Seafood <i>(Morski Plodovi na Buzaru)</i>
   - 🥘 Buzara-Style Scampi <i>(Škampi na Buzaru)</i>
   - 🥘 Buzara-Style Squid <i>(Lignje na Buzaru)</i>
   - 🥘 Buzara-Style Mussels <i>(Dagnje na Buzaru)</i>
 - 🍰 Zadarska Torta <i>(Zadarska Torta)</i>
 - 🧀 Pag Cheese <i>(Paški Sir)</i>
-<br><u>Dubrovnik-Neretva - Regional Special:</u>
+<br><u><b>Dubrovnik-Neretva - Regional Special:</b></u>
 - 🥘 Peka-Style Dishes <i>(Jela ispod Peke)</i>
   - 🥘 Peka-Style Octopus <i>(Hobotnica ispod Peke)</i>
   - 🥘 Peka-Style Lamb <i>(Janjetina ispod Peke)</i>
@@ -192,14 +192,14 @@ Hej! Here's a glimpse into my experiences in enchanting Croatia, which I visited
   - ⛵ Kondura Boats <i>(Kondure / Ⰽⱁⱀⰴⱆⱃⰵ)</i>
   - 🎙️ Glagolitic Chant <i>(Glagoljaško Pjevanje / Ⰳⰾⰰⰳⱁⰾⰼⰰⱎⰽⱁ Ⱂⰼⰵⰲⰰⱀⰼⰵ)</i>
 - 🏰 Heritage of the Kingdom of Croatia and Dalmatia <i>(Kraljevina Hrvatska i Dalmacija / Horvát-Dalmát Királyság)</i>
-<br><u>Zagreb - Regional Special:</u> 
+<br><u><b>Zagreb - Regional Special:</b></u> 
 - 🏺 Šestine Umbrellas <i>(Šestinski Kišobrani)</i>
 - 🏺 Licitar Hearts <i>(Licitarska Srca)</i>
 - 🛠️ Samobor Crystal Glass-Cutting <i>(Samoborski Kristal)</i>
-<br><u>Zadar - Regional Special:</u> 
+<br><u><b>Zadar - Regional Special:</b></u> 
 - 🎙️ Klapa Singing <i>(Klapa)</i>
 - 🎨 Pag Lace <i>(Paška Čipka)</i>
-<br><u>Dubrovnik-Neretva - Regional Special:</u>
+<br><u><b>Dubrovnik-Neretva - Regional Special:</b></u>
 - ⛵ Neretva Ladja Boats <i>(Neretvanske Lađe)</i>
 - 🎨 Konavle Embroidery <i>(Konavoski Vez)</i>
 - 💃 Linđo Dance <i>(Linđo)</i>
@@ -212,12 +212,12 @@ Hej! Here's a glimpse into my experiences in enchanting Croatia, which I visited
 - 🗽 Statehood Day of Croatia <i>(Dan Državnosti)</i>. Month: May
 - 🎪 Rijeka Carnival <i>(Riječki Karneval)</i>. Month: February or March
 - 🏃🏻 Sinjska Alka Competition <i>(Sinjska Alka)</i>. Month: August
-<br><u>Zagreb - Regional Special:</u> 
+<br><u><b>Zagreb - Regional Special:</b></u> 
 - 🎪 Samobor Carnival <i>(Samoborski Fašnik)</i>. Month: February to March
 - 🫕 Vrbovec Food Festival <i>(Kaj su Jeli Naši Stari)</i>. Month: August
-<br><u>Zadar - Regional Special:</u> 
+<br><u><b>Zadar - Regional Special:</b></u> 
 - 🎪 Pag Carnival <i>(Paški Karneval)</i>. Month: January to February
-<br><u>Dubrovnik-Neretva - Regional Special:</u> 
+<br><u><b>Dubrovnik-Neretva - Regional Special:</b></u> 
 - 💃 Dubrovnik Summer Festival <i>(Dubrovačke Ljetne Igre)</i>. Month: 	July to August
 - 🏃🏻 Ladja Marathon <i>(Maraton Lađa)</i>. Month: August
 - 🗽 Festivity of St. Blaise <i>(Festa Sv. Vlaha)</i>. Month: February

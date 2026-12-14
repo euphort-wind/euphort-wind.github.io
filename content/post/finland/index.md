@@ -138,9 +138,9 @@ Hej! Here's a glimpse into my experiences in majestic Finland, which I visited i
 - 🍶 Finnish Liqueur <i>(Brand: "Minttu")</i>
 - 2️⃣🥘 Sami Bidos <i>(Bidos / Biđos)</i>
 <br>
-<u>Uusimaa - Regional Special:</u>
+<u><b>Uusimaa - Regional Special:</b></u>
 - 🍰 Runeberg Torte <i>(Runebergintorttu)</i><br>
-<u>Ostrobothnia - Regional Special:</u>
+<u><b>Ostrobothnia - Regional Special:</b></u>
 - 🫓 Malaxlimpa Bread <i>(Malaxinleipä)</i>
 
 
@@ -192,7 +192,7 @@ Hej! Here's a glimpse into my experiences in majestic Finland, which I visited i
 - 🏃🏻 Laskiainen <i>(Laskiainen)</i>. Month: January to February
 - 🏃🏻 Wife-Carrying Contest <i>(Eukonkanto)</i>. Month: July 
 - 2️⃣🗽 Sámi National Day <i>(Saamelaisten Kansallispäivä / Sámi Álbmotbeaivi)</i>. Month: February<br>
-<u>Uusimaa - Regional Special:</u>
+<u><b>Uusimaa - Regional Special:</b></u>
 - 🗽 Helsinki Day <i>(Helsinki-Päivä)</i>. Month: June  
 - 🎪 Lux Helsinki <i>(Lux Helsinki)</i>. Month: December to January  
 

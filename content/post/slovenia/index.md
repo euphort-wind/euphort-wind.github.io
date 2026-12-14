@@ -111,7 +111,7 @@ Hej! Here's a glimpse into my experiences in tranquil Slovenia, which I visited 
 - 🍰 Prekmurska Gibanica <i>(Prekmurska Gibanica)</i>
 - 🍶 Brinjevec <i>(Brands: "Berryshka", "Dobrote Dolenjske")</i>
 </br>
-<u>Upper Carniola - Regional Special:</u> 
+<u><b>Upper Carniola - Regional Special:</b></u> 
 - 🥓 Carniolan Sausage <i>(Kranjska Klobasa)</i>
 - 🍰 Bled Cream Cake <i>(Blejska Kremšnita)</i>
 
@@ -132,7 +132,7 @@ Hej! Here's a glimpse into my experiences in tranquil Slovenia, which I visited 
 - 🧝 Legacy of Carantanians <i>(Karantanci)</i> 
 - 🏰 Heritage of the Carantanian Principality <i>(Karantanija / *Korǫtanъ)</i>
 <br>
-<u>Upper Carniola - Regional Special:</u> 
+<u><b>Upper Carniola - Regional Special:</b></u> 
 - ⛵ Bled Pletna Boats <i>(Pletne)</i>
 
 

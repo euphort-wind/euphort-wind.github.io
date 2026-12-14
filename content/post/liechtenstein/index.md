@@ -108,7 +108,7 @@ Hej! Here's a glimpse into my experiences in prosperous Liechtenstein, which I v
 - 🍰 Ribel <i>(Ribel)</i>
 - 🧀 Liechtensteiner Winzer Cheese <i>(Liechtensteiner Winzerkäse)</i>
 - 🍶 Liechtensteiner Lager Beer <i>(Brands: "Liechtensteiner Brauhaus")</i><br>
-<u>Triesenberg - Regional Special:</u> 
+<u><b>Triesenberg - Regional Special:</b></u> 
 - 6️⃣🥘 Lotschege Chnöpfle <i>(Lotschege Chnöpfle)</i>
 
 
@@ -128,7 +128,7 @@ Hej! Here's a glimpse into my experiences in prosperous Liechtenstein, which I v
 - 🧝 Legacy of Rhaetians <i>(Räter)</i> 
 - 🏰 Heritage of the County of Vaduz <i>(Grafschaft Vaduz)</i>
 - 🏰 Heritage of the Lordship of Schellenberg <i>(Herrschaft Schellenberg)</i><br>
-<u>Triesenberg - Regional Special:</u> 
+<u><b>Triesenberg - Regional Special:</b></u> 
 - 6️⃣ Culture of Walser People <i>(Walser)</i>
   - 6️⃣🐦‍🔥 Walser Folklore <i>(Walser-Brauchtum)</i>
   - 6️⃣🏘️ Walser Houses <i>(Walserhäuser)</i>
@@ -141,7 +141,7 @@ Hej! Here's a glimpse into my experiences in prosperous Liechtenstein, which I v
 - 🎪 Berchtold's Day <i>(Bechtelstag)</i>. Month: January
 - 🎪 Funkensonntag <i>(Funkensonntag)</i>. Month: February or March
 - 🗽 National Day of Liechtenstein <i>(Staatsfeiertag)</i>. Month: August<br>
-<u>Triesenberg - Regional Special:</u> 
+<u><b>Triesenberg - Regional Special:</b></u> 
 - 6️⃣🗽 Walsertreffen <i>(Walsertreffen)</i>. Month: September
 
 <b>💐 National flower: </b> 

@@ -125,7 +125,7 @@ Hej! Here's a glimpse into my experiences in astonishing Kazakhstan, which I vis
 - 🫓 Tandyr Nan <i>(Тандыр Нан)</i>
 - 🫓 Shelpek <i>(Шелпек)</i>
 </br>
-<u>Mangystau - Regional Special:</u> 
+<u><b>Mangystau - Regional Special:</b></u> 
 - 🍲 Beshbarmak with Sturgeon <i>(Фишбармақ)</i>
 
 <b>🎬 Local movies:</b>

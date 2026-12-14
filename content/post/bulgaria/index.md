@@ -184,7 +184,7 @@ Hej! Here's a glimpse into my experiences in spectacular Bulgaria, which I visit
 - 🫓 Mekitsa <i>(Мекица)</i>
 - 🍶 Bulgarian Rakia <i>(Brand: "Burgas 63")</i>
 </br>
-<u>Burgas - Regional Special:</u> 
+<u><b>Burgas - Regional Special:</b></u> 
 - 🥙 Strandzhanka Sandwich <i>(Странджанка)</i>
 
 
@@ -222,7 +222,7 @@ Hej! Here's a glimpse into my experiences in spectacular Bulgaria, which I visit
   - 🎨 Tarnovo School Painting <i>(Търновска Живописна Школа)</i>
 - 🏰 Heritage of the Principality of Bulgaria <i>(Княжество България)</i>
 - 🏰 Heritage of the Kingdom of Bulgaria <i>(Царство България)</i><br>
-<u>Varna - Regional Special:</u> 
+<u><b>Varna - Regional Special:</b></u> 
 - 🏰 Heritage of the Despotate of Dobruja <i>(Добруджанско Деспотство)</i>
 - ⛰️ Pobiti Kamani <i>(Побити Камъни)</i> 
 
@@ -238,15 +238,15 @@ Hej! Here's a glimpse into my experiences in spectacular Bulgaria, which I visit
 - 🗽 Liberation Day <i>(Ден на Освобождението)</i>. Month: March
 - 🗽 Day of Bulgarian Alphabet <i>(Ден на Българската Азбука)</i>. Month: May
 <br>
-<u>Sofia-Capital - Regional Special:</u> 
+<u><b>Sofia-Capital - Regional Special:</b></u> 
 - 🎸 Sofia Music Weeks <i>(Софийски Музикални Седмици)</i>. Month: May to June
 - 🗽 Sofia Day <i>(Ден на София)</i>. Month: September
 <br>
-<u>Varna - Regional Special:</u> 
+<u><b>Varna - Regional Special:</b></u> 
 - 🎸 Varna Summer International Music Festival <i>(Варненско Лято)</i>. Month: July to July
 - 🗽 Varna Day <i>(Ден на Варна)</i>. Month: August
 <br>
-<u>Burgas - Regional Special:</u> 
+<u><b>Burgas - Regional Special:</b></u> 
 - 🎪 Apollonia Arts Festival <i>(Празници на Изкуствата "Аполония")</i>. Month: August to September
 - 🏃🏻 Burgas Sand Sculptures Festival <i>(Фестивал на Пясъчните Скулптури)</i>. Month: July to August
 - 🗽 Nessebar Day <i>(Ден на Несебър)</i>. Month: August 

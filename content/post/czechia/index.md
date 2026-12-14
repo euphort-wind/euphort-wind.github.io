@@ -149,9 +149,9 @@ Hej! Here's a glimpse into my experiences in legendary Czech Republic, which I v
 - 🍶 Czech Herbal Soda <i>(Brand: "Kofola")</i>
 - 🍶 Czech Lager Beer <i>(Brands: "Pilsner Urquell", "Staropramen", "Gambrinus")</i>
 </br>
-<u>Prague-Capital - Regional Special:</u> 
+<u><b>Prague-Capital - Regional Special:</b></u> 
 - 🥓 Prague Ham <i>(Pražská Šunka)</i></br>
-<u>South Moravia - Regional Special:</u> 
+<u><b>South Moravia - Regional Special:</b></u> 
 - 8️⃣🥘 Moravian Sparrow <i>(Moravský Vrabec)</i>
 - 8️⃣🥘 Znojemská Pečeně <i>(Znojemská Pečeně)</i>
 - 8️⃣🍰 Moravian Double-Filled Kolach <i>(Moravský Dvojctihodný Koláč)</i>
@@ -197,11 +197,11 @@ Hej! Here's a glimpse into my experiences in legendary Czech Republic, which I v
 - 🏰 Heritage of the Duchy of Bohemia <i>(České Knížectví / Ducatus Bohemiæ)</i>
 - 🏰 Heritage of the Kingdom of Bohemia <i>(České Království / Königreich Böhmen)</i>
 - 🏰 Heritage of Czechoslovakia <i>(Československo)</i></br>
-<u>Prague-Capital - Regional Special:</u> 
+<u><b>Prague-Capital - Regional Special:</b></u> 
 - 🎭 Black Light Theatre <i>(Černé Divadlo)</i></br>
-<u>Central Bohemia - Regional Special:</u> 
+<u><b>Central Bohemia - Regional Special:</b></u> 
 - 🛠️ Bohemian Glassware Production <i>(Výroba Českého Skla)</i></br>
-<u>South Moravia - Regional Special:</u> 
+<u><b>South Moravia - Regional Special:</b></u> 
 - 8️⃣ Culture of Moravians <i>(Moravané / Moraváci)</i>
   - 8️⃣🐦‍🔥 Legend of the Brno Dragon <i>(Legenda o Brněnském Drakovi)</i>
   - 8️⃣⛩️ Želetava Stoves <i>(Želetavská Kamna)</i>
@@ -216,12 +216,12 @@ Hej! Here's a glimpse into my experiences in legendary Czech Republic, which I v
 - 🗽 Czech Statehood Day <i>(Den České Státnosti)</i>. Month: September
 - 🗽 Jan Hus Day <i>(Den Upálení Mistra Jana Husa)</i>. Month: July
 - 🎪 Masopust Carnival <i>(Masopust)</i>. Month: February to March</br>
-<u>Prague-Capital - Regional Special:</u> 
+<u><b>Prague-Capital - Regional Special:</b></u> 
 - 🎪 Prague Carnival <i>(Bohemian Carnevale)</i>. Month: February to March
 - 🎸 Prague Spring Music Festival <i>(Pražské Jaro)</i>. Month: May to June</br>
-<u>Central Bohemia - Regional Special:</u> 
+<u><b>Central Bohemia - Regional Special:</b></u> 
 - 🫕 Mělník Wine Harvest Festival <i>(Mělnické Vinobraní)</i>. Month: September</br>
-<u>South Moravia - Regional Special:</u> 
+<u><b>South Moravia - Regional Special:</b></u> 
 - 8️⃣🎪 Hody <i>(Moravské Hody)</i>. Month: July to September
 - 🫕 Burčákové Slavnosti <i>(Burčákové Slavnosti)</i>. Month: September
 - 🎪 Ignis Brunensis <i>(Ignis Brunensis)</i>. Month: May to June

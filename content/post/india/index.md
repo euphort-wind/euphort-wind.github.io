@@ -124,12 +124,12 @@ Hej! Here's a glimpse into my experiences in contrasting and spectacular India, 
 - 🍰 Mukhwas <i>(मुखवास)</i>
 - 🫓 Naan <i>(नान)</i>
 </br>
-<u>Karnataka - Regional Special:</u> 
+<u><b>Karnataka - Regional Special:</b></u> 
 - 🥙 Masala Dosa <i>(मसाला डोसा / ಮಸಾಲೆ ದೋಸೆ)</i>
 - 🥘 Bisi Bele Bath <i>(बिसी बेले बाथ / ಬಿಸಿ ಬೇಳೆ ಭಾತ್)</i>
 - 🍰 Mysore Pak <i>(मैसूर पाक / ಮೈಸೂರು ಪಾಕ್)</i>
 </br>
-<u>Goa - Regional Special:</u> 
+<u><b>Goa - Regional Special:</b></u> 
 - 🥘 Vindaloo <i>(विंदालू / विंदालू)</i>
 - 🥘 Goan Fish Curry <i>(गोवा मछली करी / हुमण)</i>
 - 🥘 Ros Omelette <i>(रोस ऑमलेट / रोस आमलेट)</i>
@@ -179,7 +179,7 @@ Hej! Here's a glimpse into my experiences in contrasting and spectacular India, 
 - 🏰 Heritage of the Delhi Sultanate (दिल्ली सल्तनत / سلطنت دهلی)
 - 🏰 Heritage of the Mughal Empire (मुग़ल साम्राज्य / گورکانیان)
 - 🏰 Heritage of the Maratha Empire <i>(मराठा साम्राज्य)</i><br>
-<u>Karnataka - Regional Special:</u> 
+<u><b>Karnataka - Regional Special:</b></u> 
 - 👲 Culture of Kannadigas <i>(कन्नड़ लोग / ಕನ್ನಡಿಗರು)</i>
   - 📜 Kannada Script <i>(कन्नड लिपि / ಕನ್ನಡ ಲಿಪಿ)</i>
   - 🐦‍🔥 Legend of Naale Ba <i>(कल आना / ನಾಳೆ ಬಾ)</i>
@@ -196,7 +196,7 @@ Hej! Here's a glimpse into my experiences in contrasting and spectacular India, 
 - 🏰 Heritage of the Hoysala Kingdom <i>(होयसल राजवंश / ಹೊಯ್ಸಳ)</i>
 - 🏰 Heritage of the Rashtrakuta Empire <i>(राष्ट्रकूट राजवंश / ರಾಷ್ಟ್ರಕೂಟ)</i>
 - 🏰 Heritage of the Vijayanagara Empire <i>(विजयनगर साम्राज्य / ವಿಜಯನಗರ ಸಾಮ್ರಾಜ್ಯ)</i><br>
-<u>Goa - Regional Special:</u> 
+<u><b>Goa - Regional Special:</b></u> 
 - 👲 Culture of Konkanites <i>(कोंकणी लोग / कोंकणी लोक)</i>
   - 🦉 Concept: Susegad <i>(सुसेगाद / सुसेगाद)</i>
   - 💃 Fugdi Dance <i>(फुगडी / फुगडी)</i>
@@ -215,10 +215,10 @@ Hej! Here's a glimpse into my experiences in contrasting and spectacular India, 
 - Makara Sankrānti <i>(मकर संक्रान्ति)</i>. Month: January
 - Maha Shivaratri <i>(महाशिवरात्रि)</i>. Month: February or March
 - Rama Navami <i>(राम नवमी)</i>. Month: March or April<br>
-<u>Karnataka - Regional Special:</u> 
+<u><b>Karnataka - Regional Special:</b></u> 
 - Karnataka Rajyotsava <i>(कर्नाटक राज्य दिवस / ಕನ್ನಡ ರಾಜ್ಯೋತ್ಸವ)</i>. Month: November
 - Yugādi <i>(उगादि / ಯುಗಾದಿ)</i>. Month: March<br>
-<u>Goa - Regional Special:</u> 
+<u><b>Goa - Regional Special:</b></u> 
 - Goan Carnival <i>(गोवा कार्निवल / गोंय कार्निवाल)</i>. Month: February or March
 - Shigmo <i>(शिग्मो / शिगमो)</i>. Month: February or March
 
@@ -226,7 +226,7 @@ Hej! Here's a glimpse into my experiences in contrasting and spectacular India, 
 
 <b>💐 National flower: </b> 
 - Indian Lotus <i>(कमल)</i><br>
-<u>Goa - Regional Special:</u> 
+<u><b>Goa - Regional Special:</b></u> 
 - Red Jasmine <i>(रेड जास्मिन  / चमेली)</i><br>
 
 

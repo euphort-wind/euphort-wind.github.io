@@ -126,10 +126,10 @@ Hej! Here's a glimpse into my experiences in unique Montenegro, which I visited 
 - 🧀 Lisnati Cheese <i>(Лиснати Сир)</i> 
 - 🍶 Montenegrin Red Wine <i>(Brand: "Plantaže Vranac")</i>
 </br>
-<u>Central Montenegro - Regional Special:</u> 
+<u><b>Central Montenegro - Regional Special:</b></u> 
 - 🥘 Podgorički Popeci <i>(Подгорички Попеци)</i>
 </br>
-<u>Coastal Montenegro - Regional Special:</u> 
+<u><b>Coastal Montenegro - Regional Special:</b></u> 
 - 🍰 Kotorska Pašta <i>(Которска Кремпита)</i>
 - 🍰 Peraška Torta <i>(Перашка Торта)</i>
 
@@ -155,7 +155,7 @@ Hej! Here's a glimpse into my experiences in unique Montenegro, which I visited 
 - 🏰 Heritage of the Principality of Montenegro <i>(Књажевина Црна Гора)</i>
 - 🏰 Heritage of the Kingdom of Montenegro <i>(Краљевина Црна Гора)</i>
 <br>
-<u>Coastal Montenegro - Regional Special:</u> 
+<u><b>Coastal Montenegro - Regional Special:</b></u> 
 - 🐦‍🔥 Legend of Kotor <i>(Легенде о Настанку Котора)</i>
 - 🎨 Dobrota Lace <i>(Добротска Чипка)</i>
 
@@ -164,7 +164,7 @@ Hej! Here's a glimpse into my experiences in unique Montenegro, which I visited 
 - Independence Day <i>(Дан Независности)</i>. Month: May 
 - Statehood Day <i>(Дан Државности)</i>. Month: July
 - Njegoš Day <i>(Његошев Дан)</i>. Month: November<br>
-<u>Coastal Montenegro - Regional Special:</u> 
+<u><b>Coastal Montenegro - Regional Special:</b></u> 
 - Bokeljska Night <i>(Бокељска Ноћ)</i>
 - Fašinada <i>(Фашинада)</i>
 

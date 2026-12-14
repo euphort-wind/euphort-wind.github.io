@@ -114,7 +114,7 @@ Hej! Here's a glimpse into my experiences in majestic Kyrgyzstan, which I visite
 - 🍶 Chalap Drink <i>(Brand: "Шоро Чалап")</i>
 - 🍶 Aralash Drink <i>(Brand: "Шоро Аралаш")</i>
 </br>
-<u>Issyk-Kul - Regional Special:</u> 
+<u><b>Issyk-Kul - Regional Special:</b></u> 
 - 🍲 Ash-Lyanfu Soup <i>(Ашлян-Фу / Лен-Фын)</i>
 
 
@@ -141,7 +141,7 @@ Hej! Here's a glimpse into my experiences in majestic Kyrgyzstan, which I visite
 - 🏰 Heritage of the Kara-Khanid Khanate <i>(Караханийлер Мамлекети / قراخانیان)</i>
 - 🏰 Heritage of Moghulistan <i>(Моголстан / مغولستان)</i>
 - 🏰 Heritage of the Khanate of Kokand <i>(Кокон Хандыгы / خوقند خانليغى)</i><br> 
-<u>Issyk-Kul - Regional Special:</u>
+<u><b>Issyk-Kul - Regional Special:</b></u>
 - 🐦‍🔥 Legend of Issyk-Kul & Cholpon <i>(Ысык-Көл жана Чолпон-Ата Уламышы)</i>
 - 🧝 Legacy of Wusun <i>(Усундар / 烏孫)</i>
   - 👑 Title of Gunmo <i>(Гунмо)</i>
@@ -151,7 +151,7 @@ Hej! Here's a glimpse into my experiences in majestic Kyrgyzstan, which I visite
 
 <b>🎊 Authentic holidays & celebrations:</b>
 - Independence Day of Kyrgyzstan <i>(Кыргыз Республикасынын көз Карандысыздыгынын Күнү)</i>. Month: August<br>
-<u>Issyk-Kul - Regional Special:</u> 
+<u><b>Issyk-Kul - Regional Special:</b></u> 
 - Salbuurun Festival <i>(Салбуурун Фестивалы)</i>. Month: August
 
 <b>💐 National flower: </b> 

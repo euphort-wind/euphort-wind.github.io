@@ -192,12 +192,12 @@ Hej! Here's a glimpse into my experiences in picturesque Hungary, which I visite
 - 🗽 1956 Memorial Day <i>(1956-os Forradalom Ünnepe)</i>. Month: October
 - 🏃🏻 National Gallop <i>(Nemzeti Vágta)</i>. Month: September to October
 <br>
-<u>Budapest-Capital - Regional Special:</u> 
+<u><b>Budapest-Capital - Regional Special:</b></u> 
 - 🎪 Budapest Spring Festival <i>(Budapesti Tavaszi Fesztivál)</i>. Month: March to April
 - 🎪 Budapest100 <i>(Budapest100)</i>. Month: April to May
 - 🎸 Sziget Festival <i>(Sziget Fesztivál)</i>. Month: August
 <br>
-<u>Central Transdanubia - Regional Special:</u> 
+<u><b>Central Transdanubia - Regional Special:</b></u> 
 - 🎸 VeszprémFest <i>(VeszprémFest)</i>. Month: June to July
 - 🎪 Royal Days Festival <i>(Királyi Napok)</i>. Month: August
 - 💃 Belle of the Anna-Ball <i>(Anna-Bál)</i>. Month: July

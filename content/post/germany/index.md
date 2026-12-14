@@ -248,7 +248,7 @@ Hej! Here's a glimpse into my experiences in prosperous Germany, which I visited
 - 🫓 Serviettenknödel <i>(Serviettenknödel)</i>
 - 🍶 German Liqueur <i>(Brands: "Jägermeister", "Underberg")</i> 
 </br>
-<u>Hessen - Regional Special:</u> 
+<u><b>Hessen - Regional Special:</b></u> 
 - 🥗 Frankfurt Green Sauce <i>(Frankfurter Grie Soß)</i> 
 - 🥙 Speckkuchen <i>(Speckkuchen)</i>
 - 🥘 Frankfurter Rippchen <i>(Frankfurter Rippchen)</i>
@@ -259,14 +259,14 @@ Hej! Here's a glimpse into my experiences in prosperous Germany, which I visited
 - 🧀 Handkäse <i>(Handkäse mit Musik)</i>
 - 🍶 Hessian Apple Wine <i>(Brands: "Kelterei Walther", "Kelterei Possmann")</i>
 </br>
-<u>Rhineland-Palatinate - Regional Special:</u> 
+<u><b>Rhineland-Palatinate - Regional Special:</b></u> 
 - 🥗 Spundekäs <i>(Spundekäs)</i>
 - 🥙 Krüstchen <i>(Krüstchen)</i>
 - 🥘 Reibekuchen <i>(Reibekuchen)</i>
 - 🥘 Saumagen <i>(Saumagen)</i>
 - 🍶 German White Wine <i>(Brands: "Volk Riesling Trocken", "Robert Weil Rheingau Riesling Trocken", "Josef Friederich Liebfraumilch")</i>
 </br>
-<u>North Rhine-Westphalia - Regional Special:</u>
+<u><b>North Rhine-Westphalia - Regional Special:</b></u>
 - 🥓 Panhas <i>(Panhas)</i>
 - 🥓 Flönz <i>(Flönz)</i>
 - 🥙 Cologne Caviar <i>(Kölscher Kaviar)</i>
@@ -276,7 +276,7 @@ Hej! Here's a glimpse into my experiences in prosperous Germany, which I visited
 - 🫓 Pumpernickel <i>(Pumpernickel)</i>
 - 🍶 Kölsch Ale <i>(Brands: "Gaffel Kölsch", "Früh Kölsch")</i>
 </br>
-<u>Bavaria - Regional Special:</u>
+<u><b>Bavaria - Regional Special:</b></u>
 - 3️⃣🥓 Gelbwurst <i>(Gelbwurst / Gelbwuascht)</i>
 - 3️⃣🥗 Rettichsalat <i>(Rettichsalat / Radisalat)</i>
 - 3️⃣🥗 Obatzda <i>(Obatzda / Obazda)</i>
@@ -325,7 +325,7 @@ Hej! Here's a glimpse into my experiences in prosperous Germany, which I visited
 - 🏛️ Expressionist Architecture <i>(Expressionistische Architektur)</i>
 - 🏛️ Bauhaus Architecture <i>(Bauhaus-Architektur)</i>
 - 🏛️ New Objectivity Architecture <i>(Architektur der Neuen Sachlichkeit)</i>
-- 🛠️ Ore Mountain Wood Carving <i>(Erzgebirgische Holzkunst)</i> 
+- 🛠️ Ore Mountain Woodcarving <i>(Erzgebirgische Holzkunst)</i> 
 - 🎨 Expressionist Painting <i>(Expressionistische Malerei)</i> 
 - 🎨 New Objectivity Painting <i>(Malerei der Neuen Sachlichkeit)</i>
 - 🏃🏻 Bodybuilding Tradition <i>(Bodybuilding)</i>
@@ -354,7 +354,7 @@ Hej! Here's a glimpse into my experiences in prosperous Germany, which I visited
 - 🏰 Heritage of the German Empire <i>(Deutsches Kaiserreich)</i>
 - 🏰 Heritage of the Weimar Republic <i>(Weimarer Republik)</i>
 <br>
-<u>Hessen - Regional Special:</u>
+<u><b>Hessen - Regional Special:</b></u>
 - 🏺 Bembel Jugs <i>(Bembel)</i>
 - 🏺 Geripptes Glasses <i>(Gerippte)</i>
 - 🏘️ Apple Wine Taverns <i>(Apfelweinwirtschaften)</i>
@@ -362,21 +362,21 @@ Hej! Here's a glimpse into my experiences in prosperous Germany, which I visited
 - 👘 Garb: Hinterländer Trachten and Schwälmer Tracht <i>(Hinterländer Trachten und Schwälmer Tracht)</i>
 - 🏰 Heritage of the Grand Duchy of Hesse <i>(Großherzogtum Hessen und bei Rhein)</i>
 <br>
-<u>Rhineland-Palatinate - Regional Special:</u>
+<u><b>Rhineland-Palatinate - Regional Special:</b></u>
 - 👑 Title of German Wine Queen <i>(Deutsche Weinkönigin)</i>
 - 🏘️ Seasonal Wine Taverns <i>(Straußwirtschaften)</i>
 - 🛠️ Westerwald Pottery <i>(Westerwälder Steinzeug)</i>
 - 👘 Garb: Tugendpfeil <i>(Tugendpfeil)</i>
 - 🏰 Heritage of the Electorate of the Palatinate <i>(Kurfürstentum Pfalz)</i>
 <br>
-<u>North Rhine-Westphalia - Regional Special:</u>
+<u><b>North Rhine-Westphalia - Regional Special:</b></u>
 - 🦉 Concept: Rheinischer Frohsinn <i>(Rheinischer Frohsinn)</i>
 - 🏺 Kölner Stange Glasses <i>(Kölschstangen)</i>
 - 🛠️ Solingen Blade-Crafting <i>(Solinger Klingen-Handwerk)</i>
 - 🛠️ Cologne Parfumery <i>(Eau de Cologne Parfümerie)</i>
 - 🎭 Cologne Puppetry <i>(Hänneschen Puppenspiel)</i>
 <br>
-<u>Bavaria - Regional Special:</u>
+<u><b>Bavaria - Regional Special:</b></u>
 - 3️⃣ Culture of Bavarians <i>(Bayern / Boarn)</i>
   - 3️⃣🐦‍🔥 Bavarian Folklore <i>(Bayerische Folklore / Bairische Volkskultur)</i>
   - 3️⃣🏘️ Bavarian Beer Gardens <i>(Biergarten / Bierkeller)</i>
@@ -401,20 +401,20 @@ Hej! Here's a glimpse into my experiences in prosperous Germany, which I visited
 <b>🎊 Authentic holidays & celebrations:</b>
 - 🗽 German Unity Day <i>(Tag der Deutschen Einheit)</i>. Month: October 
 - 🎪 Rosenmontag <i>(Rosenmontag)</i>. Month: February or March<br>
-<u>Hessen - Regional Special:</u> 
+<u><b>Hessen - Regional Special:</b></u> 
 - 🎪 Frankfurt Dippemess <i>(Frankfurter Dippemess)</i>. Month: March to April and September
 - 🫕 Frankfurt Green Sauce Festival <i>(Grüne Soße Festival)</i>. Month: May
 - 🗽 Hesse Day <i>(Hessentag)</i>. Month: May to June
 - 🫕 Frankfurt Apple Wine Festival <i>(Apfelweinfestival)</i>. Month: August
 - 🎪 Lullusfest <i>(Lullusfest)</i>. Month: October<br>
-<u>Rhineland-Palatinate - Regional Special:</u> 
+<u><b>Rhineland-Palatinate - Regional Special:</b></u> 
 - 🎪 Rhine in Flames <i>(Rhein in Flammen)</i>. Month: August
 - 🎪 Mainz Carnival <i>(Mainzer Fastnacht)</i>. Month: February to March
 - 🫕 Dürkheim Wine Festival <i>(Wurstmarkt)</i>. Month: September<br>
-<u>North Rhine-Westphalia - Regional Special:</u> 
+<u><b>North Rhine-Westphalia - Regional Special:</b></u> 
 - 🎪 Cologne Carnival <i>(Kölner Karneval)</i>. Month: February
 - 🎪 Düsseldorf Carnival <i>(Düsseldorfer Karneval)</i>. Month: February<br>
-<u>Bavaria - Regional Special:</u> 
+<u><b>Bavaria - Regional Special:</b></u> 
 - 3️⃣🎪 Oktoberfest <i>(Oktoberfest / D'Wiesn)</i>. Month: September to  October
 - 3️⃣🫕 Strong Beer Season <i>(Starkbierzeit / Stoakbiazeid)</i>. Month: February
 - 3️⃣🎪 Gäubodenvolksfest <i>(Gäubodenvolksfest / Gaibodnvoiksfest)</i>. Month: August
@@ -422,7 +422,7 @@ Hej! Here's a glimpse into my experiences in prosperous Germany, which I visited
 
 <b>💐 National flower: </b>
 - Unofficially: <b>Cornflower <i>(Kornblumen)</i></b><br>
-<u>Bavaria - Regional Special:</u> 
+<u><b>Bavaria - Regional Special:</b></u> 
 - Edelweiss <i>(Alpen-Edelweiß / Edlweiß)</i>
 
 

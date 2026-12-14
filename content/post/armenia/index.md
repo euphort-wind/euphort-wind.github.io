@@ -191,18 +191,18 @@ Hej! Here's a glimpse into my experiences in welcoming Armenia, which I visited 
 - 🍶 Armenian Brandy <i>(Brands: "Noy", "Ararat")</i>
 - 🍶 Mulberry Vodka <i>(Brands: "Stone Land")</i>
 </br>
-<u>Shirak - Regional Special:</u> 
+<u><b>Shirak - Regional Special:</b></u> 
 - 🥘 Qyalla <i>(Քյալլա)</i>
 </br>
-<u>Syunik - Regional Special:</u> 
+<u><b>Syunik - Regional Special:</b></u> 
 - 🥙 Zhingyalov Hats <i>(Ժենգյալով Հաց)</i>
 - 🧀 Motal <i>(Մոթալ)</i>
 </br>
-<u>Gegharkunik - Regional Special:</u> 
+<u><b>Gegharkunik - Regional Special:</b></u> 
 - 🥘 Crayfish Lula Kebab <i>(Խեցգետնի Քաբաբի)</i>
 - 🥘 Sevan Trout with Steamed Vegetables <i>(Սևանի Իշխան Բանջարեղենով)</i>
 </br>
-<u>Tavush - Regional Special:</u>
+<u><b>Tavush - Regional Special:</b></u>
 - 🍲 Konchol <i>(Կոնչոլ)</i>
 - 🥘 Kchuch <i>(Կճուճ)</i>
 
@@ -254,13 +254,13 @@ Hej! Here's a glimpse into my experiences in welcoming Armenia, which I visited 
 - 🏰 Heritage of the Kingdom of Greater Armenia <i>(Մեծ Հայք / Βασίλειον τῆς Ἀρμενίας)</i>
 - 🏰 Heritage of the Bagratid Armenian Kingdom <i>(Բագրատունիների Թագավորություն)</i>
 <br>
-<u>Yerevan - Regional Special:</u> 
+<u><b>Yerevan - Regional Special:</b></u> 
 - 🏛️ Tamanyan-Style Architecture <i>(Թամանյանական Ոճ)</i><br>
-<u>Shirak - Regional Special:</u> 
+<u><b>Shirak - Regional Special:</b></u> 
 - 🏺 Gyumri Klklans <i>(Գյումրվա կլկլան)</i>
 - 🛠️ Gyumri Blacksmithing <i>(Գյումրիի Դարբնության Ավանդույթ)</i>
 <br>
-<u>Syunik - Regional Special:</u> 
+<u><b>Syunik - Regional Special:</b></u> 
 - 🏰 Heritage of the Kingdom of Syunik <i>(Սյունիքի Թագավորություն)</i>
 - 🏰 Heritage of the Republic of Mountainous Armenia <i>(Լեռնահայաստանի Հանրապետություն)</i>
 
@@ -274,21 +274,21 @@ Hej! Here's a glimpse into my experiences in welcoming Armenia, which I visited 
 - 🎪 Navasard <i>(Նավասարդ)</i>. Month: August
 - 🎪 Trndez <i>(Տյառնընդառաջ)</i>. Month: February
 - 🏃🏻 Vardavar <i>(Վարդավառ)</i>. Month: July<br>
-<u>Yerevan - Regional Special:</u>  
+<u><b>Yerevan - Regional Special:</b></u>  
 - 🫕 Yerevan Wine Days <i>(Երևանի Գինու Օրեր)</i>. Month: June
 - 🎸 Yerevan Music Night <i>(Երևանի Երաժշտական Գիշեր)</i>. Month: September
 - 💃 Gutan Traditional Song and Dance Festival <i>(Գութան)</i>. Month: September<br>
-<u>Ararat - Regional Special:</u>  
+<u><b>Ararat - Regional Special:</b></u>  
 - 🫕 Dolma Festival <i>(Դոլմայի Փառատոն)</i>. Month: May<br>
-<u>Vayots Dzor - Regional Special:</u>  
+<u><b>Vayots Dzor - Regional Special:</b></u>  
 - 🫕 Gata Festival <i>(Գաթայի Փառատոն)</i>. Month: September<br>
-<u>Syunik - Regional Special:</u>  
+<u><b>Syunik - Regional Special:</b></u>  
 - 🏃🏻 Khot Sheep Shearing Festival <i>(Ոչխարների Խուզման Փառատոն)</i>. Month: June<br>
-<u>Gegharkunik - Regional Special:</u>  
+<u><b>Gegharkunik - Regional Special:</b></u>  
 - 🎸 Sevan International Music Festival <i>(Սևանի Միջազգային Երաժշտական Փառատոն)</i>. Month: August<br>
-<u>Tavush - Regional Special:</u>  
+<u><b>Tavush - Regional Special:</b></u>  
 - 🎪 Dilijan Arts & Crafts Festival <i>(Արվեստների Եվ Արհեստների Փառատոն)</i>. Month: September<br>
-<u>Shirak - Regional Special:</u>  
+<u><b>Shirak - Regional Special:</b></u>  
 - 🗽 Gyumri City Day <i>(Գյումրու Օր)</i>. Month: August
 
 

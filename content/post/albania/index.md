@@ -126,7 +126,7 @@ Hej! Here's a glimpse into my experiences in picturesque Albania, which I visite
 - 🫓 Flia <i>(Flia)</i>
 - 🍶 Albanian Salep <i>(Salep)</i>
 </br>
-<u>Tirana - Regional Special:</u> 
+<u><b>Tirana - Regional Special:</b></u> 
 - 🥘 Fërgesë of Tirana <i>(Fërgesë Tirane)</i>
 
 
@@ -161,9 +161,9 @@ Hej! Here's a glimpse into my experiences in picturesque Albania, which I visite
 - 🫕 Dita e Verës <i>(Verëza)</i>. Month: March
 - 🗽 Alphabet Day <i>(Dita e Alfabetit)</i>. Month: November
 - 🗽 Independence Day of Albania <i>(Dita e Pavarësisë)</i>. Month: November</br>
-<u>Tirana - Regional Special:</u> 
+<u><b>Tirana - Regional Special:</b></u> 
 - 🗽 Peza n'Fest <i>(Peza n’Fest)</i>. Month: September</br>
-<u>Durrës - Regional Special:</u>
+<u><b>Durrës - Regional Special:</b></u>
 - 🫕 Olive Festival <i>(Festa e Ullirit)</i>. Month: October 
 - 💃 International Folk Dance and Music Festival <i>(Durrës Fest)</i>. Month: August or September 
 - 🎪 Krujë Skanderbeg Festival <i>(Festivali Gjergj Kastrioti Skënderbeu)</i>. Month: August 

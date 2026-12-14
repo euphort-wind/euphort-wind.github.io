@@ -133,7 +133,7 @@ Hej! Here's a glimpse into my experiences in elegant Luxembourg, which I visited
 - 🎪 Liichtmëssdag <i>(Liichtmëssdag)</i>. Month: February
 - 🗽 National Day <i>(Groussherzogsgebuertsdag)</i>. Month: June</i>
 <br>
-<u>Luxembourg-City - Regional Special:</u> 
+<u><b>Luxembourg-City - Regional Special:</b></u> 
 - 🎪 Schueberfouer <i>(Schueberfouer)</i>. Month: August to September
 
 

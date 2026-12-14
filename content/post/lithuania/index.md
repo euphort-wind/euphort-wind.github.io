@@ -131,7 +131,7 @@ Hej! Here's a glimpse into my experiences in majestic Lithuania, which I visited
 - 🥫 Kastinys <i>(Žemaitiškas Kastinys)</i>
 - 🍶 Lithuanian Lager Beer <i>(Brand: "Kalnapilis")</i>
 </br> 
-<u>Vilnius - Regional Special:</u> 
+<u><b>Vilnius - Regional Special:</b></u> 
 - 4️⃣🥙 Karaite Kibinai <i>(Kibinai / Kybynlar)</i>
 - 4️⃣🥙 Karaite Kiubete <i>(Kiubėtė / Kiubete)</i>
 
@@ -159,9 +159,9 @@ Hej! Here's a glimpse into my experiences in majestic Lithuania, which I visited
 - 👲 Legacy of Yotvingians <i>(Jotvingiai)</i>
 - 👲 Legacy of Skalvians <i>(Skalviai)</i>
 - 🏰 Heritage of the Grand Duchy of Lithuania <i>(Lietuvos Didžioji Kunigaikštystė)</i><br>
-<u>Kaunas - Regional Special:</u>
+<u><b>Kaunas - Regional Special:</b></u>
 - 🏛️ Kaunas Modernist Architecture <i>(Tarpukario Kauno Architektūra)</i><br>
-<u>Vilnius - Regional Special:</u>
+<u><b>Vilnius - Regional Special:</b></u>
 - 4️⃣ Culture of Lithuanian Karaites <i>(Lietuvos Karaimų / Karajlar)</i>
   - 4️⃣🕯️ Karaism <i>(Karaizmas / Karaj Din)</i>
   - 4️⃣👑 Title of Karaite Hakham <i>(Karaimų Hachanas / Karaj Ḥakham)</i>
@@ -176,10 +176,10 @@ Hej! Here's a glimpse into my experiences in majestic Lithuania, which I visited
 - 🎪 Užgavėnės Festival <i>(Užgavėnės)</i>. Month: February or March
 - 🗽 Statehood Day of Lithuania <i>(Valstybės Diena)</i>. Month: July
 - 💃 Lithuanian Song and Dance Festival <i>(Lietuvių Dainų ir Šokių Šventė)</i>. Month: June or July<br>
-<u>Vilnius - Regional Special:</u>
+<u><b>Vilnius - Regional Special:</b></u>
 - 🫕 Vilnius Pink Soup Fest <i>(Vilniaus Šaltibarščių Festivalis)</i>. Month: May
 - 🎪 Vilnius Culture Night <i>(Kultūros Naktis)</i>. Month: June or July<br>
-<u>Kaunas - Regional Special:</u>
+<u><b>Kaunas - Regional Special:</b></u>
 - 🎸 Kaunas Jazz <i>(Kaunas Jazz)</i>. Month: April<br>
 
 

@@ -176,9 +176,9 @@ Hej! Here's a glimpse into my experiences in resplendent Georgia, which I visite
 - 🍶 Georgian White Wine <i>(Brands: "Keburia Rkatsiteli", "Khareba Rkatsiteli")</i>
 - 🍶 Georgian Amber Wine <i>(Brand: "Duruji Valley Kisi Qvevri")</i>
 - 🍶 Georgian Red Wine <i>(Brands: "GRW Saperavi", "Dugladze Mukuzani", "Duruji Valley Kindzmarauli", Kakhetian Home-Made Kindzmarauli, etc.)</i></br>
-<u>Mtskheta-Mtianeti - Regional Special:</u> 
+<u><b>Mtskheta-Mtianeti - Regional Special:</b></u> 
 - 🧀 Dambalkhacho <i>(დამბალხაჭო)</i></br>
-<u>Kakheti - Regional Special:</u> 
+<u><b>Kakheti - Regional Special:</b></u> 
 - 🍲 Kakhetian Khashlama <i>(ხაშლამა)</i>
 - 🥘 Chakapuli <i>(ჩაქაფული)</i>
 - 🥘 Chashushuli <i>(ჩაშუშული)</i>
@@ -234,18 +234,18 @@ Hej! Here's a glimpse into my experiences in resplendent Georgia, which I visite
 - 🏰 Heritage of the Kingdom of the Iberians <i>(ქართველთა სამეფო)</i>
 - 🏰 Heritage of the Kingdom of Georgia <i>(საქართველოს სამეფო)</i>
 - 🏰 Heritage of the Kingdom of Kartli-Kakheti <i>(ქართლ-კახეთის სამეფო)</i><br>
-<u>Mtskheta-Mtianeti - Regional Special:</u> 
+<u><b>Mtskheta-Mtianeti - Regional Special:</b></u> 
 - 💃 Parikaoba Dance <i>(ცეკვა ფარიკაობა)</i>
 - 👘 Garb: Khevsurian Talavari <i>(ხევსურული ტალავარი)</i>
 - 🏰 Heritage of the Kingdom of Kartli <i>(ქართლის სამეფო)</i><br>
-<u>Kakheti - Regional Special:</u> 
+<u><b>Kakheti - Regional Special:</b></u> 
 - 🛠️ Vardisubani Qvevri Pottery <i>(ვარდისუბნის ქვევრის მეთუნეობა)</i> 
 - 💃 Kakhuri Dance <i>(კახურის ცეკვა)</i>
 - 👘 Garb: Kakhuri Hat <i>(კახური ქუდი)</i>
 - 🏰 Heritage of the Principality of Kakheti <i>(კახეთის სამთავრო)</i>
 - 🏰 Heritage of the Kingdom of Kakheti-Hereti <i>(კახეთ-ჰერეთის სამეფო)</i>
 - 🏰 Heritage of the Kingdom of Kakheti <i>(კახეთის სამეფო)</i><br>
-<u>Tbilisi-Capital - Regional Special:</u>
+<u><b>Tbilisi-Capital - Regional Special:</b></u>
 - ⛩️ Tbilisi Wooden Balconies <i>(თბილისის ხის აივნები)</i> 
 - 🏘️ Tbilisi Sulfur Baths <i>(გოგირდის აბანოები თბილისში)</i>
 - 🎭 Georgian Puppetry <i>(ქართული თოჯინების თეატრი)</i>
@@ -256,14 +256,14 @@ Hej! Here's a glimpse into my experiences in resplendent Georgia, which I visite
 <b>🎊 Authentic holidays & celebrations:</b>
 - 🫕 Rtveli <i>(რთველი)</i>. Month: August to October
 - 🗽 Independence Day of Georgia <i>(დამოუკიდებლობის დღე)</i>. Month: May<br>
-<u>Tbilisi-Capital - Regional Special:</u> 
+<u><b>Tbilisi-Capital - Regional Special:</b></u> 
 - 🗽 Tbilisoba Festival <i>(თბილისობა)</i>. Month: October
 - 🫕 Tbilisi New Wine Festival <i>(ახალი ღვინის ფესტივალი)</i>. Month: May<br>
-<u>Mtskheta-Mtianeti - Regional Special:</u>
+<u><b>Mtskheta-Mtianeti - Regional Special:</b></u>
 - 🏃🏻 Lomisoba <i>(ლომისობა)</i>. Month: May or June
 - 🎪 Shatiloba Festival <i>(შატილობა)</i>. Month: August or September
 - 🏃🏻 Svetitskhovloba Festival <i>(სვეტიცხოვლობა)</i>. Month: October<br>
-<u>Kakheti - Regional Special:</u> 
+<u><b>Kakheti - Regional Special:</b></u> 
 - 🗽 Erekleoba Festival <i>(ერეკლეობა)</i>. Month: November
 - 🎪 Alaverdoba Festival <i>(ალავერდობა)</i>. Month: September
 

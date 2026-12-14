@@ -223,22 +223,22 @@ Hej! Here's a glimpse into my experiences in magnificent Türkiye, which I visit
 - 🍶 Ayran Drink <i>(Ayran)</i>
 - 🍶 Turkish Raki <i>(Brand: "Yeni Rakı")</i>
 </br>
-<u>Antalya - Regional Special:</u> 
+<u><b>Antalya - Regional Special:</b></u> 
 - 🥘 Çöp Şiş <i>(Çöp Şiş)</i>
 </br>
-<u>Muğla - Regional Special:</u> 
+<u><b>Muğla - Regional Special:</b></u> 
 - 🥙 Sebzeli Döner <i>(Sebzeli Döner)</i>
 - 🥘 Çökertme Kebab <i>(Çökertme Kebabı)</i>
 - 🥘 Lokum Pilavı <i>(Lokum Pilavı)</i>
 - 🍰 Muğla Saraylısı <i>(Muğla Saraylısı)</i>
 </br>
-<u>Denizli - Regional Special:</u> 
+<u><b>Denizli - Regional Special:</b></u> 
 - 🥘 Denizli Kebab <i>(Denizli Kebabı)</i>
 </br>
-<u>İstanbul - Regional Special:</u>
+<u><b>İstanbul - Regional Special:</b></u>
 - 🥙 Balık Ekmek <i>(Balık Ekmek)</i>
 - 🥘 Arnavut Ciğeri <i>(Arnavut Ciğeri)</i></br>
-<u>İzmir  - Regional Special:</u>
+<u><b>İzmir  - Regional Special:</b></u>
 - 🥙 Boyoz <i>(Boyoz)</i>
 - 🥙 Kumru <i>(Kumru)</i>
 - 🥘 Menemen <i>(Menemen)</i>
@@ -298,29 +298,29 @@ Hej! Here's a glimpse into my experiences in magnificent Türkiye, which I visit
   - 🪕 Musical Instrument: Çeng <i>(Çeng / <bdi style="direction: rtl;">چنگ</bdi>)</i> 
   - 👘 Garb: Fez & Kaftan <i>(Fes ve Kaftan / <bdi style="direction: rtl;">قفطان و فَس</bdi>)</i>
 - ⛰️ Turkish Hoodoos <i>(Peribacaları)</i><br>
-<u>Antalya - Regional Special:</u> 
+<u><b>Antalya - Regional Special:</b></u> 
 - 🏘️ Düğmeli Houses <i>(Düğmeli Evler)</i>
 - 🏰 Heritage of the Beylik of Teke <i>(Tekeoğulları Beyliği / <bdi style="direction: rtl;">تكه‌اوغللری بگی‌لکی</bdi>)</i>
 - 🧝 Legacy of Lycians <i>(Likyalılar / 𐊗𐊕𐊐𐊎𐊆𐊍𐊆)</i>
 - 🧝 Legacy of Pisidians <i>(Pisidyalılar)</i>
 <br>
-<u>Muğla - Regional Special:</u> 
+<u><b>Muğla - Regional Special:</b></u> 
 - ⛩️ Muğla Chimneys <i>(Muğla Bacaları)</i>
 - ⛵ Bodrum Gulets <i>(Bodrum Guletleri)</i>
 - ⛵ Tirhandils <i>(Tirhandiller)</i>
-- 🛠️ Bozburun Wooden Boatbuilding <i>(Bozburun Ahşap Tekne Yapımı)</i>
+- 🛠️ Bozburun Boat Building <i>(Bozburun Ahşap Tekne Yapımı)</i>
 - 🏃🏻 Blue Cruise Tradition <i>(Mavi Yolculuk)</i>
 - 🧝 Legacy of Carians <i>(Karlar / 𐊼𐊥𐊼𐊠)</i>
 - 🏰 Heritage of the Beylik of Menteşe <i>(Menteşe Beyliği / <bdi style="direction: rtl;">منتثه بگی‌لکی</bdi>)</i><br>
-<u>Denizli - Regional Special:</u>
+<u><b>Denizli - Regional Special:</b></u>
 - 🛠️ Denizli Peshtemal Manufacturing <i>(Denizli Peştemal Üretimi)</i>
 - 🏰 Heritage of the Beylik of Lâdik <i>(Inançoğulları Beyliği / <bdi style="direction: rtl;">لادق بگی‌لکی</bdi>)</i>
 - 🧝 Legacy of Phrygians <i>(Frigler)</i>
 - ⛰️ Pamukkale Travertines <i>(Pamukkale Travertenleri)</i><br>
-<u>İstanbul - Regional Special:</u> 
+<u><b>İstanbul - Regional Special:</b></u> 
 - 🏘️ Yalı Houses <i>(Yalılar)</i>
 - 🏰 Heritage of the Constantinopolitan Empire <i>(Latin İmparatorluğu / Imperium Constantinopolitanum)</i><br>
-<u>İzmir - Regional Special:</u> 
+<u><b>İzmir - Regional Special:</b></u> 
 - 🎨 Tire Beledi Weaving <i>(Tire Beledi Dokuması)</i>
 - 💃 İzmir Zeybek Dance <i>(İzmir Zeybek)</i>
 - 🧝 Legacy of Lydians <i>(Lidyalılar / 𐤮𐤱𐤠𐤭𐤣𐤶𐤫𐤴)</i>
@@ -331,22 +331,22 @@ Hej! Here's a glimpse into my experiences in magnificent Türkiye, which I visit
 - 🗽 Republic Day of Türkiye <i>(Cumhuriyet Bayramı)</i>. Month: October 
 - 🗽 National Sovereignty and Children's Day <i>(Ulusal Egemenlik ve Çocuk Bayramı)</i>. Month: April
 - 🗽 Commemoration of Atatürk, Youth and Sports Day <i>(Atatürk'ü Anma, Gençlik ve Spor Bayramı)</i>. Month: May<br>
-<u>İstanbul - Regional Special:</u> 
+<u><b>İstanbul - Regional Special:</b></u> 
 - 🎪 İstanbul Tulip Festival <i>(İstanbul Lale Festivali)</i>. Month: April
 - 🎸 İstanbul Music Festival <i>(İstanbul Müzik Festivali)</i>. Month: June<br>
-<u>Antalya - Regional Special:</u> 
+<u><b>Antalya - Regional Special:</b></u> 
 - 🎪 International Antalya Yörük-Türkmen Festival <i>(Uluslararası Antalya Yörük Türkmen Festivali)</i>. Month: May to June
 - 🏃🏻 Feslikan Oil Wrestling Festival <i>(Feslikan Yağlı Güreşleri)</i>. Month: July<br>
-<u>Muğla - Regional Special:</u> 
+<u><b>Muğla - Regional Special:</b></u> 
 - 🏃🏻 Bodrum Camel Wrestling Festival <i>(Bodrum Deve Güreşleri)</i>. Month: January
 - 🏃🏻 Bodrum Cup Yacht Race <i>(The Bodrum Cup)</i>. Month: October
 - 🫕 Bodrum Bitter Herb Festival <i>(Bodrum Acı Ot Festivali)</i>. Month: March<br>
-<u>İzmir - Regional Special:</u> 
+<u><b>İzmir - Regional Special:</b></u> 
 - 🫕 Alaçatı Herb Festival <i>(Alaçatı Ot Festivali)</i>. Month: April
 - 🫕 Urla Artichoke Festival <i>(Uluslararası Urla Enginar Festivali)</i>. Month: April
 - 🎸 İzmir International Festival <i>(Uluslararası İzmir Festivali)</i>. Month: June to July
 - 🎪 Selçuk–Ephesus Culture and Art Festival <i>(Selçuk Efes Kültür ve Sanat Festivali)</i>. Month: September<br>
-<u>Denizli - Regional Special:</u> 
+<u><b>Denizli - Regional Special:</b></u> 
 - 🎪 Pamukkale Festival <i>(Pamukkale Şenlikleri)</i>. Month: June
 
 

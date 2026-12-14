@@ -135,7 +135,7 @@ Hej! Here's a glimpse into my experiences in enchanting Slovakia, which I visite
 - 🍶 Borovička <i>(Brand: "Spišská")</i>
 - 🛅🍲 Machanka Soup <i>(Rusínska Mačanka / Мачанка)</i>
 </br>
-<u>Bratislava - Regional Special:</u> 
+<u><b>Bratislava - Regional Special:</b></u> 
 - 🧀 Bratislavský Rožok <i>(Bratislavský Rožok)</i>
 
 
@@ -162,7 +162,7 @@ Hej! Here's a glimpse into my experiences in enchanting Slovakia, which I visite
    - 🛅🎙️ Prostopinije Chant <i>(Prostopinije / Простопѣніє)</i> 
    - 🛅👘 Garb: Krywulka <i>(Krywulka / Кривулька)</i> 
 - 🏰 Heritage of the Principality of Nitra <i>(Nitrianske Kniežatstvo)</i><br>
-<u>Banská Bystrica - Regional Special:</u> 
+<u><b>Banská Bystrica - Regional Special:</b></u> 
 - 🏘️ Klopačka Towers <i>(Klopačky)</i>
 - ⛰️ Tajchy Artificial Lakes <i>(Tajchy)</i>
 
@@ -172,15 +172,15 @@ Hej! Here's a glimpse into my experiences in enchanting Slovakia, which I visite
 - 🎪 Jánošík's Days <i>(Jánošíkove Dni)</i>. Month: July
 - 🗽 Day of the Establishment of the Slovak Republic <i>(Deň Vzniku Slovenskej Republiky)</i>. Month: January
 - 🛅🗽 Day of Rusyns in Slovakia <i>(Deň Rusínov na Slovensku / День Русинів)</i>. Month: June<br>
-<u>Banská Bystrica - Regional Special:</u> 
+<u><b>Banská Bystrica - Regional Special:</b></u> 
 - 🎪 Detva Folklore Festival <i>(Folklórne Slávnosti pod Poľanou)</i>. Month: July
 - 🎪 Salamander Days <i>(Salamandrové Dni)</i>. Month: September
 <br>
-<u>Bratislava - Regional Special:</u> 
+<u><b>Bratislava - Regional Special:</b></u> 
 - 🗽 Bratislava City Days <i>(Bratislavské Mestské Dni)</i>. Month: April
 - 🎪 Bratislava Coronation Celebration <i>(Bratislavské Korunovačné Slávnosti)</i>. Month: June to September
 <br>
-<u>Trnava - Regional Special:</u> 
+<u><b>Trnava - Regional Special:</b></u> 
 - 🎸 Trnava Musical Spring <i>(Trnavská Hudobná Jar)</i>. Month: March to April
 - 🫕 Skalica Trdlofest <i>(Trdlofest)</i>. Month: May
 

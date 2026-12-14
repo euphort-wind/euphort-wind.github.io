@@ -159,14 +159,14 @@ Hej! Here's a glimpse into my experiences in beautiful multifaceted Belgium, whi
 - 🍶 Belgian Lager Beer <i>(Brands: "Stella Artois", "Jupiler")</i>
 - 🍶 Belgian Witbier <i>(Brands: "Hoegaarden", "Blanche de Brabant")</i>
 </br>
-<u>Brussels-Capital - Regional Special:</u>
+<u><b>Brussels-Capital - Regional Special:</b></u>
 - 🥗 Moules Parquées <i>(Moules Parquées / Geparkeerde  Mosselen)</i>
 - 🥙 Mitraillette <i>(Mitrayète / Mitraillette)</i>
 - 🥘 Stewed Brussels Sprouts <i>(Choux de Bruxelles Mijotés / Gestoofde Spruitjes)</i>
 - 🍰 Pain à la Grecque <i>(Pain à la Grecque / Brood van de Gracht)</i>
 - 🍰 Belgian Pralines <i>(Pralines Belges / Belgische Pralines)</i>
 </br>
-<u>Flanders - Regional Special:</u> 
+<u><b>Flanders - Regional Special:</b></u> 
 - 5️⃣🍲 Waterzooi <i>(Waterzooi)</i>
 - 5️⃣🥘 Shrimp Croquettes <i>(Garnaalkroketten)</i>
 - 5️⃣🥘 Flemish Stew <i>(Stoofvlees)</i>
@@ -202,14 +202,14 @@ Hej! Here's a glimpse into my experiences in beautiful multifaceted Belgium, whi
 - 🧝 Legacy of Belgae <i>(Belges / Belgae)</i>
 - 🏰 Heritage of the Duchy of Brabant <i>(Duché de Brabant / Hertogdom Brabant)</i>
 - 🏰 Heritage of the United Belgian States <i>(États-Belgiques-Unis / Verenigde Belgische Staten)</i><br>
-<u>Brussels-Capital - Regional Special:</u>
+<u><b>Brussels-Capital - Regional Special:</b></u>
 - 🦉 Concept: Zwanze <i>(Zwanze / Zwans)</i>
 - 👑 System of Seven Lineages of Brussels <i>(Sept Lignages / Zeven Geslachten)</i>
 - 🏘️ Estaminets <i>(Estaminets / Estaminets)</i>
 - 🎨 Brussels Lace <i>(Dentelle de Bruxelles / Brussels Kant)</i>
 - 🎑 Meyboom Ritual <i>(Meyboom / Meiboom)</i>
 - 🎭 Royal Theatre Toone <i>(Théâtre Royal de Toone / Koninklijk Poppentheater Toone)</i><br>
-<u>Flanders - Regional Special:</u>
+<u><b>Flanders - Regional Special:</b></u>
 - 5️⃣ Culture of Flemings <i>(Vlamingen)</i>
   - 5️⃣🐦‍🔥 Flemish Folklore <i>(Vlaamse Folklore)</i>
   - 5️⃣🛠️ Flemish Diamond-Cutting <i>(Vlaamse Diamantbewerking)</i>
@@ -230,12 +230,12 @@ Hej! Here's a glimpse into my experiences in beautiful multifaceted Belgium, whi
 <b>🎊 Authentic holidays & celebrations:</b>
 - 🗽 King's Feast <i>(Fête du Roi / Koningsdag)</i>. Month: November
 - 🗽 National Day of Belgium <i>(Fête Nationale Belge / Nationale Feestdag van België)</i>. Month: July<br>
-<u>Brussels-Capital - Regional Special:</u> 
+<u><b>Brussels-Capital - Regional Special:</b></u> 
 - 🎪 Zinneke Parade <i>(Zinneke Parade / Zinneke Parade)</i>. Month: May or June
 - 🎪 Iris Festival <i>(Fête de l'Iris / Irisfeest)</i>. Month: May
 - 🎪 Flower Carpet  <i>(Tapis de Fleurs / Bloementapijt)</i>. Month: August 
 - 🎪 Ommegang of Brussels <i>(Ommegang de Bruxelles / Ommegang van Brussel)</i>. Month: July<br> 
-<u>Flanders - Regional Special:</u> 
+<u><b>Flanders - Regional Special:</b></u> 
 - 5️⃣🗽 Flemish Community Day <i>(Feestdag van de Vlaamse Gemeenschap)</i>. Month: July 
 - 5️⃣🎪 Carnival of Aalst <i>(Aalst Carnaval)</i>. Month: February or March
 - 5️⃣🎪 Kattenstoet <i>(Kattenstoet)</i>. Month: May
@@ -245,7 +245,7 @@ Hej! Here's a glimpse into my experiences in beautiful multifaceted Belgium, whi
 
 <b>💐 National flower: </b> 
 - <b>Red Poppy <i>(Coquelicot Rouge / Rode Klaproos)</i></b><br>
-<u>Brussels-Capital - Regional Special:</u> 
+<u><b>Brussels-Capital - Regional Special:</b></u> 
 - Yellow Iris <i>(Iris Jaune / Gele Lis)</i>
 
 

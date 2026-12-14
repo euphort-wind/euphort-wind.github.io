@@ -266,14 +266,14 @@ Hej! Here's a glimpse into my experiences in beautiful France, which I visited i
 - 🍶 Cognac <i>(Brands: "Courvoisier VS", "Hennessy XO", "Rémy Martin VSOP")</i> 
 - 🍶 Champagne Wine <i>(Brand: "Dom Pérignon Blanc", "Moët & Chandon Brut Impérial")</i> 
 </br>
-<u>Île-de-France - Regional Special:</u> 
+<u><b>Île-de-France - Regional Special:</b></u> 
 - 🥙 Jambon-Beurre Sandwich <i>(Jambon-Beurre)</i>
 - 🥘 Hachis Parmentier <i>(Hachis Parmentier)</i>
 - 🍰 Paris-Brest <i>(Paris-Brest)</i>
 - 🍰 Flan Pâtissier <i>(Flan Pâtissier)</i>
 - 🧀 Brie <i>(Brie)</i>
 </br>
-<u>Occitania - Regional Special:</u> 
+<u><b>Occitania - Regional Special:</b></u> 
 - 🥘 Farçous <i>(Farçous / Farsou)</i>
 - 🥘 Aligot <i>(Aligot / Aligòt)</i>
 - 🥘 Cassoulet <i>(Cassoulet / Cassolada)</i>
@@ -283,7 +283,7 @@ Hej! Here's a glimpse into my experiences in beautiful France, which I visited i
 - 🍰 Fénétra <i>(Fénétra / Fénétra)</i>
 - 🧀 Roquefort <i>(Roquefort / Ròcafòrt)</i>
 </br>
-<u>Provence-Alpes-Côte d'Azur - Regional Special:</u>
+<u><b>Provence-Alpes-Côte d'Azur - Regional Special:</b></u>
 - 🥗 Salade Niçoise <i>(Salade Niçoise / Salada Nissarda)</i>
 - 🥗 Tapenade <i>(Tapenade / Tapenada)</i>  
 - 🥙 Pan Bagnat <i>(Pan Bagnat / Pan Banhat)</i>
@@ -370,7 +370,7 @@ Hej! Here's a glimpse into my experiences in beautiful France, which I visited i
 - 🏰 Heritage of the Carolingian Empire <i>(Empire Carolingien / Universum Regnum)</i>
 - 🏰 Heritage of the Kingdom of France <i>(Royaume de France / Reaume de France)</i>
 - 🏰 Heritage of the French Empire <i>(Empire Français)</i><br>
-<u>Île-de-France - Regional Special:</u>
+<u><b>Île-de-France - Regional Special:</b></u>
 - 🦉 Concept: Flânerie <i>(Flânerie)</i>
 - ⛵ Bateaux Mouches <i>(Bateaux Mouches)</i>
 - 🏘️ Bouillons <i>(Bouillons)</i>
@@ -380,7 +380,7 @@ Hej! Here's a glimpse into my experiences in beautiful France, which I visited i
 - 💃 Apache Dance <i>(Valse Chaloupée)</i>
 - 🎙️ Bal-Musette Music <i>(Bal-Musette)</i> 
 <br>
-<u>Occitania - Regional Special:</u> 
+<u><b>Occitania - Regional Special:</b></u> 
 - 🐦‍🔥 Occitan Folklore <i>(Folklore Occitan / Folclòre Occitan)</i>
 - 🏺 Occitan Crosses <i>(Croix Occitanes / Croses Occitanas)</i>
 - 🃏 Manille Card Game <i>(Manille)</i> 
@@ -391,7 +391,7 @@ Hej! Here's a glimpse into my experiences in beautiful France, which I visited i
   - 🎭 Troubadours & Occitan Lyric Poetry <i>(Troubadours et Poésie Lyrique Occitane / Trobadors e Poesia Lirica Occitana)</i>
 - ⛰️ Causse Plateaus <i>(Causses / Causses)</i>
 </br>
-<u>Provence-Alpes-Côte d'Azur - Regional Special:</u>
+<u><b>Provence-Alpes-Côte d'Azur - Regional Special:</b></u>
 - 🏺 Santons of Provence <i>(Santons / Santons)</i>
 - ⛩️ Blue Chairs of Nice <i>(Chaise Bleue / Cadiera Bleua)</i>
 - ⛵ Pointu Boats <i>(Pointus / Barquetas)</i>
@@ -409,13 +409,13 @@ Hej! Here's a glimpse into my experiences in beautiful France, which I visited i
 <b>🎊 Authentic holidays & celebrations:</b>
 - 🗽 Bastille Day <i>(Fête Nationale Française)</i>. Month: July
 - 🎸 Fête de la Musique <i>(Fête de la Musique)</i>. Month: June<br>
-<u>Île-de-France - Regional Special:</u> 
+<u><b>Île-de-France - Regional Special:</b></u> 
 - 🎪 Paris Carnival <i>(Carnaval de Paris)</i>. Month: February or March
 - 🎪 Nuit Blanche Festival <i>(Nuit Blanche)</i>. Month: November
 - 🫕 Montmartre Grape Harvest Festival <i>(Fête des Vendanges de Montmartre)</i>. Month: October<br>
-<u>Occitania - Regional Special:</u> 
+<u><b>Occitania - Regional Special:</b></u> 
 - 🎪 Estivada <i>(L'Estivada / L'Estivada)</i>. Month: July<br>
-<u>Provence-Alpes-Côte d'Azur - Regional Special:</u> 
+<u><b>Provence-Alpes-Côte d'Azur - Regional Special:</b></u> 
 - 🎪 Nice Carnival <i>(Carnaval de Nice / Carnaval de Nissa)</i>. Month: February
 - 🫕 Fête du Citron <i>(Fête du Citron / Festival de Limòn)</i>. Month: February
 - 🎪 Fête des Cougourdons <i>(Fête des Cougourdons / Festin dei Cougourdouns)</i>. Month: March
@@ -423,9 +423,9 @@ Hej! Here's a glimpse into my experiences in beautiful France, which I visited i
 
 <b>💐 National flower: </b> 
 - <b>Yellow Iris <i>(Iris des Marais)</i></b><br>
-<u>Occitania - Regional Special:</u> 
+<u><b>Occitania - Regional Special:</b></u> 
 - Toulouse Violet <i>(Violette de Toulouse / Violeta de Tolosa)</i><br>
-<u>Provence-Alpes-Côte d'Azur - Regional Special:</u> 
+<u><b>Provence-Alpes-Côte d'Azur - Regional Special:</b></u> 
 - Common Lavender <i>(Lavande Officinale / Lavanda)</i>
 
 <b>🦉 Local wisdom:</b> "Little by little, the bird makes its nest." / <i>"Petit à petit, l'oiseau fait son nid."</i> — French proverb

@@ -117,10 +117,10 @@ Hej! Here's a glimpse into my experiences in magnificent Latvia, which I visited
 - 🫓 Latvian Black Bread <i>(Rupjmaize)</i>
 - 🍶 Latvian Balsam <i>(Brand: "Rīgas Melnais Balzams")</i>
 </br>
-<u>Riga - Regional Special:</u> 
+<u><b>Riga - Regional Special:</b></u> 
 - 🥓 Riga Smoked Sprats <i>(Rīgas Šprotes)</i>
 </br>
-<u>Kurzeme - Regional Special:</u>
+<u><b>Kurzeme - Regional Special:</b></u>
 - 1️⃣🥙 Sklandrausis <i>(Sklandrausis / Sūrkak)</i>
 
 <b>🎬 Local movies:</b>
@@ -149,7 +149,7 @@ Hej! Here's a glimpse into my experiences in magnificent Latvia, which I visited
 - 👲 Legacy of Selonians <i>(Sēļi)</i>
 - 👲 Legacy of Ancient Latgalians <i>(Latgaļi)</i>
 - 🏰 Heritage of the Livonian Confederation <i>(Livonijas Konfederācija / Terra Mariana)</i><br>
-<u>Kurzeme - Regional Special:</u> 
+<u><b>Kurzeme - Regional Special:</b></u> 
 - 1️⃣ Culture of Livonians <i>(Lībieši / Līvlizt)</i> 
 - 👲 Legacy of Ancient Livonians <i>(Senie Lībieši / Muinizt Līvlizt)</i>
 
@@ -160,7 +160,7 @@ Hej! Here's a glimpse into my experiences in magnificent Latvia, which I visited
 - 🎪 Meteņi <i>(Meteņdiena)</i>. Month: February or March
 - 🗽 Independence Day of Latvia <i>(Latvijas Republikas Proklamēšanas Diena)</i>. Month: November
 - 💃 Latvian Song and Dance Festival <i>(Vispārējie Latviešu Dziesmu un Deju Svētki)</i>. Month: June to July<br>
-<u>Kurzeme - Regional Special:</u> 
+<u><b>Kurzeme - Regional Special:</b></u> 
 - 1️⃣🗽 Livonian Heritage Day <i>(Lībiešu Mantojuma Diena / Līvõd Pierāndõks Pǟva)</i>. Month: March 
 
 

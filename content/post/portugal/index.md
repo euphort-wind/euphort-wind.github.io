@@ -138,7 +138,7 @@ Hej! Here's a glimpse into my experiences in colorful Portugal, which I visited 
 - 🍶 Port Wine <i>(Brand: "Ferreira")</i>
 - 🍶 Green Wine <i>(Brand: "Muralhas Vinho Verde")</i>
 </br>
-<u>Lisbon - Regional Special:</u>
+<u><b>Lisbon - Regional Special:</b></u>
 - 🥙 Prego Sandwich <i>(Prego)</i>
 - 🍰 De Belém Pastry <i>(Pastel de Belém)</i>
 
@@ -158,21 +158,21 @@ Hej! Here's a glimpse into my experiences in colorful Portugal, which I visited 
 - 🏛️ Manueline Architecture <i>(Estilo Manuelino)</i> 
 - 🏛️ Pombaline Architecture <i>(Estilo Pombalino)</i> 
 - 🎨 Azulejo Tilework <i>(Azulejo)</i>
-- 🎨 Portuguese Pavement <i>(Calçada Portuguesa)</i>
+- 🛠️ Portuguese Pavement <i>(Calçada Portuguesa)</i>
 - 🏓 Jogo da Laranjinha Game <i>(Jogo da Laranjinha)</i>
 - 🎙️ Fado Music <i>(Fado)</i>
 - 🎙️ Cante Alentejano Music <i>(Cante Alentejano)</i> 
 - 🪕 Musical Instrument: Portuguese Guitar <i>(Guitarra Portuguesa)</i>
 - 👘 Garb: Portuguese Traje <i>(Traje Típico Português)</i>
 - 🏰 Heritage of the Kingdom of Portugal <i>(Reino de Portugal)</i><br>
-<u>Lisbon - Regional Special:</u> 
+<u><b>Lisbon - Regional Special:</b></u> 
 - 🚗 Lisbon Historic Trams <i>(Brands: "Remodelados", "Ligeiros")</i>
 - 🚗 Lisbon Historic Funiculars <i>(Elevadores de Lisboa)</i>
 
 <b>🎊 Authentic holidays & celebrations:</b>
 - Portugal National Day <i>(Dia de Portugal, de Camões e das Comunidades Portuguesas)</i>. Month: June
 - Freedom Day of Portugal <i>(Dia da Liberdade)</i>. Month: April<br>
-<u>Lisbon - Regional Special:</u> 
+<u><b>Lisbon - Regional Special:</b></u> 
 - Saint Anthony Festival in Lisbon <i>(Festa de Santo António em Lisboa)</i>. Month: May to June
 
 

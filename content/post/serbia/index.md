@@ -139,7 +139,7 @@ Hej! Here's a glimpse into my experiences in fascinating Serbia, which I visited
 - 🫓 Proja <i>(Проја)</i>
 - 🍶 Serbian Rakija <i>(Brand: "Stara Sokolova Vilijamovka")</i>
 </br>
-<u>Vojvodina - Regional Special:</u> 
+<u><b>Vojvodina - Regional Special:</b></u> 
 - 🥓 Kulen <i>(Кулен)</i>
 - 🥘 Rinflajš <i>(Ринфлајш)</i>
 - 🍶 Bermet Wine <i>(Brand: "Vinarija Mrđanin")</i>
@@ -175,7 +175,7 @@ Hej! Here's a glimpse into my experiences in fascinating Serbia, which I visited
 - 🏰 Heritage of the Serbian Despotate <i>(Српска Деспотовина)</i>
 - 🏰 Heritage of the Principality of Serbia <i>(Књажество Србија)</i>
 - 🏰 Heritage of Yugoslavia <i>(Југославија / Jugoslavija)</i><br>
-<u>Vojvodina - Regional Special:</u> 
+<u><b>Vojvodina - Regional Special:</b></u> 
 - 👲 Culture of Bunjevci <i>(Буњевци / Bunjevci)</i>
 - ⛰️ Deliblato Sands <i>(Делиблатска Пешчара)</i>
 

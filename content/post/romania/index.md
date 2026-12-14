@@ -190,12 +190,12 @@ Hej! Here's a glimpse into my experiences in fabulous Romania, which I visited i
 - 🍶 Țuică <i>(Brand: "Vlad Țepeș")</i>
 - #️⃣🥘 Shak te Mas <i>(Varză cu Carne Țigănească / Šah taj Maš)</i>
 </br>
-<u>Covasna - Regional Special:</u> 
+<u><b>Covasna - Regional Special:</b></u> 
 - *️⃣🥘 Erdélyi Rakott Káposzta <i>(Varză Ardelenească / Erdélyi Rakott Káposzta)</i>
 - *️⃣🍰 Székely Kürtőskalács <i>(Cozonac Secuiesc / Székely Kürtőskalács)</i>
 - *️⃣🫓 Pâine Secuiască <i>(Pâine Secuiască / Székely Kenyér)</i>
 </br>
-<u>Brașov - Regional Special:</u> 
+<u><b>Brașov - Regional Special:</b></u> 
 - 🥘 Brașovence <i>(Clătite Brașovene / Brașovence)</i>
 - ⏏️🍰 Transylvanian Saxon Hanklich <i>(Hencleș Săsesc / Hanklich)</i>
 
@@ -252,7 +252,7 @@ Hej! Here's a glimpse into my experiences in fabulous Romania, which I visited i
 - 🏰 Heritage of the Principality of Moldavia <i>(Țara Moldovei / Цара Мѡлдѡвєй)</i>
 - 🏰 Heritage of the United Principalities <i>(Principatele Unite Române)</i>
 - 🏰 Heritage of the Kingdom of Romania <i>(Regatul României)</i><br>
-<u>Covasna - Regional Special:</u> 
+<u><b>Covasna - Regional Special:</b></u> 
 - *️⃣ Culture of Székelys <i>(Secui / Székelyek)</i>
   - *️⃣👑 System of Székely Clans <i>(Clanurile Secuiești / Székely Nemzetségek)</i>
   - *️⃣👑 Title of Primor <i>(Primor Secuiesc / Lófő)</i>
@@ -264,7 +264,7 @@ Hej! Here's a glimpse into my experiences in fabulous Romania, which I visited i
   - *️⃣🪕 Musical Instrument: Ütőgardon <i>(Gordună / Ütőgardon)</i>
   - *️⃣👘 Garb: Székely Hat <i>(Pălărie Secuiască / Székely Kalap)</i>
 - ⛰️ Covasna Mofettes <i>(Mofetele din Covasna / Kovásznai Mofetták)</i><br>
-<u>Brașov - Regional Special:</u> 
+<u><b>Brașov - Regional Special:</b></u> 
 - ⏏️ Culture of Transylvanian Saxons <i>(Sași Transilvăneni / Siweberjer Såksen)</i>
   - ⏏️🏘️ Transylvanian Saxon Fortified Churches <i>(Biserici Fortificate din Transilvania / Siebenbürger Kirchenburgen)</i>
   - ⏏️💃 Königinnentanz Dance <i>(Dansul Reginelor / Königinnentanz)</i>
@@ -277,19 +277,19 @@ Hej! Here's a glimpse into my experiences in fabulous Romania, which I visited i
 - 🗽 National Day of Romania <i>(Ziua Națională a României)</i>. Month: December
 - 🗽 Day of the Unification of the Romanian Principalities <i>(Ziua Unirii Principatelor Române)</i>. Month: January
 - #️⃣🗽 International Romani Day <i>(Ziua Internațională a Romilor / Maśkarthemutno Rromenqo Dives)</i>. Month: April<br>
-<u>Covasna - Regional Special:</u> 
+<u><b>Covasna - Regional Special:</b></u> 
 - *️⃣🗽 Szeklerland Days <i>(Zilele Ținutului Secuiesc / Székelyföld Napok)</i>. Month: May
 - *️⃣🗽 Székely Freedom Day <i>(Ziua Libertății Secuilor / Székely Szabadság Napja)</i>. Month: March
 - *️⃣🫕 Szekler Sausage Parade <i>(Parada Cârnaților Secuiești / Székely Kolbászparádé)</i>. Month: November<br>
-<u>Brașov - Regional Special:</u> 
+<u><b>Brașov - Regional Special:</b></u> 
 - 🎪 Junii Brașoveni <i>(Junii Brașoveni)</i>. Month: April or May
 - 🫕 Prejmer Pancake Festival <i>(Festivalul Clătitelor)</i>. Month: February to March
 - ⏏️🎪 Kronenfest <i>(Sărbătoarea Cununii / Siebenbürger Kronenfest)</i>. Month: June
 - ⏏️🗽 Haferland Week <i>(Săptămâna Haferland / Kulturwoche Haferland)</i>. Month: August<br>
-<u>Mureș - Regional Special:</u>
+<u><b>Mureș - Regional Special:</b></u>
 - 🎪 Mureș Valley Festival <i>(Festivalul Văii Mureșului)</i>. Month: July
 - 🎪 Sighișoara Medieval Festival <i>(Festivalul Sighișoara Medievală)</i>. Month: July<br>
-<u>Bucharest - Regional Special:</u>
+<u><b>Bucharest - Regional Special:</b></u>
 - 🗽 Bucharest City Days <i>(Zilele Bucureștiului)</i>. Month: September
 
 

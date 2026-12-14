@@ -142,7 +142,7 @@ Hej! Here's a glimpse into my experiences in elegant Austria, which I visited in
 - 🍶 Austrian Schnapps <i>(Brand: "Prinz Hafele Williams Brand")</i>
 - 🍶 Austrian White Wine <i>(Brand: "Leth Grüner Veltliner")</i>
 <br>
-<u>Vienna - Regional Special:</u> 
+<u><b>Vienna - Regional Special:</b></u> 
 - 🥙 Trześniewski Sandwich <i>(Trześniewski Brötchen)</i>
 - 🍲 Wiener Rindsuppe <i>(Rindsuppe)</i>
 - 🥘 Wiener Schnitzel <i>(Wiener Schnitzel)</i>
@@ -165,7 +165,7 @@ Hej! Here's a glimpse into my experiences in elegant Austria, which I visited in
 - 🍶 Melange Coffee Drink <i>(Wiener Melange)</i>
 - 🍶 Einspänner Coffee Drink <i>(Einspänner)</i>
 <br>
-<u>Lower Austria - Regional Special:</u> 
+<u><b>Lower Austria - Regional Special:</b></u> 
 - 🍰 Mohnnudeln <i>(Mohnnudeln)</i>
 - 🍰 Mohnzelten <i>(Mohnzelten)</i>
 
@@ -203,7 +203,7 @@ Hej! Here's a glimpse into my experiences in elegant Austria, which I visited in
 - 🏰 Heritage of the Austrian Empire <i>(Kaisertum Österreich)</i>
 - 🏰 Heritage of the Austro-Hungarian Empire <i>(Österreichisch-Ungarische Monarchie / Osztrák–Magyar Monarchia)</i>
 <br>
-<u>Vienna - Regional Special:</u> 
+<u><b>Vienna - Regional Special:</b></u> 
 - 🦉 Concept: Wiener Schmäh <i>(Wiener Schmäh)</i>
 - 🏘️ Würstelstands <i>(Würstelstände)</i>
 - 🏛️ Vienna Secession Architecture <i>(Architektur der Wiener Secession)</i>
@@ -215,7 +215,7 @@ Hej! Here's a glimpse into my experiences in elegant Austria, which I visited in
 - 🎙️ Wienerlied Songs <i>(Wienerlied)</i>
 - 🎙️ Schrammel Music <i>(Schrammelmusik)</i>
 - 🪕 Musical Instrument: Vienna Horn <i>(Wiener Horn)</i><br>
-<u>Lower Austria - Regional Special:</u> 
+<u><b>Lower Austria - Regional Special:</b></u> 
 - 🎑 Fasslrutschen Ritual <i>(Fasslrutschen)</i> 
 
 
@@ -223,12 +223,12 @@ Hej! Here's a glimpse into my experiences in elegant Austria, which I visited in
 - 🗽 National Day of Austria <i>(Nationalfeiertag)</i>. Month: October
 - 🎪 Ausseer Fasching <i>(Ausseer Fasching)</i>. Month: February or March
 <br>
-<u>Vienna - Regional Special:</u> 
+<u><b>Vienna - Regional Special:</b></u> 
 - 💃 Vienna Opera Ball <i>(Wiener Opernball)</i>. Month: February or March
 - 🎸 Vienna Festival Weeks <i>(Wiener Festwochen)</i>. Month: May to June
 - 🏃🏻 Vienna Wine Hiking Day <i>(Wiener Weinwandertag)</i>. Month: September 
 <br>
-<u>Lower Austria - Regional Special:</u>
+<u><b>Lower Austria - Regional Special:</b></u>
 - 🎸 Baden in White Festival <i>(Baden in Weiß)</i>. Month: June or July
 - 🫕 Alles Marille Festival <i>(Alles Marille!)</i>. Month: July
 

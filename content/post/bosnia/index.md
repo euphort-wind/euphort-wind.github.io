@@ -152,12 +152,12 @@ Hej! Here's a glimpse into my experiences in resilient Bosnia and vibrant Herzeg
 - 🧀 Bosnian Smoked Cheese <i>(Suhi Dimljeni Sir)</i>
 - 🫓 Somun <i>(Somun)</i>
 - 🍶 Bosnian Coffee <i>(Bosanska Kafa)</i><br>
-<u>Sarajevo - Regional Special:</u> 
+<u><b>Sarajevo - Regional Special:</b></u> 
 - 🥘 Sarajevo Sahan <i>(Sarajevski Sahan)</i><br>
-<u>Herzegovina-Neretva - Regional Special:</u> 
+<u><b>Herzegovina-Neretva - Regional Special:</b></u> 
 - 🥘 Buredžići <i>(Buredžići)</i>
 - 🍰 Smokvara <i>(Smokvara)</i><br>
-<u>Republic of Srpska - Regional Special:</u> 
+<u><b>Republic of Srpska - Regional Special:</b></u> 
 - 🥘 Banjalučki Ćevapi <i>(Banjalučki Ćevapi / Бањалучки Ћевапи)</i>
 
 
@@ -188,16 +188,16 @@ Hej! Here's a glimpse into my experiences in resilient Bosnia and vibrant Herzeg
     - 🎨 Bosnian Manuscript Illumination <i>(Iluminacija Bosanskih Rukopisa)</i>
 - 🏰 Heritage of the Bosnian Kingdom <i>(Kraljevina Bosna / Краљевина Босна)</i>
 - ⛰️ Karst Poljes <i>(Kraška Polja)</i><br>
-<u>Sarajevo - Regional Special:</u> 
+<u><b>Sarajevo - Regional Special:</b></u> 
 - 🏺 Engraved Sarajevo Shell Casings <i>(Gravirane Sarajevske Čahure)</i>
 - ⛩️ Sarajevo Roses <i>(Sarajevske Ruže)</i>
 - 🛠️ Sarajevo Coppersmithing <i>(Sarajevsko Kazandžijstvo)</i><br>
-<u>Herzegovina-Neretva - Regional Special:</u>
+<u><b>Herzegovina-Neretva - Regional Special:</b></u>
 - 🏃🏻 Stari Most Diving Tradition <i>(Skokovi sa Starog Mosta)</i>
 - 🏰 Heritage of the Duchy of Saint Sava <i>(Vojvodstvo Svetog Save)</i><br>
-<u>West Herzegovina - Regional Special:</u> 
+<u><b>West Herzegovina - Regional Special:</b></u> 
 - 🎙️ Ganga Singing <i>(Ganga)</i><br>
-<u>Republic of Srpska - Regional Special:</u> 
+<u><b>Republic of Srpska - Regional Special:</b></u> 
 - ⛵ Dajak Boats <i>(Dajak Čamci / Дајак Чамци)</i>
 - 🎨 Zmijanje Embroidery <i>(Zmijanjski Vez / Змијањски Вез)</i>
 - 🎨 Banja Luka Lace <i>(Banjalučka Kera / Бањалучка Кера)</i>
@@ -208,26 +208,26 @@ Hej! Here's a glimpse into my experiences in resilient Bosnia and vibrant Herzeg
 - 🗽 Statehood Day of Bosnia and Herzegovina <i>(Dan Državnosti)</i>. Month: November
 - 🗽 Independence Day of Bosnia and Herzegovina <i>(Dan Nezavisnosti)</i>. Month: March
 - 🫕 Čimburijada <i>(Čimburijada)</i>. Month: March<br>
-<u>Sarajevo - Regional Special:</u> 
+<u><b>Sarajevo - Regional Special:</b></u> 
 - 🗽 Sarajevo City Day <i>(Dan Grada Sarajeva)</i>. Month: April
 - 🎪 Baščaršija Nights <i>(Baščaršijske Noći)</i>. Month: July
 <br>
-<u>Herzegovina-Neretva - Regional Special:</u>
+<u><b>Herzegovina-Neretva - Regional Special:</b></u>
 - 🎸 Mostar Spring Festival <i>(Mostarsko Proljeće)</i>. Month: April to May
 - 🎸 Mostar Summer Festival <i>(Mostarsko Ljeto)</i>. Month: July
 - 🏃🏻 Stari Most Diving Competition <i>(Skokovi sa Starog Mosta)</i>. Month: July
 <br>
-<u>West Herzegovina - Regional Special:</u> 
+<u><b>West Herzegovina - Regional Special:</b></u> 
 - 🎪 Ljubuški Carnival <i>(Ljubuški Karneval)</i>. Month: February or March
 <br>
-<u>Republic of Srpska - Regional Special:</u> 
+<u><b>Republic of Srpska - Regional Special:</b></u> 
 - 🗽 Republika Srpska Day <i>(Dan Republike Srpske / Дан Републике Српске)</i>. Month: January
 - 💃 Kozara Ethno Festival <i>(Kozara Etno / Козара Етно)</i>. Month: July
 - 🏃🏻 Nevesinje Traditional Olympics <i>(Nevesinjska Olimpijada / Невесињска Олимпијада)</i>. Month: August
 
 <b>💐 National flower:</b> 
 - <b>Bosnian Lily <i>(Bosanski Ljiljan)</i></b><br>
-<u>Republic of Srpska - Regional Special:</u>
+<u><b>Republic of Srpska - Regional Special:</b></u>
 - Natalie’s Ramonda <i>(Natalijina Ramonda / Наталијина Рамонда)</i>
 
 <b>🦉 Local wisdom:</b> "He who does not have time to listen will have a lot of time to regret." / <i>"Ko nema vremena za slušanje, imaće puno vremena za kajanje."</i> — Bosnian proverb
