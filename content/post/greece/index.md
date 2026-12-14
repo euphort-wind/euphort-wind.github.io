@@ -286,7 +286,7 @@ Hej! Here's a glimpse into my experiences in graceful Greece, which I visited in
 - 👲 Legacy of Ezeritai <i>(Ἐζερῖται)</i>
 - 👲 Legacy of Belegezites <i>(Βελεγεζίται)</i>
 - 👲 Legacy of Drugubites <i>(Δραγοβῖται)</i>
-- 🏰 Heritage of the Kingdom of Macedonia <i>(Βασίλειο της Μακεδονίας))</i>
+- 🏰 Heritage of the Kingdom of Macedonia <i>(Βασίλειο της Μακεδονίας)</i>
 - 🏰 Heritage of the Byzantine Empire <i>(Βυζαντινή Αυτοκρατορία / Imperium Romanum Orientale)</i>
   - 🦉 Concept: Taxis <i>(Τάξις)</i>
   - ⛵ Dromon Boats <i>(Δρόμωνας)</i>
