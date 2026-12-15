@@ -75,8 +75,8 @@ Hej! Here's a glimpse into my experiences in magical Italy, which I visited in 2
     - Colle Oppio Park <i>(Parco di Colle Oppio)</i>
     - Capitoline Square <i>(Piazza del Campidoglio)</i>
     - Baths of Diocletian <i>(Terme di Diocleziano)</i>
-    - Castle of the Holy Angel <i>(Castel Sant'Angelo)</i>
     - Spanish Steps <i>(Scalinata di Trinità dei Monti)</i>
+    - Castle of the Holy Angel <i>(Castel Sant'Angelo)</i>
     - Argentina Tower Square <i>(Largo di Torre Argentina)</i>
     - Basilica of Saint Mary Major <i>(Basilica di Santa Maria Maggiore)</i>
 2. Pisa
@@ -146,7 +146,7 @@ Hej! Here's a glimpse into my experiences in magical Italy, which I visited in 2
     - Archimede Square <i>(Piazza Archimede)</i>
     - Fountain of Arethusa <i>(Fonte Aretusa)</i>
     - Neapolis Archaeological Park <i>(Parco Archeologico della Neapolis)</i>
-    - Church and Catacombs of Saint John <i>(Chiesa e Catacombe di San Giovanni)</i>
+    - Catacombs of Saint John <i>(Catacombe di San Giovanni)</i>
     - Cathedral of Syracuse <i>(Cattedrale Metropolitana della Natività di Maria Santissima)</i>
 8. Taormina
     - Isola Bella <i>(Isola Bella)</i>
@@ -160,8 +160,8 @@ Hej! Here's a glimpse into my experiences in magical Italy, which I visited in 2
 9. Castelmola
     - Historic Turrisi Bar <i>(Bar Turrisi)</i>
     - Di Mola Castle <i>(Castello di Mola)</i>
-    - Saint Antoninus Square <i>(Piazza Sant'Antonino)</i>
     - Church of Saint Blaise <i>(Chiesa di San Biagio)</i>
+    - Saint Antoninus Square <i>(Piazza Sant'Antonino)</i>
     - Church of Saint George <i>(Chiesa di San Giorgio)</i>
     - Church of Saint Nicholas of Bari <i>(Duomo di San Nicola di Bari)</i>
 10. Salerno
@@ -170,8 +170,8 @@ Hej! Here's a glimpse into my experiences in magical Italy, which I visited in 2
     - Minerva's Garden <i>(Giardino della Minerva)</i>
     - Trieste Seafront Promenade <i>(Lungomare Trieste)</i>
     - Medieval Aqueduct <i>(L'acquedotto Medievale di Salerno)</i>
+    - Church of San Pietro a Corte <i>(Chiesa San Pietro a Corte)</i>
     - Giuseppe Verdi Theatre <i>(Teatro Municipale Giuseppe Verdi)</i>
-    - Church of San Pietro a Corte <i>(Complesso Archeologico di San Pietro a Corte)</i>
     - Provincial Archaeological Museum of Salerno <i>(Museo Archeologico Provinciale di Salerno)</i>
 11. Pompeii
     - Lupanar <i>(Lupanare)</i>
@@ -246,7 +246,7 @@ Hej! Here's a glimpse into my experiences in magical Italy, which I visited in 2
 - 🌐 Anyma (DJ). Genre: progressive house
 - 🌐 Merk & Kremont (DJ duo). Genre: house
 - 🌐 Daddy's Groove (DJ band). Genre: house
-- 🌐 Ludovico Einaudi (composer). Genre: neoclassical
+- 🌐 Ludovico Einaudi (composer). Genre: classic
 - 🌐 Gigi D'Agostino (DJ). Genre: lento violento
 - 🌐 Savage (singer). Genre: italo disco
 
@@ -328,7 +328,7 @@ Hej! Here's a glimpse into my experiences in magical Italy, which I visited in 2
 <br>
 <u><b>Tuscany - Regional Special:</b></u>
 - 🥓 Finocchiona <i>(Finocchiona)</i>
-- 🥙 Lampredotto Sandwich <i>(Panino con Lampredotto)</i>
+- 🥙 Lampredotto <i>(Panino con Lampredotto)</i>
 - 🥗 Panzanella <i>(Panzanella)</i>
 - 🍲 Ribollita <i>(Ribollita)</i>
 - 🍲 Pappa al Pomodoro <i>(Pappa al Pomodoro)</i>
@@ -392,8 +392,8 @@ Hej! Here's a glimpse into my experiences in magical Italy, which I visited in 2
 - 🥲 Youth <i>(Youth)</i>. Year: 2015. Genre: drama
 - 🥲 The Great Beauty <i>(La Grande Bellezza)</i>. Year: 2013. Genre: drama
 - 🥲 The First Day of My Life <i>(Il Primo Giorno della Mia Vita)</i>. Year: 2023. Genre: drama
-- 🥲 Baaria <i>(Baarìa)</i>. Year: 2009. Genre: drama
 - 🥲 The Hand of God <i>(È Stata la Mano di Dio)</i>. Year: 2021. Genre: drama
+- 🥲 Baaria <i>(Baarìa)</i>. Year: 2009. Genre: drama
 
 
 
