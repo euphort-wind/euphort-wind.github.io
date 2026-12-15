@@ -192,11 +192,11 @@ Hej! Here's a glimpse into my experiences in beautiful multifaceted Belgium, whi
 - 🏘️ Belgian Friteries <i>(Friteries / Frietkoten)</i>
 - 🏘️ Belfries of Belgium <i>(Beffrois de Belgique / Belforten in België)</i>
 - 🏛️ Art Nouveau Architecture <i>(Architecture Art Nouveau / Art Nouveau-Architectuur)</i>
-- 🛠️ Val Saint Lambert Glassware <i>(Cristalleries du Val-Saint-Lambert / Val-Saint-Lambert)</i>
+- 🛠️ Val Saint Lambert Glass Production <i>(Cristalleries du Val-Saint-Lambert / Val-Saint-Lambert)</i>
 - 🎨 Belgian Comics <i>(Bandes Dessinées Belges / Belgische Stripverhalen)</i>
 - 🏃🏻 Classic Cycle Racing Tradition <i>(Classique Cycliste / Wielerklassieker)</i>
 - 🏓 Crossage Game <i>(Crossage / Chole)</i>
-- 🃏 Colour Whist <i>(Whist Belge / Kleurenwiezen)</i>
+- 🃏 Colour Whist Card Game <i>(Whist Belge / Kleurenwiezen)</i>
 - 💃 Cramignon Dance <i>(Cråmignon / Cramignon)</i>
 - 🪕 Musical Instrument: Saxophone <i>(Saxophone / Saxofoon)</i>
 - 🧝 Legacy of Belgae <i>(Belges / Belgae)</i>
@@ -233,7 +233,7 @@ Hej! Here's a glimpse into my experiences in beautiful multifaceted Belgium, whi
 <u><b>Brussels-Capital - Regional Special:</b></u> 
 - 🎪 Zinneke Parade <i>(Zinneke Parade / Zinneke Parade)</i>. Month: May or June
 - 🎪 Iris Festival <i>(Fête de l'Iris / Irisfeest)</i>. Month: May
-- 🎪 Flower Carpet  <i>(Tapis de Fleurs / Bloementapijt)</i>. Month: August 
+- 🎪 Flower Carpet <i>(Tapis de Fleurs / Bloementapijt)</i>. Month: August 
 - 🎪 Ommegang of Brussels <i>(Ommegang de Bruxelles / Ommegang van Brussel)</i>. Month: July<br> 
 <u><b>Flanders - Regional Special:</b></u> 
 - 5️⃣🗽 Flemish Community Day <i>(Feestdag van de Vlaamse Gemeenschap)</i>. Month: July 

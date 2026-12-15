@@ -102,6 +102,7 @@ Hej! Here's a glimpse into my experiences in dreamlike San Marino, which I visit
 <b>🎊 Authentic holidays & celebrations:</b>
 - Feast of Saint Marinus and the Republic <i>(La festa di San Marino e della fondazione della Repubblica)</i>. Month: September
 - Arengo Anniversary <i>(Anniversario dell'Arengo del 1906)</i>. Month: March 
+<!--Fogheraccia -->
 
 
 

@@ -200,7 +200,7 @@ Hej! Here's a glimpse into my experiences in legendary Czech Republic, which I v
 <u><b>Prague-Capital - Regional Special:</b></u> 
 - 🎭 Black Light Theatre <i>(Černé Divadlo)</i></br>
 <u><b>Central Bohemia - Regional Special:</b></u> 
-- 🛠️ Bohemian Glassware Production <i>(Výroba Českého Skla)</i></br>
+- 🛠️ Bohemian Glass Production <i>(Výroba Českého Skla)</i></br>
 <u><b>South Moravia - Regional Special:</b></u> 
 - 8️⃣ Culture of Moravians <i>(Moravané / Moraváci)</i>
   - 8️⃣🐦‍🔥 Legend of the Brno Dragon <i>(Legenda o Brněnském Drakovi)</i>

@@ -219,7 +219,7 @@ Hej! Here's a glimpse into my experiences in fabulous Romania, which I visited i
 - 🏛️ Brâncovenesc Architecture <i>(Stilul Brâncovenesc)</i> 
 - 🏛️ Neo-Romanian Architecture <i>(Stilul Neoromânesc)</i>
 - 🛠️ Horezu Pottery <i>(Ceramică de Horezu)</i>
-- 🛠️ Scoarțe Rug Craftsmanship <i>(Meșteșugul Țeserii Scoarțelor)</i>
+- 🛠️ Scoarțe Rug Crafting <i>(Meșteșugul Țeserii Scoarțelor)</i>
 - 🛠️ Moți Cooperage Craft <i>(Meșteșugul Dogăritului la Moți)</i>
 - 🎨 Bucovina Wax-Resist Egg Painting <i>(Încondeierea Ouălor)</i>
 - 🏃🏻 Trântă Wrestling Tradition <i>(Trântă)</i>

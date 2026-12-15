@@ -309,7 +309,7 @@ Hej! Here's a glimpse into my experiences in graceful Greece, which I visited in
 - 🏛️ Cycladic Architecture <i>(Κυκλαδική Αρχιτεκτονική)</i>
 - 🛠️ Ikaros Pottery <i>(Κεραμικά Ίκαρος)</i>
 - 🛠️ Chochlakia Pebble-Mosaic Paving <i>(Χοχλάκια)</i>
-- 🛠️ Tinian Marble Craftsmanship <i>(Τηνιακή Μαρμαροτεχνία)</i>
+- 🛠️ Tinian Marble Crafting <i>(Τηνιακή Μαρμαροτεχνία)</i>
 - 🏃🏻 Kalymnos Sponge Diving Tradition <i>(Σπογγαλιεία στην Κάλυμνο)</i>
 - 💃 Roditiki Sousta Dance <i>(Ροδίτικη Σούστα)</i>
 - 🎙️ Nisiotika Songs <i>(Νησιώτικα)</i>

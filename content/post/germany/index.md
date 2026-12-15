@@ -380,7 +380,7 @@ Hej! Here's a glimpse into my experiences in prosperous Germany, which I visited
 - 3️⃣ Culture of Bavarians <i>(Bayern / Boarn)</i>
   - 3️⃣🐦‍🔥 Bavarian Folklore <i>(Bayerische Folklore / Bairische Volkskultur)</i>
   - 3️⃣🏘️ Bavarian Beer Gardens <i>(Biergarten / Bierkeller)</i>
-  - 3️⃣🛠️ Mittenwald Violin Making <i>(Mittenwalder Geigenbau / Mittenwalder Geignbau)</i>
+  - 3️⃣🛠️ Mittenwald Violinmaking <i>(Mittenwalder Geigenbau / Mittenwalder Geignbau)</i>
   - 3️⃣🛠️ Nymphenburg Porcelain Manufacturing <i>(Porzellanmanufaktur Nymphenburg / Porzellanmanufaktur Nymphenburg)</i>
   - 3️⃣🏃🏻 Finger Pulling Tradition <i>(Fingerhakeln / Fingahakln)</i>
   - 3️⃣🃏 Schafkopf Card Game <i>(Schafkopf / Schofkopf)</i>

@@ -232,7 +232,7 @@ Hej! Here's a glimpse into my experiences in welcoming Armenia, which I visited 
 - 🚗 Armenian Vans (Brand: "ErAZ")
 - 🏘️ Armenian Churches <i>(Հայկական Եկեղեցիներ)</i>
 - 🏘️ Glkhatun Houses <i>(Գլխատներ)</i>
-- 🛠️ Armenian Carpet Craftsmanship <i>(Հայկական Գորգագործություն)</i>
+- 🛠️ Armenian Carpet Crafting <i>(Հայկական Գորգագործություն)</i>
 - 🎨 Armenian Needlelace <i>(Ժանյակ)</i>
 - 🎨 Armenian Manuscript Illumination <i>(Հայկական Մանրանկարչություն)</i>
 - 🏃🏻 Kokh Wrestling Tradition <i>(Կոխ)</i>
