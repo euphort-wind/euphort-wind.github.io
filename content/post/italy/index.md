@@ -389,7 +389,7 @@ Hej! Here's a glimpse into my experiences in magical Italy, which I visited in 2
 - 🕵️ The Best Offer <i>(La Migliore Offerta)</i>. Year: 2013. Genre: thriller
 - 🕵️ The Girl in the Fog <i>(La Ragazza nella Nebbia)</i>. Year: 2017. Genre: thriller
 - 🥲 Perfect Strangers <i>(Perfetti Sconosciuti)</i>. Year: 2016. Genre: drama
-- 🥲 Youth <i>(Youth)</i>. Year: 2015. Genre: drama
+- 🥲 Youth <i>(Youth)</i>. Year: 2015. Genre: drama / comedy
 - 🥲 The Great Beauty <i>(La Grande Bellezza)</i>. Year: 2013. Genre: drama
 - 🥲 The First Day of My Life <i>(Il Primo Giorno della Mia Vita)</i>. Year: 2023. Genre: drama
 - 🥲 The Hand of God <i>(È Stata la Mano di Dio)</i>. Year: 2021. Genre: drama
