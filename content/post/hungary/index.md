@@ -78,7 +78,7 @@ Hej! Here's a glimpse into my experiences in picturesque Hungary, which I visite
     - National Archives of Hungary <i>(Magyar Nemzeti Levéltár)</i>
     - Széchenyi Thermal Bath <i>(Széchenyi Gyógyfürdő)</i>
 2. Balatonfüred
-    - Lake Balaton <i>(Balaton)</i>
+    - Balaton Lake <i>(Balaton)</i>
     - Esterhazy Beach <i>(Esterházy Strand)</i>
     - Tagore Promenade <i>(Tagore Sétány)</i>
     - Round Church <i>(Kerektemplom Balatonfüred)</i>
@@ -86,7 +86,7 @@ Hej! Here's a glimpse into my experiences in picturesque Hungary, which I visite
     - Fisherman & Ferryman Statues <i>(Halász és Révész Szobra)</i>
 3. Tihany
     - Tihany Old Town <i>(Óváros)</i>
-    - Lake Belső-Tó <i>(Belső-Tó)</i>
+    - Belső-Tó Lake <i>(Belső-Tó)</i>
     - Paprika House <i>(Paprikaház)</i>
     - Tihany Abbey <i>(Tihanyi Bencés Apátság)</i>
     - Calvary of King Charles IV <i>(IV. Károly Kálvária)</i> 

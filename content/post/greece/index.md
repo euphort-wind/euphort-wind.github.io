@@ -104,7 +104,7 @@ Hej! Here's a glimpse into my experiences in graceful Greece, which I visited in
     - Traditional Settlement of Lindos <i>(Παραδοσιακός Οικισμός Λίνδου)</i>
 5. Agios Nikolaos
     - Almyros Beach <i>(Παραλία Αλμυρού)</i>
-    - Lake Voulismeni <i>(Λίμνη Βουλισμένη)</i>
+    - Voulismeni Lake <i>(Λίμνη Βουλισμένη)</i>
     - Archaeological Museum <i>(Αρχαιολογικό Μουσείο)</i>
     - Port of Agios Nikolaos <i>(Λιμάνι Αγίου Νικολάου)</i>
     - Holy Trinity Church <i>(Εκκλησία της Αγίας Τριάδας)</i>
