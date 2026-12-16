@@ -382,7 +382,7 @@ Hej! Here's a glimpse into my experiences in beautiful France, which I visited i
 <br>
 <u><b>Occitania - Regional Special:</b></u> 
 - 🐦‍🔥 Occitan Folklore <i>(Folklore Occitan / Folclòre Occitan)</i>
-- 🏺 Occitan Crosses <i>(Croix Occitanes / Croses Occitanas)</i>
+- 🏺 Occitan Cross Amulets <i>(Croix Occitanes / Croses Occitanas)</i>
 - 🃏 Manille Card Game <i>(Manille)</i> 
 - 🎑 Chabrot Ritual <i>(Chabrot / Chabròt)</i>
 - 🏰 Heritage of the County of Toulouse <i>(Comté de Toulouse / Comtat de Tolosa)</i>

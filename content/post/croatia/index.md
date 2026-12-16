@@ -170,7 +170,7 @@ Hej! Here's a glimpse into my experiences in enchanting Croatia, which I visited
 - 🏺 Morčić Amulets <i>(Morčići)</i>
 - ⛵ Rovinj Batana Boats <i>(Batane)</i>
 - 🏘️ Kažun Buildings <i>(Kažuni)</i>
-- 🛠️ Hrvatsko Zagorje Wooden Toy Making <i>(Izrada Drvenih Igračaka u Hrvatskom Zagorju)</i>
+- 🛠️ Zagorje Wooden Toy Making <i>(Izrada Drvenih Igračaka u Zagorju)</i>
 - 🎨 Lepoglava Bobbin Lace <i>(Lepoglavska Čipka)</i>
 - 🎨 Hvar Agave Lace <i>(Hvarska Čipka)</i>
 - 🎨 Sicanje Tattooing <i>(Sicanje)</i>

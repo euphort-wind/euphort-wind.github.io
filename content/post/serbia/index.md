@@ -178,7 +178,7 @@ Hej! Here's a glimpse into my experiences in fascinating Serbia, which I visited
 <u><b>Vojvodina - Regional Special:</b></u> 
 - 👲 Culture of Bunjevci <i>(Буњевци / Bunjevci)</i>
 - ⛰️ Deliblato Sands <i>(Делиблатска Пешчара)</i>
-
+<!-- Izvika -->
 
 
 <b>🎊 Authentic holidays & celebrations:</b>

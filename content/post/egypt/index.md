@@ -140,10 +140,10 @@ Hej! Here's a glimpse into my experiences in timeless Egypt, which I visited in 
   - 📜 Coptic Script <i>(الأبجدية القبطية / Ⲁⲃⲅⲇⲉ)</i>
   - 👑 Title of Coptic Pope <i>(بابا الإسكندرية للمصريين الأرثوذكس / Ⲡⲁⲡⲁ)</i>
   - 🏛️ Coptic Architecture <i>(عمارة قبطية / Ⲟⲓⲕⲟⲇⲟⲙⲏ)</i>
+  - 🏺 Coptic Cross Amulets <i>(الصليب القبطى / Ⲥⲧⲁⲩⲣⲟⲥ)</i>
   - 🎨 Coptic Icon Painting <i>(فن قبطي / Ⲧⲉⲭⲛⲏ ⲛ̀ⲧⲉ Ⲛⲓⲕⲱⲛ)</i>
   - 🎙️ Coptic Chant <i>(الموسيقى القبطية / Ⲯⲁⲗⲙⲟⲥ Ⲛ̀ⲭⲏⲙⲓ)</i>
-  - 🎑 Tasbeha Ritual <i>(تسبحة / Ⲑⲱⲇⲓⲁ)</i>
-  - 👘 Garb: Coptic Hand Cross <i>(الصليب القبطى / Ⲥⲧⲁⲩⲣⲟⲥ)</i>
+  - 🎑 Tasbeha Ritual <i>(تسبحة / Ⲑⲱⲇⲓⲁ)</i> 
 - 🧝 Legacy of Ancient Egyptians <i>(المصريون القدماء / 𓆎𓅓𓏏𓊖)</i>
   - 🦉 Concept: Maat <i>(ماعت / 𓁦)</i>
   - 🦉 Concept: Ka <i>(كا / 𓂓)</i>
