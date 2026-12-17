@@ -159,6 +159,7 @@ Hej! Here's a glimpse into my experiences in picturesque Hungary, which I visite
 - 🏺 Hungarian Bullwhips <i>(Karikás Ostorok)</i>
 - 🏺 Bogrács <i>(Bográcsok)</i> 
 - 🏺 Rubik's Cubes <i>(Rubik-Kockák)</i>
+- ⛩️ Kemence Ovens <i>(Búbos Kemencék)</i>
 - 🚗 Hungarian Buses <i>(Brand: "Ikarus")</i>
 - 🏘️ Hungarian Thermal Baths <i>(Magyar Gyógyfürdők)</i>
 - 🏘️ Csárda Road Taverns <i>(Csárdák)</i>

@@ -148,7 +148,7 @@ Hej! Here's a glimpse into my experiences in majestic Lithuania, which I visited
 - 👑 Title of Kriwe <i>(Krivis)</i>
 - ⛩️ Roofed Poles <i>(Stogastulpiai)</i>
 - 🛠️ Lithuanian Cross Crafting <i>(Lietuvos Kryždirbystė)</i>
-- 🎨 Sodai Straw Gardens <i>(Šiaudinių Sodų Tradicija)</i>
+- 🎨 Sodai Straw Art <i>(Šiaudinių Sodų Tradicija)</i>
 - 🏓 Ritinis Game <i>(Ritinis)</i>
 - 🏃🏻 Ristynės Tradition <i>(Ristynės)</i>
 - 💃 Kepurinė Dance <i>(Kepurinė)</i>

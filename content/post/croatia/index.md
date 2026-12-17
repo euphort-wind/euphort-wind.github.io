@@ -168,6 +168,7 @@ Hej! Here's a glimpse into my experiences in enchanting Croatia, which I visited
 - 🦉 Concept: Fjaka <i>(Fjaka)</i>
 - 🐦‍🔥 Croatian Folklore <i>(Hrvatski Folklor)</i>
 - 🏺 Morčić Amulets <i>(Morčići)</i>
+- 🏺 Čutura Flasks <i>(Čuture)</i>
 - ⛵ Rovinj Batana Boats <i>(Batane)</i>
 - 🏘️ Kažun Buildings <i>(Kažuni)</i>
 - 🛠️ Zagorje Wooden Toy Making <i>(Izrada Drvenih Igračaka u Zagorju)</i>
