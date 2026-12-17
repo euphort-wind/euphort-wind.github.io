@@ -124,8 +124,8 @@ Hej! Here's a glimpse into my experiences in charming Andorra, which I visited i
 - ⛩️ Andorran Creus de Terme <i>(Creus de Terme d'Andorra)</i>
 - 🏘️ Andorran Bordes <i>(Bordes)</i>
 - 🏃🏻 Hiking Tradition <i>(Senderisme)</i>
-- 🎑 Ball de l’Ossa d’Encamp Ritual <i>(Ball de l’Ossa d’Encamp)</i>
-- 🎑 Ball de l'Última Ossa d'Ordino Ritual <i>(Ball de l'Última Ossa d'Ordino)</i>
+- 🎭 Ball de l'Ossa d'Encamp <i>(Ball de l’Ossa d’Encamp)</i>
+- 🎭 Ball de l'Última Ossa d'Ordino <i>(Ball de l'Última Ossa d'Ordino)</i>
 - 💃 Marratxa Dance <i>(Marratxa)</i>
 - 💃 Contrapàs Dance <i>(Contrapàs)</i>
 - 🪕 Musical Instrument: Sac de Gemecs <i>(Buna)</i>

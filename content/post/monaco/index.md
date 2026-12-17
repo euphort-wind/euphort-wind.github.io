@@ -106,7 +106,7 @@ Hej! Here's a glimpse into my experiences in luxurious Monaco, which I visited i
 - 🏘️ Monaco Belle Époque Villas <i>(Villas Belle Époque de Monaco / Ville Belle Époque de Mùnegu)</i>
 - 🏃🏻 Formula Racing Tradition <i>(Courses de Formule / Curse de Formula)</i>
 - 🏃🏻 Rally Racing Tradition <i>(Courses de Rallye / Curse de Rallye)</i>
-- 🎑 Ciaraviyù Ritual <i>(Ciaraviyù / Ciaraviyù)</i>
+- 🎑 Ciaraviyù Wedding Ritual <i>(Ciaraviyù / Ciaraviyù)</i>
 - 💃 La Palladienne Dance <i>(Danse de la Palladienne / Balu d'a Paladiana)</i>
 - 🏰 Heritage of the Lordship of Monaco <i>(Seigneurie de Monaco / Signuria de Mùnegu)</i>
 - 🧝 Legacy of Ligures <i>(Ligures / Ligüri)</i> 

@@ -145,7 +145,7 @@ Hej! Here's a glimpse into my experiences in picturesque Albania, which I visite
 - 🏘️ Albanian Bunkers <i>(Bunkerët Shqiptarë)</i>
 - 🏘️ Albanian Kullas <i>(Kullat Shqiptare)</i>
 - 🛠️ Gjirokastër Stone-Carving <i>(Gdhendja në gur në Gjirokastër)</i>
-- 🎑 Vajtim Ritual <i>(Vajtimi)</i> 
+- 🎑 Vajtim Funeral Ritual <i>(Vajtimi)</i> 
 - 🎭 Lahutars & Albanian Epic Poetry <i>(Lahutarët dhe Poezia Epike Shqiptare)</i>
 - 💃 Tropoja Dance <i>(Vallja e Tropojës)</i>
 - 💃 Shota Dance <i>(Shotë)</i>
