@@ -156,7 +156,6 @@ Hej! Here's a glimpse into my experiences in colorful Portugal, which I visited 
 - 🧀 Serra da Estrela Cheese <i>(Queijo Serra da Estrela)</i>
 - 🥫 Cebolada Sauce <i>(Cebolada)</i>
 - 🫓 Broa <i>(Broa)</i>
-- 🍶 Galão Coffee Drink <i>(Galão)</i>
 - 🍶 Port Wine <i>(Brand: "Ferreira")</i>
 - 🍶 Portuguese White Wine <i>(Brand: "Muralhas de Monção Vinho Verde")</i>
 <br>
