@@ -112,8 +112,9 @@ Hej! Here's a glimpse into my experiences in colorful Portugal, which I visited 
 - 🇵🇹 Resistência (band). Genre: pop
 - 🇵🇹 Ivandro (singer). Genre: pop
 - 🇵🇹 Napa (band). Genre: indie pop
+- 🇵🇹 DJ Marfox (DJ). Genre: batida
 - 🇵🇹 Bandidos do Cante (band). Genre: cante alentejano
-- 🌐 DJ Marfox (DJ). Genre: batida
+
 
 <b>🎚️ Contribution to Electronic Music: </b>
 - 🇵🇹 Batida. Originated: early 2000s
@@ -134,7 +135,7 @@ Hej! Here's a glimpse into my experiences in colorful Portugal, which I visited 
   - 🥘 Bacalhau à Lagareiro <i>(Bacalhau à Lagareiro)</i>
   - 🥘 Bacalhau à Zé do Pipo <i>(Bacalhau à Zé do Pipo)</i>
   - 🥘 Bacalhau à Brás <i>(Bacalhau à Brás)</i>
-  - 🥘 Pataniscas <i>(Pataniscas)</i>
+  - 🥘 Pataniscas de Bacalhau <i>(Pataniscas de Bacalhau)</i>
 - 🥘 Caldeirada <i>(Caldeirada)</i>
 - 🥘 Francesinha <i>(Francesinha)</i>
 - 🥘 Peixinhos da Horta <i>(Peixinhos da Horta)</i>
