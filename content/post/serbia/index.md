@@ -192,11 +192,11 @@ Hej! Here's a glimpse into my experiences in fascinating Serbia, which I visited
 - 🏰 Heritage of Yugoslavia <i>(Југославија / Jugoslavija)</i><br>
 <u><b>Vojvodina - Regional Special:</b></u> 
 - ♊ Culture of Bunjevci <i>(Буњевци / Bunjevci)</i>
-  - 👑 System of Bunjevci Lineages <i>(Буњевачки Родови / Bunjevački Rodovi)</i>
-  - 🏘️ Bunjevci Farmsteads <i>(Буњевачки Салаши / Bunjevački Salaši)</i>
-  - 🎨 Bunjevci Straw Art <i>(Сламарство / Slamarstvo)</i>
-  - 🎨 Bunjevci Cutwork Embroidery <i>(Буњевачки Шлинг / Bunjevački Šling)</i>
-  - 🎑 Bunjevačko Prelo Ritual <i>(Буњевачко Прело / Bunjevačko Prelo)</i>
+  - ♊👑 System of Bunjevci Lineages <i>(Буњевачки Родови / Bunjevački Rodovi)</i>
+  - ♊🏘️ Bunjevci Farmsteads <i>(Буњевачки Салаши / Bunjevački Salaši)</i>
+  - ♊🎨 Bunjevci Straw Art <i>(Сламарство / Slamarstvo)</i>
+  - ♊🎨 Bunjevci Cutwork Embroidery <i>(Буњевачки Шлинг / Bunjevački Šling)</i>
+  - ♊🎑 Bunjevačko Prelo Ritual <i>(Буњевачко Прело / Bunjevačko Prelo)</i>
 - ⛰️ Deliblato Sands <i>(Делиблатска Пешчара)</i>
 
 
