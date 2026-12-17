@@ -128,6 +128,7 @@ Hej! Here's a glimpse into my experiences in majestic Kyrgyzstan, which I visite
 <b>🪔 Authentic features:</b>
 - 🕯️ Tengrism <i>(Теңирчилик)</i> 
 - 🐦‍🔥 Epic of Manas <i>(Манас Дастаны)</i>
+- 🐦‍🔥 Kyrgyz Folklore <i>(Кыргыз Фольклору)</i>
 - 🏘️ Kyrgyz Yurts <i>(Кыргыз боз Үйлөрү)</i> 
 - 🛠️ Ala-Kiiz Carpet Crafting <i>(Ала-Кийиз)</i> 
 - 🛠️ Shyrdak Carpet Crafting <i>(Шырдак)</i>

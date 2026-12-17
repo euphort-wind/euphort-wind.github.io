@@ -65,7 +65,6 @@ Hej! Here's a glimpse into my experiences in dreamlike San Marino, which I visit
     - Guaita Tower <i>(La Rocca / La Ròca)</i>
     - Cesta Tower <i>(Seconda Torre / La Sgònda Tòra)</i>
     - Montale Tower <i>(Torre del Montale / Tòra d'e Muntèl)</i>
-    - Titano Theatre <i>(Teatro Titano / Teàtar Titèn)</i>
     - Public Palace <i>(Palazzo Pubblico / Palàz Pùblic)</i>
     - Torture Museum <i>(Museo della Tortura / Musèo dla Turtùra)</i>
     - Liberty Square <i>(Piazza della Libertà / Piaza dla Libertè)</i>
@@ -76,7 +75,7 @@ Hej! Here's a glimpse into my experiences in dreamlike San Marino, which I visit
     - State Museum of San Marino <i>(Museo di Stato di San Marino / Musèo ad Stat ad San Marèin)</i>
     - Giuseppe Garibaldi Monument <i>(Monumento a Giuseppe Garibaldi / Munumènt a Jusèf Garibaldi)</i>
 2. Valdragone
-    - White and Blue Train <i>(Treno Bianco-Azzurro / Trèn Bianch-Azór)</i>
+    - White-Blue Train <i>(Treno Bianco-Azzurro / Trèn Bianch-Azór)</i>
     - Sanctuary of the Immaculate Heart of Mary <i>(Santuario del Cuore Immacolato di Maria / Santuèri d'e Còr Imaculèt ad Maria)</i>
 {{< /spoiler >}}
 

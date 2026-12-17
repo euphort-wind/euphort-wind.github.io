@@ -170,6 +170,7 @@ Hej! Here's a glimpse into my experiences in resilient Bosnia and vibrant Herzeg
 - 🦉 Concept: Ćejf <i>(Ćejf)</i>
 - 🦉 Concept: Merak <i>(Merak)</i>
 - 🦉 Concept: Komšiluk <i>(Komšiluk)</i>
+- 🐦‍🔥 Bosnian Folklore <i>(Bosanski Folklor)</i>
 - 👑 Title of Tripartite President <i>(Tročlano Predsjedništvo)</i>
 - ⛵ Unska Ladja Boats <i>(Unske Lađe)</i>
 - 🏛️ Bosnian-Style Architecture <i>(Bosanski Stil u Arhitekturi)</i>

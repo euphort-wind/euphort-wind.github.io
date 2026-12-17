@@ -102,6 +102,7 @@ Hej! Here's a glimpse into my experiences in luxurious Monaco, which I visited i
 
 <b>🪔 Authentic features:</b>
 - 🐦‍🔥 Legend of Francesco Grimaldi <i>(Légende de François Grimaldi / Legenda de Francescu Grimaldi)</i>
+- 🐦‍🔥 Monegasque Folklore <i>(Folklore Monégasque / Folclore Munegascu)</i>
 - 🏘️ Monaco Belle Époque Villas <i>(Villas Belle Époque de Monaco / Ville Belle Époque de Mùnegu)</i>
 - 🏃🏻 Formula Racing Tradition <i>(Courses de Formule / Curse de Formula)</i>
 - 🏃🏻 Rally Racing Tradition <i>(Courses de Rallye / Curse de Rallye)</i>
