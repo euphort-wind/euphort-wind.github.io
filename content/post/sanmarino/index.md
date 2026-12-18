@@ -74,7 +74,7 @@ Hej! Here's a glimpse into my experiences in dreamlike San Marino, which I visit
     - Basilica of St. Marinus <i>(Basilica di San Marino / Basìlica ad San Marèin)</i>
     - State Museum of San Marino <i>(Museo di Stato di San Marino / Musèo ad Stat ad San Marèin)</i>
     - Giuseppe Garibaldi Monument <i>(Monumento a Giuseppe Garibaldi / Munumènt a Jusèf Garibaldi)</i>
-2. Valdragone
+2. Valdragone (Borgo Maggiore)
     - White-Blue Train <i>(Treno Bianco-Azzurro / Trèn Bianch-Azór)</i>
     - Sanctuary of the Immaculate Heart of Mary <i>(Santuario del Cuore Immacolato di Maria / Santuèri d'e Còr Imaculèt ad Maria)</i>
 {{< /spoiler >}}

@@ -168,18 +168,18 @@ Hej! Here's a glimpse into my experiences in astonishing Kazakhstan, which I vis
 - 🧝 Legacy of Kāng <i>(Қаңлылар / 康)</i> 
 - 👲 Legacy of Kipchaks <i>(Қыпшақтар)</i> 
 - 👲 Legacy of Kimaks <i>(Қимақтар)</i> 
-- 🏰 Heritage of the Western Turkic Khaganate <i>(Батыс Түрік Қағанаты / 𐰆𐰣:𐰸:𐰉𐰆𐰑𐰣)</i>
+- 🏰 Heritage of the Onoq Khaganate <i>(Батыс Түрік Қағанаты / 𐰆𐰣:𐰸:𐰉𐰆𐰑𐰣)</i>
 - 🏰 Heritage of the Kipchak Confederation <i>(Қыпшақ Бірлестігі / دشت قپچاق)</i>
 - 🏰 Heritage of the Golden Horde <i>(Алтын Орда / اولوغ اولوس)</i> 
 - 🏰 Heritage of the Kazakh Khanate <i>(Қазақ Хандығы / قزاق جورتی)</i> 
 
 
 <b>🎊 Authentic holidays & celebrations:</b>
-- 🗽 Constitution Day <i>(Қазақстан Республикасының Конституциясы Күні)</i>. Month: March
-- 🗽 Kazakhstan People's Unity Day <i>(Қазақстан Халқының Бірлігі Мерекесі)</i>. Month: May
 - 🗽 Republic Day of Kazakhstan <i>(Республика Күні)</i>. Month: October
 - 🗽 Independence Day of Kazakhstan <i>(Тәуелсіздік Күні)</i>. Month: December
-- 🎸 National Dombra Day <i>(Ұлттық Домбыра Күні)</i>. Month: July<br>
+- 🎸 National Dombra Day <i>(Ұлттық Домбыра Күні)</i>. Month: July
+- 🗽 Constitution Day <i>(Қазақстан Республикасының Конституциясы Күні)</i>. Month: March
+- 🗽 Kazakhstan People's Unity Day <i>(Қазақстан Халқының Бірлігі Мерекесі)</i>. Month: May<br>
 <u><b>Astana-Capital - Regional Special:</b></u> 
 - 🗽 Astana City Day <i>(Астана Күні)</i>. Month: July
 - 🫕 BaiQymyz Fest  <i>(БайҚымыз)</i>. Month: July<br>
