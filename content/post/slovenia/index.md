@@ -62,31 +62,39 @@ Hej! Here's a glimpse into my experiences in tranquil Slovenia, which I visited 
 
 {{< spoiler text="Click to view" >}}
 1. Ljubljana
-    - Ljubljana Castle <i>(Ljubljanski Grad)</i>
-    - Ljubljana Central Market <i>(Osrednja Ljubljanska Tržnica)</i>
-    - Prešeren Square <i>(Prešernov Trg)</i>
     - Triple Bridge <i>(Tromostovje)</i>
-    - Ljubljana Cathedral <i>(Ljubljanska Stolnica)</i>
     - Dragon Bridge <i>(Zmajski Most)</i>
-    - Ljubljana Town Hall <i>(Ljubljanska Mestna Hiša)</i>
+    - Prešeren Square <i>(Prešernov Trg)</i>
     - Congress Square <i>(Kongresni Trg)</i>
+    - Nebotičnik Skyscraper <i>(Nebotičnik)</i>
+    - Ljubljana Castle <i>(Ljubljanski Grad)</i>
+    - National Library <i>(Narodna Knjižnica)</i>
     - Tivoli City Park <i>(Mestni Park Tivoli)</i>
-    - Ljubljana Opera House <i>(Ljubljanska Operna Hiša)</i>  
+    - Franciscan Church <i>(Frančiškanska Cerkev)</i>
+    - Ljubljana Cathedral <i>(Ljubljanska Stolnica)</i>
+    - Ljubljana Town Hall <i>(Ljubljanska Mestna Hiša)</i>
+    - National Gallery of Slovenia <i>(Narodna Galerija)</i>
+    - Ljubljana Opera House <i>(Ljubljanska Operna Hiša)</i>
+    - Ljubljana Central Market <i>(Osrednja Ljubljanska Tržnica)</i> 
 2. Kranj
-    - Kranj Old Town <i>(Staro Mestno Jedro)</i>
-    - St. Kancijan’s Church <i>(Cerkev sv. Kancijana)</i>
+    - Layer House <i>(Layerjeva Hiša)</i>
     - Kranj Town Hall <i>(Mestna Hiša Kranj)</i>
-    - Kieselstein Castle <i>(Grad Kieselstein)</i>
+    - Kranj Old Town <i>(Staro Mestno Jedro)</i>
+    - Kieselstein Castle <i>(Grad Khislstein)</i>
     - Kranj Main Square <i>(Glavni Trg Kranja)</i>
     - Kokra River Canyon <i>(Kanjon Reke Kokra)</i>
+    - Prešeren Memorial Museum <i>(Prešernova Hiša)</i>
+    - St. Kancijan’s Church <i>(Cerkev Sv. Kancijana)</i>
     - St. Mary of the Rosary Church <i>(Cerkev Matere Božje Roženvenske)</i>
+    - Tunnels beneath Kranj Old Town <i>(Rovi pod Starim Kranjem)</i>
 3. Bled
     - Bled Lake <i>(Blejsko Jezero)</i>
-    - Church of the Mother of God on the Lake <i>(Cerkev Matere Božje na Jezeru)</i>
     - Bled Castle <i>(Blejski Grad)</i>
-    - St. Martin's Parish Church <i>(Župnijska Cerkev Svetega Martina)</i>
+    - Straža Bled <i>(Straža Bled)</i> 
     - Villa Zlatorog <i>(Vila Zlatorog)</i>
     - Gostilna Pri Planincu <i>(Gostilna Pri Planincu)</i>
+    - St. Martin's Parish Church <i>(Župnijska Cerkev Sv. Martina)</i>
+    - Church of the Mother of God on the Lake <i>(Cerkev Matere Božje na Jezeru)</i>
 {{< /spoiler >}}
     
 
@@ -97,44 +105,66 @@ Hej! Here's a glimpse into my experiences in tranquil Slovenia, which I visited 
 - 🌐 Zalagasper (duo). Genre: indie pop
 - 🌐 Samuel Blues (singer). Genre: indie pop
 - 🌐 UMEK (DJ). Genre: techno 
+- 🌐 Laibach (band). Genre: martial industrial
+
+
+<b>🎚️ Contribution to Electronic Music: </b>
+- 🌐 Martial Industrial. Originated: early 1980s
+
 
 
 <b>🍽️ Local food & drinks: </b>
 - 🍲 Gobova Juha <i>(Gobova Juha)</i>
 - 🍲 Ričet <i>(Ričet)</i>
+- 🍲 Prežganka <i>(Prežganka)</i>
 - 🥘 Funšterc <i>(Funšterc)</i>
 - 🥘 Ajdovi Žganci <i>(Ajdovi Žganci)</i>
 - 🥘 Matevž <i>(Matevž)</i>
+- 🥘 Obara <i>(Obara)</i>
+- 🥘 Pohorski Lonec <i>(Pohorski Lonec)</i>
 - 🥘 Idrijski Žlikrofi <i>(Idrijski Žlikrofi)</i>
+- 🥘 Bujta Repa <i>(Bujta Repa)</i>
 - 🍰 Štruklji <i>(Štruklji)</i>
+  - 🍰 Jabolčni Štruklji <i>(Jabolčni Štruklji)</i>
+  - 🍰 Sirovi Štruklji <i>(Sirovi Štruklji)</i>
+  - 🍰 Kobariški Štruklji <i>(Kobariški Štruklji)</i>
 - 🍰 Potica <i>(Potica)</i>
 - 🍰 Prekmurska Gibanica <i>(Prekmurska Gibanica)</i>
-- 🍶 Brinjevec <i>(Brands: "Berryshka", "Dobrote Dolenjske")</i>
-</br>
+- 🧀 Bovec Cheese <i>(Bovški Sir)</i> 
+- 🫓 Belokranjska Pogača <i>(Belokranjska Pogača)</i>
+- 🍶 Brinjevec <i>(Brands: "Berryshka", "Dobrote Dolenjske")</i></br>
 <u><b>Upper Carniola - Regional Special:</b></u> 
 - 🥓 Carniolan Sausage <i>(Kranjska Klobasa)</i>
-- 🍰 Bled Cream Cake <i>(Blejska Kremšnita)</i>
+- 🍰 Blejska Kremšnita <i>(Blejska Kremšnita)</i>
+- 🍰 Blejska Grmada <i>(Blejska Grmada)</i>
+- 🧀 Bohinj Cheese <i>(Bohinjski Sir)</i>
 
 
 <b>🎬 Local movies:</b>
-- Bread and Milk <i>(Kruh in Mleko)</i>. Year: 2001. Genre: drama
+- 🥲 Bread and Milk <i>(Kruh in Mleko)</i>. Year: 2001. Genre: drama
 
 
 <b>🪔 Authentic features:</b>
+- 🐦‍🔥 Legend of King Matjaž <i>(Legenda o Kralju Matjažu)</i>
 - 🐦‍🔥 Slovene Folklore <i>(Slovenska Folklora)</i>
-- 🏺 Painted Beehive Panels <i>(Panjske Končnice)</i>
+- ⛩️ AŽ Bee Houses <i>(AŽ Čebelnjaki)</i>
 - 🏘️ Slovene Hayracks <i>(Kozólci)</i>
+- 🛠️ Ribnica Woodenware Crafting <i>(Ribničan Suha Roba)</i>
 - 🎨 Idrija Lace <i>(Idrijska Čipka)</i>
 - 🏓 Slovene Quintain Game <i>(Štehvanje)</i>
 - 🎑 Kurentija Ritual <i>(Kurentija)</i>
+- 🎑 Laufarija Ritual <i>(Laufarija)</i>
 - 💃 Štajeriš Dance <i>(Štajeriš)</i>
+- Narodnozabavna Glasba Music <i>(Narodnozabavna Glasba)</i>
 - 👘 Garb: Gorenjska Avba <i>(Gorenjska Avba)</i> 
-- 🧝 Legacy of Carantanians <i>(Karantanci)</i> 
+- 🧝 Legacy of Taurisci <i>(Tavriski)</i> 
+- 👲 Legacy of Carantanians <i>(Karantanci)</i> 
 - 🏰 Heritage of the Carantanian Principality <i>(Karantanija / *Korǫtanъ)</i>
 <br>
 <u><b>Upper Carniola - Regional Special:</b></u> 
-- ⛵ Bled Pletna Boats <i>(Pletne)</i>
-
+- ⛵ Bled Pletna Boats <i>(Pletne)</i><br>
+<u><b>Central Slovenia - Regional Special:</b></u>
+- 🏛️ Plecnik-Style Architecture <i>(Թամանյանական Ոճ)</i><br>
 
 <b>🎊 Authentic holidays & celebrations:</b>
 - Statehood Day of Slovenia <i>(Dan Državnosti)</i>. Month: June 

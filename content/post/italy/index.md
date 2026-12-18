@@ -287,11 +287,7 @@ Hej! Here's a glimpse into my experiences in magical Italy, which I visited in 2
 - 🍰 Maritozzo <i>(Maritozzo)</i>
 - 🍰 Panna Cotta <i>(Panna Cotta)</i>
 - 🍰 Tiramisu <i>(Tiramisù)</i>
-- 🧀 Parmesan <i>(Parmigiano Reggiano)</i>
-- 🧀 Mozzarella <i>(Mozzarella)</i>
-- 🧀 Gorgonzola <i>(Gorgonzola)</i>
 - 🧀 Pecorino <i>(Pecorino)</i>
-- 🧀 Taleggio <i>(Taleggio)</i>
 - 🧀 Caciocavallo <i>(Caciocavallo)</i>
 - 🧀 Ricotta <i>(Ricotta)</i>
 - 🧀 Burrata <i>(Burrata)</i>
@@ -325,6 +321,7 @@ Hej! Here's a glimpse into my experiences in magical Italy, which I visited in 2
 - 🥘 Lasagna <i>(Lasagna)</i>
 - 🥘 Tortelli <i>(Tortelli)</i>
 - 🍰 Torta di Riso <i>(Torta di Riso)</i>
+- 🧀 Parmesan <i>(Parmigiano Reggiano)</i>
 <br>
 <u><b>Tuscany - Regional Special:</b></u>
 - 🥓 Finocchiona <i>(Finocchiona)</i>
@@ -370,6 +367,7 @@ Hej! Here's a glimpse into my experiences in magical Italy, which I visited in 2
 - 🥘 Pasta alla Genovese <i>(Pasta alla Genovese / Pasta â Genovese)</i>
 - 🍰 Sfogliatelle <i>(Sfogliatelle / Sfugliatelle)</i>
 - 🍰 Pastiera Napoletana <i>(Pastiera Napoletana / Pastiera Napulitana)</i>
+- 🧀 Mozzarella <i>(Mozzarella / Muzzarella)</i>
 - 🫓 Taralli <i>(Taralli / Taralle)</i>
 <br>
 <u><b>Lombardy - Regional Special:</b></u> 
@@ -379,6 +377,8 @@ Hej! Here's a glimpse into my experiences in magical Italy, which I visited in 2
 - 🥘 Mondeghili <i>(Mondeghili / Mondeghitt)</i>
 - 🥘 Veal Milanese <i>(Cotoletta alla Milanese / Cutuletta)</i>
 - 🍰 Panettone <i>(Panettone / Panattón)</i>
+- 🧀 Gorgonzola <i>(Gorgonzola / Gurgunzöla)</i>
+- 🧀 Taleggio <i>(Taleggio / Talegg)</i>
 - 🍶 Pirlo Cocktail <i>(Pirlo / Pirlo)</i>
 
 

@@ -210,7 +210,7 @@ Hej! Here's a glimpse into my experiences in fascinating Serbia, which I visited
 - 💃 Sterija Theatre Festival <i>(Стеријино Позорје)</i>. Month: May to June
 - 🫕 Karlovačka Berba Grožđa <i>(Грожђебал)</i>. Month: September to October
 - ♊🎪 Dužijanca <i>(Дужијанца / Dužijanca)</i>. Month: August 
-- ♊🎪 Veliko Bunjevačko Prelo <i>(Велико Прело / Veliko Prelo)</i>. Month: January or February
+- ♊🎪 Veliko Bunjevačko Prelo <i>(Велико Прело / Veliko Prelo)</i>. Month: January
 - ♊🗽 Day of the Great People's Assembly <i>(Дан Велике Народне Скупштине / Dan Velike Narodne Skupštine)</i>. Month: November<br>
 <u><b>Belgrade - Regional Special:</b></u> 
 - 🗽 Days of Belgrade <i>(Дани Београда)</i>. Month: April
