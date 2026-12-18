@@ -62,51 +62,50 @@ Hej! Here's a glimpse into my experiences in resplendent Spain, which I visited 
 
 {{< spoiler text="Click to view" >}}
 1. Barcelona
-    - Basílica de la Sagrada Família <i>(Basílica de la Sagrada Família)</i>
     - Park Güell <i>(Parque Güell)</i>
-    - La Rambla Street <i>(La Rambla)</i>
     - Casa Batlló <i>(Casa Batlló)</i>
+    - La Rambla Street <i>(La Rambla)</i>
+    - Gothic Quarter <i>(Barrio Gótico)</i>
     - Montjuïc Castle <i>(Castillo de Montjuïc)</i>
     - Picasso Museum <i>(Museo Picasso)</i>
     - Plaça de Catalunya <i>(Plaza de Cataluña)</i>
-    - Magic Fountain of Montjuïc <i>(Fuente Mágica de Montjuic)</i>
+    - Magic Fountain of Montjuïc <i>(Fuente Mágica de Montjuïc)</i>
     - Palau Nacional <i>(Palacio Nacional)</i>
     - Santa Maria del Mar <i>(Basílica de Santa María del Mar)</i>
     - Barcelona Cathedral <i>(Catedral de la Santa Cruz y Santa Eulalia)</i>
-    - Gothic Quarter <i>(Barri Gòtic)</i>
-    - Roman Walls of Barcelona <i>(Muralla Romana de Barcelona)</i>
+    - Basílica de la Sagrada Família <i>(Basílica de la Sagrada Familia)</i>
 2. Salou
     - PortAventura <i>(PortAventura)</i>
-    - Font Lluminosa <i>(Fuente Luminosa)</i>
-    - Jaume I Promenade <i>(Paseo de Jaime I)</i>
-    - Llevant Beach <i>(Playa de Llevant)</i>
-    - Ponent Beach <i>(Playa de Poniente)</i>
     - Torre Vella <i>(Torre Vella)</i>
     - Masia Catalana <i>(Masia Catalana)</i>
+    - Llevant Beach <i>(Playa de Levante)</i>
+    - Ponent Beach <i>(Playa de Poniente)</i>
+    - Font Lluminosa <i>(Fuente Luminosa)</i>
+    - Jaume I Promenade <i>(Paseo de Jaime I)</i>
 3. Monistrol de Montserrat
-    - Montserrat Mountain Natural Park <i>(Parque Natural de Montserrat)</i>
-    - Basilica of Montserrat <i>(La Basílica de Montserrat)</i>
-    - Museum of Montserrat <i>(Museo de Montserrat)</i>
-    - Our Lady of Montserrat <i>(Nuestra Señora de Montserrat)</i>
     - Aeri de Montserrat <i>(Aeri de Montserrat)</i>
+    - Museum of Montserrat <i>(Museo de Montserrat)</i>
+    - Basilica of Montserrat <i>(La Basílica de Montserrat)</i>
+    - Our Lady of Montserrat <i>(Nuestra Señora de Montserrat)</i>
+    - Montserrat Mountain Natural Park <i>(Parque Natural de Montserrat)</i>
 4. La Línea de la Concepción
-    - Playa de Santa Bárbara <i>(Playa de Santa Bárbara)</i>
-    - La Línea Bullring <i>(Plaza de Toros de la Línea)</i>
-    - Santuario de la Inmaculada Concepción <i>(La Inmaculada)</i>
-    - Museo Cruz Herrera <i>(Museo Cruz Herrera)</i>
     - Alcaidesa Marina <i>(Alcaidesa Marina)</i>
+    - Museo Cruz Herrera <i>(Museo Cruz Herrera)</i>
+    - La Línea Bullring <i>(Plaza de Toros de la Línea)</i>
+    - Playa de Santa Bárbara <i>(Playa de Santa Bárbara)</i>
+    - Santuario de la Inmaculada Concepción <i>(La Inmaculada)</i>
 5. Málaga
-    - Alcazaba of Málaga <i>(Alcazaba de Málaga)</i>
-    - Castillo de Gibralfaro <i>(Castillo de Gibralfaro)</i>
     - Málaga Cathedral <i>(Catedral de Málaga)</i>
-    - Episcopal Palace of Málaga <i>(Palacio Episcopal)</i>
-    - Calle Larios <i>(Calle Marqués de Larios)</i>
-    - Mercado de Atarazanas <i>(Mercado de Atarazanas)</i>
     - El Cenachero Monument <i>(El Cenachero)</i> 
+    - Alcazaba of Málaga <i>(Alcazaba de Málaga)</i>
+    - Calle Larios <i>(Calle Marqués de Larios)</i>
     - Museo Picasso Málaga <i>(Museo Picasso Málaga)</i>
+    - La Malagueta <i>(Plaza de Toros de La Malagueta)</i>
+    - Mercado de Atarazanas <i>(Mercado de Atarazanas)</i>
     - Málaga Roman Theatre <i>(Teatro Romano de Málaga)</i>
     - Málaga City Hall <i>(Casa Consistorial de Málaga)</i>
-    - La Malagueta <i>(Plaza de Toros de La Malagueta)</i>
+    - Episcopal Palace of Málaga <i>(Palacio Episcopal)</i>
+    - Castillo de Gibralfaro <i>(Castillo de Gibralfaro)</i>
     - Plaza de la Constitución <i>(Plaza de la Constitución)</i>
 {{< /spoiler >}}
 
@@ -126,19 +125,27 @@ Hej! Here's a glimpse into my experiences in resplendent Spain, which I visited 
 - 🇪🇸 India Martínez (singer). Genre: flamenco pop
 - 🇪🇸 Nebulossa (duo). Genre: synth-pop 
 - 🇪🇸 César de Melero (DJ). Genre: balearic house
+- ♋ Joan Dausà (singer). Genre: pop
+- ♋ Pau Vallvé (singer). Genre: indie pop
+- ♋ Julieta (singer). Genre: dance pop
+- ♋ Ferran Palau (singer). Genre: indie pop
 - 🌐 David Tavaré (DJ). Genre: house
 - 🌐 Dr. Kucho! (DJ). Genre: house
 - 🌐 Pastis & Buenri (DJ duo). Genre: mákina
+- 🌐 DJ Piju & DJ Pok (DJ duo). Genre: bumping
+- 🌐 DJ Marta (DJ). Genre: poky
 - 🌐 José Padilla (DJ). Genre: balearic house
 - 🌐 Sak Noel (DJ). Genre: electro house
 - 🌐 DJ Sammy (DJ). Genre: eurotrance
 - 🌐 Danny Avila (DJ). Genre: techno
 
 <b>🎚️ Contribution to Electronic Music: </b>
-- Balearic House. Originated: late 1980s
-- Balearic Trance. Originated: early 1990s
-- Mákina. Originated: early 1990s
-- Flamenco Chill. Originated: early 2000s
+- 🇪🇸 Flamenco Chill. Originated: early 2000s
+- 🌐 Balearic House. Originated: late 1980s
+- 🌐 Balearic Trance. Originated: early 1990s
+- 🌐 Mákina. Originated: early 1990s
+- 🌐 Bumping. Originated: late 1990s
+- 🌐 Poky. Originated: early 2000s
 
 
 <b>🍽️ Local food & drinks: </b>
@@ -167,24 +174,24 @@ Hej! Here's a glimpse into my experiences in resplendent Spain, which I visited 
 - 🥫 Sofrito Sauce <i>(Sofrito)</i>
 - 🍶 Tinto de Verano Cocktail <i>(Tinto de Verano)</i>
 - 🍶 Sangria Cocktail <i>(Sangría)</i>
-</br>
+<br>
 <u><b>Catalonia - Regional Special:</b></u>
-- 🥓 Fuet Sausage <i>(Fuet / Fuet)</i>
-- 🥗 Samfaina <i>(Samfaina / Samfaina)</i>
-- 🥗 Esqueixada <i>(Esqueixada / Esqueixada)</i>
-- 🥗 Escalivada <i>(Escalivada / Escalivada)</i>
-- 🥙 Pa amb Tomàquet <i>(Pan con Tomate / Pa amb Tomàquet)</i>
-- 🥘 Botifarra <i>(Butifarra / Botifarra)</i>
-- 🥘 Ollada <i>(Ollada / Ollada)</i>
-- 🥘 Arròs Negre <i>(Arroz Negro / Arròs Negre)</i>
-- 🍰 Catalan Cream <i>(Crema Catalana / Crema de Sant Josep)</i>
-- 🍰 Catànies <i>(Catanias / Catània)</i>
-- 🍰 Panellets <i>(Panellets / Panellets)</i>
-- 🧀 Mató Cheese <i>(Mató / Mató)</i>
-- 🥫 Aïoli Sauce <i>(Alioli / Allioli)</i>
-- 🥫 Romesco Sauce <i>(Romesco / Romesco)</i>
-- 🥫 Xató Sauce <i>(Cható / Xató)</i>
-</br>
+- ♋🥓 Fuet Sausage <i>(Fuet / Fuet)</i>
+- ♋🥗 Samfaina <i>(Samfaina / Samfaina)</i>
+- ♋🥗 Esqueixada <i>(Esqueixada / Esqueixada)</i>
+- ♋🥗 Escalivada <i>(Escalivada / Escalivada)</i>
+- ♋🥙 Pa amb Tomàquet <i>(Pan con Tomate / Pa amb Tomàquet)</i>
+- ♋🥘 Botifarra <i>(Butifarra / Botifarra)</i>
+- ♋🥘 Ollada <i>(Ollada / Ollada)</i>
+- ♋🥘 Arròs Negre <i>(Arroz Negro / Arròs Negre)</i>
+- ♋🍰 Catalan Cream <i>(Crema Catalana / Crema de Sant Josep)</i>
+- ♋🍰 Catànies <i>(Catanias / Catànies)</i>
+- ♋🍰 Panellets <i>(Panellets / Panellets)</i>
+- ♋🧀 Mató Cheese <i>(Mató / Mató)</i>
+- ♋🥫 Aïoli Sauce <i>(Alioli / Allioli)</i>
+- ♋🥫 Romesco Sauce <i>(Romesco / Romesco)</i>
+- ♋🥫 Xató Sauce <i>(Cható / Xató)</i>
+<br>
 <u><b>Andalusia - Regional Special:</b></u>
 - 🥓 Mojama <i>(Mojama)</i>
 - 🥗 Pipirrana Salad <i>(Pipirrana)</i>
@@ -202,21 +209,21 @@ Hej! Here's a glimpse into my experiences in resplendent Spain, which I visited 
 - 🥘 Pinchitos <i>(Pinchos Morunos)</i>
 - 🍰 Pestiños <i>(Pestiños)</i>
 - 🍰 Tocino de Cielo <i>(Tocino de Cielo)</i>
-- 🍶 Sherry Wine <i>(Brands: "La Guita Manzanilla", "Tio Pepe Fino")</i>
+- 🍶 Sherry Wine <i>(Brands: "La Guita Manzanilla", "Tío Pepe Fino")</i>
 
 
 <b>🎬 Local movies:</b>
-- The Invisible Guest <i>(Contratiempo)</i>. Year: 2016. Genre: thriller
-- Under Therapy <i>(Bajo Terapia)</i>. Year: 2023. Genre: drama
-- Shades <i>(Matices)</i>. Year: 2025. Genre: thriller (series)
-- The Body <i>(El Cuerpo)</i>. Year: 2012. Genre: thriller
-- The Machinist <i>(El Maquinista)</i>. Year: 2004. Genre: thriller
-- The Platform <i>(El Hoyo)</i>. Year: 2019. Genre: thriller / horror
-- Klaus <i>(Klaus)</i>. Year: 2019. Genre: adventure / comedy 
-- Waiting for Dali <i>(Esperando a Dalí)</i>. Year: 2023. Genre: drama
-- The Innocent <i>(El Inocente)</i>. Year: 2021. Genre: thriller (series)
-- The Hidden Face <i>(La Cara Oculta)</i>. Year: 2011. Genre: thriller
-- Víctor Ros <i>(Víctor Ros)</i>. Year: 2014. Genre: thriller
+- 🕵️ The Invisible Guest <i>(Contratiempo)</i>. Year: 2017. Genre: thriller
+- 🕵️ Under Therapy <i>(Bajo Terapia)</i>. Year: 2023. Genre: drama / comedy
+- 🕵️ Shades <i>(Matices)</i>. Year: 2025. Genre: thriller (series)
+- 🕵️ The Body <i>(El Cuerpo)</i>. Year: 2012. Genre: thriller
+- 🕵️ The Machinist <i>(El Maquinista)</i>. Year: 2004. Genre: thriller
+- 🕵️ The Platform <i>(El Hoyo)</i>. Year: 2019. Genre: thriller / horror
+- 👾 Klaus <i>(Klaus)</i>. Year: 2019. Genre: animation / comedy 
+- 🥲 Waiting for Dali <i>(Esperando a Dalí)</i>. Year: 2023. Genre: drama
+- 🕵️ The Innocent <i>(El Inocente)</i>. Year: 2021. Genre: thriller (series)
+- 🕵️ The Hidden Face <i>(La Cara Oculta)</i>. Year: 2011. Genre: thriller
+- 🕰️ Víctor Ros <i>(Víctor Ros)</i>. Year: 2014. Genre: history / thriller (series)
 
 
 
@@ -234,7 +241,7 @@ Hej! Here's a glimpse into my experiences in resplendent Spain, which I visited 
 - 🏛️ Churrigueresque Architecture <i>(Arquitectura Churrigueresca)</i>
 - 🛠️ Talavera Pottery <i>(Cerámica de Talavera)</i>
 - 🏓 Parchís Game <i>(Parchís)</i>
-- 🏃🏻 Spanish Bullfighting Tradition <i>(Corrida de Toros)</i>
+- 🏃🏻 Spanish Bullfighting Tradition <i>(Tauromaquia)</i>
 - 🎑 Siesta Ritual <i>(Siesta)</i>
 - 🎑 Sobremesa Ritual <i>(Sobremesa)</i>
 - 🎭 Zarzuela Theatre <i>(Zarzuela)</i>
@@ -245,7 +252,9 @@ Hej! Here's a glimpse into my experiences in resplendent Spain, which I visited 
   - 📜 Southeastern Iberian Script <i>(Escritura Ibérica Suroriental)</i>
   - 🏺 Falcata Swords <i>(Falcatas)</i>
   - 🛠️ Iberian Sculpture <i>(Escultura Ibérica)</i>
-- 🏰 Heritage of the Visigothic Kingdom <i>(Reino Visigodo / 𐌲𐌿𐍄𐌸𐌹𐌿𐌳𐌰 𐌸𐌹𐌿𐌳𐌹𐌽𐌰𐍃𐍃𐌿𐍃)</i>
+- 🧝 Legacy of Celtiberians <i>(Celtíberos)</i>
+- 👲 Legacy of Visigoths (Visigodos / 𐍅𐌹𐍃𐌹𐌲𐌿𐍄𐌸𐌹𐌿𐌳𐌰)
+- 🏰 Heritage of the Visigothic Kingdom <i>(Reino Visigodo / 𐍅𐌹𐍃𐌹𐌲𐌿𐍄𐌸𐌹𐌿𐌳𐌰 𐌸𐌹𐌿𐌳𐌹𐌽𐌰𐍃𐍃𐌿𐍃)</i>
   - 🕯️ Arianism <i>(Arrianismo / 𐌰𐌹𐌺𐌺𐌻𐌴𐍃𐌾𐍉)</i> 
   - 🏺 Visigothic Eagle-Shaped Fibulae <i>(Fíbulas Aquiliformes / 𐍆𐌹𐌱𐌿𐌻𐌰𐌴)</i>
   - 🏛️ Visigothic Architecture <i>(Arquitectura Visigoda / 𐌲𐌰𐍂𐌳𐍉𐍃)</i>
@@ -256,22 +265,22 @@ Hej! Here's a glimpse into my experiences in resplendent Spain, which I visited 
 - 🏰 Heritage of the Crown of Aragon <i>(Corona de Aragón / Corona d'Aragón)</i>
 - 🏰 Heritage of the Spanish Republic <i>(República Española)</i><br>
 <u><b>Catalonia - Regional Special:</b></u> 
-- 👲 Culture of Catalans <i>(Catalanes / Catalans)</i>
-  - 🦉 Concept: Seny <i>(Seny / Seny)</i>
-  - 🦉 Concept: Rauxa <i>(Rauxa / Rauxa)</i>
-  - 🐦‍🔥 Catalan Folklore <i>(Folclore Catalán / Folklore Català)</i>
-  - 🏺 Porrons <i>(Porrones / Porrons)</i>
-  - ⛵ Llagut Boats <i>(Llagutes / Llaguts)</i>
-  - 🏘️ Masies <i>(Masías / Masies)</i>
-  - 🏛️ Catalan Modernisme Architecture <i>(Modernismo Catalán / Modernisme Català)</i>
-  - 🎨 Trencadís Mosaics <i>(Trencadís / Trencadís)</i>
-  - 🏃🏻 Catalan Human Tower Tradition <i>(Castells / Castells)</i>
-  - 🏓 Patacó Game <i>(Patacó / Patacó)</i>
-  - 🎭 Els Pastorets Performance <i>(Los Pastorcillos / Els Pastorets)</i>
-  - 💃 Sardana Dance <i>(Sardana / Sardana)</i>
-  - 💃 Catalan Rumba Dance <i>(Rumba Catalana / Rumba Catalana)</i>
-  - 🪕 Musical Instrument: Flabiol <i>(Flabiol / Flabiol)</i>
-  - 👘 Garb: Espadrilles & Barretina <i>(Alpargatas y Barretina / Espardenyes i Barretina)</i>
+- ♋ Culture of Catalans <i>(Catalanes / Catalans)</i>
+  - ♋🦉 Concept: Seny <i>(Seny / Seny)</i>
+  - ♋🦉 Concept: Rauxa <i>(Rauxa / Rauxa)</i>
+  - ♋🐦‍🔥 Catalan Folklore <i>(Folclore Catalán / Folklore Català)</i>
+  - ♋🏺 Porrons <i>(Porrones / Porrons)</i>
+  - ♋⛵ Llagut Boats <i>(Llagutes / Llaguts)</i>
+  - ♋🏘️ Masies <i>(Masías / Masies)</i>
+  - ♋🏛️ Modernisme Architecture <i>(Modernismo Catalán / Modernisme Català)</i>
+  - ♋🎨 Trencadís Mosaics <i>(Trencadís / Trencadís)</i>
+  - ♋🏃🏻 Catalan Human Tower Tradition <i>(Castells / Castells)</i>
+  - ♋🏓 Patacó Game <i>(Patacó / Patacó)</i>
+  - ♋🎭 Els Pastorets Performance <i>(Los Pastorcillos / Els Pastorets)</i>
+  - ♋💃 Sardana Dance <i>(Sardana / Sardana)</i>
+  - ♋🎙️ Catalan Rumba Music <i>(Rumba Catalana / Rumba Catalana)</i>
+  - ♋🪕 Musical Instrument: Flabiol <i>(Flabiol / Flabiol)</i>
+  - ♋👘 Garb: Espadrilles & Barretina <i>(Alpargatas y Barretina / Espardenyes i Barretina)</i>
 - 🏰 Heritage of the Principality of Catalonia <i>(Principado de Cataluña / Principat de Catalunya)</i><br>
 <u><b>Andalusia - Regional Special:</b></u> 
 - 🦉 Concept: Duende <i>(Duende)</i>
@@ -279,7 +288,7 @@ Hej! Here's a glimpse into my experiences in resplendent Spain, which I visited 
 - ⛵ Jábega Boats <i>(Jábegas)</i>
 - 🏘️ Cortijos <i>(Cortijos)</i>
 - 🏘️ Andalusian Patios <i>(Patios Andaluces)</i>
-- 🏛️ Moorish Architecture <i>(Arquitectura Morisca)</i>
+- 🏛️ Moorish Architecture <i>(Arquitectura Andalusí)</i>
 - 🛠️ Taracea de Granada <i>(Taracea de Granada)</i>
 - 💃 Fandango Dance <i>(Fandango)</i>
 - 💃 Flamenco Dance <i>(Flamenco)</i>
@@ -288,32 +297,32 @@ Hej! Here's a glimpse into my experiences in resplendent Spain, which I visited 
 - 🪕 Musical Instrument: Gaita Gastoreña <i>(Gaita Gastoreña)</i>
 - 👘 Garb: Traje de Flamenca & Cordovan Hat <i>(Traje de Gitana y Sombrero Cordobés)</i>
 - 🧝 Legacy of Tartessians <i>(Tartesios)</i>
-- 🏰 Heritage of the Emirate of Granada <i>(Emirato de Granada / إمارة غرﻧﺎﻃﺔ)</i>
+- 🏰 Heritage of the Emirate of Granada <i>(Emirato de Granada / إمارة غرناطة)</i>
 
 
 
 <b>🎊 Authentic holidays & celebrations:</b>
-- National Day of Spain <i>(Fiesta Nacional de España)</i>. Month: October
-- Constitution Day of Spain <i>(Día de la Constitución Española)</i>. Month: December
-- La Tomatina <i>(La Tomatina)</i>. Month: August<br>
+- 🗽 National Day of Spain <i>(Fiesta Nacional de España)</i>. Month: October
+- 🗽 Constitution Day of Spain <i>(Día de la Constitución Española)</i>. Month: December
+- 🏃🏻 La Tomatina <i>(La Tomatina)</i>. Month: August<br>
 <u><b>Catalonia - Regional Special:</b></u>
-- Day of Books and Roses <i>(Día de San Jorge / Diada de Sant Jordi)</i>. Month: April
-- La Patum <i>(Patum de Berga / Patum de Berga)</i>. Month: May or June
-- National Day of Catalonia <i>(Día de Cataluña / Diada Nacional de Catalunya)</i>. Month: September
-- La Mercè <i>(Fiestas de la Merced / La Mercè)</i>. Month: September<br>
+- ♋🗽 Day of Books and Roses <i>(Día de San Jorge / Diada de Sant Jordi)</i>. Month: April
+- ♋🗽 National Day of Catalonia <i>(Día de Cataluña / Diada Nacional de Catalunya)</i>. Month: September
+- ♋🎪 La Patum <i>(Patum de Berga / Patum de Berga)</i>. Month: May or June
+- ♋🎪 La Mercè <i>(Fiestas de la Merced / La Mercè)</i>. Month: September<br>
 <u><b>Andalusia - Regional Special:</b></u> 
-- Seville Fair <i>(Feria de Abril de Sevilla)</i>. Month: April
-- Patios Festival of Córdoba <i>(Festival de los Patios Cordobeses)</i>. Month: May
-- Carnival of Cádiz <i>(Carnaval de Cádiz)</i>. Month: February
-- Málaga Fair <i>(Feria de Málaga)</i>. Month: August
+- 🎪 Seville Fair <i>(Feria de Abril de Sevilla)</i>. Month: April or May
+- 🎪 Patios Festival of Córdoba <i>(Festival de los Patios Cordobeses)</i>. Month: May
+- 🎪 Carnival of Cádiz <i>(Carnaval de Cádiz)</i>. Month: February or March
+- 🎪 Málaga Fair <i>(Feria de Málaga)</i>. Month: August
 
 
 <b>💐 National flower: </b>
-- Red Carnation <i>(Clavel Rojo)</i><br>
+- <b>Red Carnation <i>(Clavel Rojo)</i><br></b>
 <u><b>Catalonia - Regional Special:</b></u> 
-- Weaver's Broom <i>(Retama / Ginesta)</i><br>
+- Weaver's Broom <i>(Retama de Olor / Ginesta)</i><br>
 <u><b>Andalusia - Regional Special:</b></u> 
-- Wide-Leaved Iris <i>(Iris Planifolia)</i>
+- Wide-Leaved Iris <i>(Lirio de Invierno)</i>
 
 
 <b>🦉 Local wisdom:</b> "Even if a monkey dresses in silk, it remains a monkey." / <i>"Aunque la mona se vista de seda, mona se queda."</i> —  Spanish proverb
