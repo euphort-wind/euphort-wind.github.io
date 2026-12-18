@@ -140,7 +140,7 @@ Hej! Here's a glimpse into my experiences in the blessed Vatican, which I visite
 
 <b>🦉 Local wisdom:</b> "All the darkness in the world cannot extinguish the light of a single candle."  / <i>"Omnes tenebrae in mundo non possunt lucem unius candelae extinguere."</i> — St. Francis of Assisi  
 
-<b>👨‍🎓 The oldest university:</b> The Pontifical Gregorian University <i>(Pontificia Universitas Gregoriana)</i>, Rome (Holy See), est. 1551. 
+<b>👨‍🎓 The oldest university:</b> The Pontifical Gregorian University <i>(Pontificia Universitas Gregoriana)</i>, Holy See, est. 1551. 
 
 {{< gallery album="vatican" crop_options="150x150" >}}
    

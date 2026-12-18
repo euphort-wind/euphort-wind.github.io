@@ -83,8 +83,8 @@ Hej! Here's a glimpse into my experiences in tranquil Slovenia, which I visited 
     - Kieselstein Castle <i>(Grad Khislstein)</i>
     - Kranj Main Square <i>(Glavni Trg Kranja)</i>
     - Kokra River Canyon <i>(Kanjon Reke Kokre)</i>
-    - Prešeren Memorial Museum <i>(Prešernova Hiša)</i>
     - St. Kancijan’s Church <i>(Cerkev Sv. Kancijana)</i>
+    - Prešeren Memorial Museum <i>(Prešernova Hiša)</i>
     - St. Mary of the Rosary Church <i>(Cerkev Matere Božje Roženvenske)</i>
     - Tunnels beneath Kranj Old Town <i>(Rovi pod Starim Kranjem)</i>
 3. Bled

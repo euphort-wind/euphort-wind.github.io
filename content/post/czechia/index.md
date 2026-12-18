@@ -144,7 +144,7 @@ Hej! Here's a glimpse into my experiences in legendary Czech Republic, which I v
 - 🍰 Ovocné Knedlíky <i>(Ovocné Knedlíky)</i>
 - 🍰 Žloutkové Řezy <i>(Žloutkové Řezy)</i>
 - 🧀 Hermelín Cheese <i>(Hermelín)</i>
-- 🥫 Czech Dill Sauce (Koprová Omáčka) 
+- 🥫 Czech Dill Sauce <i>(Koprová Omáčka)</i>
 - 🍶 Czech Herbal Bitter <i>(Brand: "Becherovka")</i>
 - 🍶 Czech Herbal Soda <i>(Brand: "Kofola")</i>
 - 🍶 Czech Lager Beer <i>(Brands: "Pilsner Urquell", "Staropramen", "Gambrinus")</i>

@@ -556,7 +556,7 @@ Hej! Here's a glimpse into my experiences in magical Italy, which I visited in 2
 <u><b>Lombardy - Regional Special:</b></u>
 - ⛩️ Camunian Rose Rocks <i>(Rosa Camuna / Roeusa Camuna)</i> 
 - 🏛️ Futurist Architecture <i>(Architettura Futurista / Architetura Futurista)</i>
-- 🏛️ Novecento Architecture (Architettura del Novecento / Architetura del Noeuvcent)
+- 🏛️ Novecento Architecture <i>(Architettura del Novecento / Architetura del Noeuvcent)</i>
 - 🎨 Futurist Painting <i>(Pittura Futurista / Pitura Futurista)</i>
 - 🎨 Spatial Painting <i>(Pittura Spaziale / Pitura Spazziala)</i>
 - 🛠️ Cremona Violinmaking <i>(Liuteria Cremonese / Liüteria Cremonesa)</i>

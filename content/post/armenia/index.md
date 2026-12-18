@@ -229,7 +229,7 @@ Hej! Here's a glimpse into my experiences in welcoming Armenia, which I visited 
 - 👑 Title of Armenian Pontiff <i>(Ամենայն Հայոց Կաթողիկոս)</i>
 - ⛩️ Khachkars <i>(Խաչքարեր)</i>
 - ⛩️ Pulpulaks <i>(Պուլպուլակներ)</i>
-- 🚗 Armenian Vans (Brand: "ErAZ")
+- 🚗 Armenian Vans <i>(Brand: "ErAZ")</i>
 - 🏘️ Armenian Churches <i>(Հայկական Եկեղեցիներ)</i>
 - 🏘️ Glkhatun Houses <i>(Գլխատներ)</i>
 - 🛠️ Armenian Carpet Crafting <i>(Հայկական Գորգագործություն)</i>

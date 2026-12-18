@@ -66,11 +66,11 @@ Hej! Here's a glimpse into my experiences in resplendent Spain, which I visited 
     - Casa Batlló <i>(Casa Batlló)</i>
     - La Rambla Street <i>(La Rambla)</i>
     - Gothic Quarter <i>(Barrio Gótico)</i>
-    - Montjuïc Castle <i>(Castillo de Montjuïc)</i>
+    - Palau Nacional <i>(Palacio Nacional)</i>
     - Picasso Museum <i>(Museo Picasso)</i>
+    - Montjuïc Castle <i>(Castillo de Montjuïc)</i>
     - Plaça de Catalunya <i>(Plaza de Cataluña)</i>
     - Magic Fountain of Montjuïc <i>(Fuente Mágica de Montjuïc)</i>
-    - Palau Nacional <i>(Palacio Nacional)</i>
     - Santa Maria del Mar <i>(Basílica de Santa María del Mar)</i>
     - Barcelona Cathedral <i>(Catedral de la Santa Cruz y Santa Eulalia)</i>
     - Basílica de la Sagrada Família <i>(Basílica de la Sagrada Familia)</i>
@@ -99,13 +99,13 @@ Hej! Here's a glimpse into my experiences in resplendent Spain, which I visited 
     - El Cenachero Monument <i>(El Cenachero)</i> 
     - Alcazaba of Málaga <i>(Alcazaba de Málaga)</i>
     - Calle Larios <i>(Calle Marqués de Larios)</i>
+    - Castillo de Gibralfaro <i>(Castillo de Gibralfaro)</i>
     - Museo Picasso Málaga <i>(Museo Picasso Málaga)</i>
     - La Malagueta <i>(Plaza de Toros de La Malagueta)</i>
     - Mercado de Atarazanas <i>(Mercado de Atarazanas)</i>
     - Málaga Roman Theatre <i>(Teatro Romano de Málaga)</i>
     - Málaga City Hall <i>(Casa Consistorial de Málaga)</i>
     - Episcopal Palace of Málaga <i>(Palacio Episcopal)</i>
-    - Castillo de Gibralfaro <i>(Castillo de Gibralfaro)</i>
     - Plaza de la Constitución <i>(Plaza de la Constitución)</i>
 {{< /spoiler >}}
 
@@ -216,7 +216,7 @@ Hej! Here's a glimpse into my experiences in resplendent Spain, which I visited 
 - 🕵️ The Invisible Guest <i>(Contratiempo)</i>. Year: 2017. Genre: thriller
 - 🕵️ Under Therapy <i>(Bajo Terapia)</i>. Year: 2023. Genre: drama / comedy
 - 🕵️ Shades <i>(Matices)</i>. Year: 2025. Genre: thriller (series)
-- 🕵️ The Body <i>(El Cuerpo)</i>. Year: 2012. Genre: thriller
+- 🕵️ The Body <i>(El Cuerpo)</i>. Year: 2012. Genre: thriller / drama
 - 🕵️ The Machinist <i>(El Maquinista)</i>. Year: 2004. Genre: thriller
 - 🕵️ The Platform <i>(El Hoyo)</i>. Year: 2019. Genre: thriller / horror
 - 👾 Klaus <i>(Klaus)</i>. Year: 2019. Genre: animation / comedy 
@@ -253,7 +253,7 @@ Hej! Here's a glimpse into my experiences in resplendent Spain, which I visited 
   - 🏺 Falcata Swords <i>(Falcatas)</i>
   - 🛠️ Iberian Sculpture <i>(Escultura Ibérica)</i>
 - 🧝 Legacy of Celtiberians <i>(Celtíberos)</i>
-- 👲 Legacy of Visigoths (Visigodos / 𐍅𐌹𐍃𐌹𐌲𐌿𐍄𐌸𐌹𐌿𐌳𐌰)
+- 👲 Legacy of Visigoths <i>(Visigodos / 𐍅𐌹𐍃𐌹𐌲𐌿𐍄𐌸𐌹𐌿𐌳𐌰)</i>
 - 🏰 Heritage of the Visigothic Kingdom <i>(Reino Visigodo / 𐍅𐌹𐍃𐌹𐌲𐌿𐍄𐌸𐌹𐌿𐌳𐌰 𐌸𐌹𐌿𐌳𐌹𐌽𐌰𐍃𐍃𐌿𐍃)</i>
   - 🕯️ Arianism <i>(Arrianismo / 𐌰𐌹𐌺𐌺𐌻𐌴𐍃𐌾𐍉)</i> 
   - 🏺 Visigothic Eagle-Shaped Fibulae <i>(Fíbulas Aquiliformes / 𐍆𐌹𐌱𐌿𐌻𐌰𐌴)</i>

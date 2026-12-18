@@ -380,7 +380,7 @@ Hej! Below are some notes on what I tasted, saw, and listened to in Russia.
     - 🈳🥙 Ossetian Pie with Beans <i>(Осетинский Пирог с Фасолью / Хъæдурджын)</i>
 - 🈳🍲 Lyvzha <i>(Лывжа / Лывзæ)</i>
 - 🈳🥘 Ossetian Dzykka <i>(Дзыкка / Дзыкка)</i>
-- 🈳🥫 Tsakhdon Sauce (Цахтон / Цæхдон)
+- 🈳🥫 Tsakhdon Sauce <i>(Цахтон / Цæхдон)</i>
 - 🈳🍶 Ossetian Beer <i>(Осетинское Пиво / Бæгæны)</i>
 
 

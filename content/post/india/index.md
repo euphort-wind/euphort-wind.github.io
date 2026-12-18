@@ -176,8 +176,8 @@ Hej! Here's a glimpse into my experiences in contrasting and spectacular India, 
 - 🏰 Heritage of the Maurya Empire <i>(मौर्यसाम्राज्य / मौर्यसाम्राज्यम्)</i>
 - 🏰 Heritage of the Gupta Empire <i>(गुप्त राजवंश / गुप्त)</i>
 - 🏰 Heritage of the Chola Empire <i>(चोल साम्राज्य / இடைக்காலச் சோழர்கள்)</i>
-- 🏰 Heritage of the Delhi Sultanate (दिल्ली सल्तनत / سلطنت دهلی)
-- 🏰 Heritage of the Mughal Empire (मुग़ल साम्राज्य / گورکانیان)
+- 🏰 Heritage of the Delhi Sultanate <i>(दिल्ली सल्तनत / سلطنت دهلی)</i>
+- 🏰 Heritage of the Mughal Empire <i>(मुग़ल साम्राज्य / گورکانیان)</i>
 - 🏰 Heritage of the Maratha Empire <i>(मराठा साम्राज्य)</i><br>
 <u><b>Karnataka - Regional Special:</b></u> 
 - 👲 Culture of Kannadigas <i>(कन्नड़ लोग / ಕನ್ನಡಿಗರು)</i>
