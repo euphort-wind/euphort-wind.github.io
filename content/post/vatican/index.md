@@ -123,15 +123,15 @@ Hej! Here's a glimpse into my experiences in the blessed Vatican, which I visite
 - 🗽 Holy Week <i>(Hebdomada Sancta)</i>. Month: March or April
 - 🗽 Good Friday <i>(Feria Sexta in Passione Domini)</i>. Month: March or April
 - 🗽 Easter <i>(Pascha)</i>. Month: March or April
-- 💃 Swiss Guard Swearing-in <i>(Iusiurandum Custodiae Helveticae Pontificiae)</i>. Month: May
 - 🗽 Ascension of Christ <i>(Ascensio Domini)</i>. Month: May or June
 - 🗽 Pentecost <i>(Pentecostes)</i>. Month: May or June
-- 🗽 Corpus Christi <i>(Sanctissimi Corporis et Sanguinis Christi)</i>. Month: May or June
+- 🗽 Corpus Christi <i>(Corporis et Sanguinis Christi)</i>. Month: May or June
 - 🗽 Saints Peter and Paul <i>(Sanctorum Petri et Pauli Apostolorum)</i>. Month: June
 - 🗽 Assumption of Mary <i>(Assumptio Beatae Mariae Virginis)</i>. Month: August
 - 🗽 All Saints' Day <i>(Omnium Sanctorum)</i>. Month: November
-- 🗽 Immaculate Conception <i>(Immaculata Conceptio Beatae Mariae Virginis)</i>. Month: December
+- 🗽 Immaculate Conception <i>(Immaculata Conceptio)</i>. Month: December
 - 🗽 Christmas <i>(Dies Natalis Christi)</i>. Month: December
+- 💃 Swiss Guard Swearing-in <i>(Iusiurandum Custodiae Helveticae)</i>. Month: May
 
 
 <b>💐 National flower: </b> 
