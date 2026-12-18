@@ -82,13 +82,13 @@ Hej! Here's a glimpse into my experiences in tranquil Slovenia, which I visited 
     - Kranj Old Town <i>(Staro Mestno Jedro)</i>
     - Kieselstein Castle <i>(Grad Khislstein)</i>
     - Kranj Main Square <i>(Glavni Trg Kranja)</i>
-    - Kokra River Canyon <i>(Kanjon Reke Kokra)</i>
+    - Kokra River Canyon <i>(Kanjon Reke Kokre)</i>
     - Prešeren Memorial Museum <i>(Prešernova Hiša)</i>
     - St. Kancijan’s Church <i>(Cerkev Sv. Kancijana)</i>
     - St. Mary of the Rosary Church <i>(Cerkev Matere Božje Roženvenske)</i>
     - Tunnels beneath Kranj Old Town <i>(Rovi pod Starim Kranjem)</i>
 3. Bled
-    - Bled Lake <i>(Blejsko Jezero)</i>
+    - Lake Bled <i>(Blejsko Jezero)</i>
     - Bled Castle <i>(Blejski Grad)</i>
     - Straža Bled <i>(Straža Bled)</i> 
     - Villa Zlatorog <i>(Vila Zlatorog)</i>
@@ -132,7 +132,7 @@ Hej! Here's a glimpse into my experiences in tranquil Slovenia, which I visited 
 - 🍰 Prekmurska Gibanica <i>(Prekmurska Gibanica)</i>
 - 🧀 Bovec Cheese <i>(Bovški Sir)</i> 
 - 🫓 Belokranjska Pogača <i>(Belokranjska Pogača)</i>
-- 🍶 Brinjevec <i>(Brands: "Berryshka", "Dobrote Dolenjske")</i></br>
+- 🍶 Brinjevec <i>(Brands: "Berryshka", "Dobrote Dolenjske")</i><br>
 <u><b>Upper Carniola - Regional Special:</b></u> 
 - 🥓 Carniolan Sausage <i>(Kranjska Klobasa)</i>
 - 🍰 Blejska Kremšnita <i>(Blejska Kremšnita)</i>
@@ -155,26 +155,34 @@ Hej! Here's a glimpse into my experiences in tranquil Slovenia, which I visited 
 - 🎑 Kurentija Ritual <i>(Kurentija)</i>
 - 🎑 Laufarija Ritual <i>(Laufarija)</i>
 - 💃 Štajeriš Dance <i>(Štajeriš)</i>
-- Narodnozabavna Glasba Music <i>(Narodnozabavna Glasba)</i>
+- 🎙️ Narodnozabavna Music <i>(Narodnozabavna Glasba)</i>
 - 👘 Garb: Gorenjska Avba <i>(Gorenjska Avba)</i> 
 - 🧝 Legacy of Taurisci <i>(Tavriski)</i> 
 - 👲 Legacy of Carantanians <i>(Karantanci)</i> 
-- 🏰 Heritage of the Carantanian Principality <i>(Karantanija / *Korǫtanъ)</i>
-<br>
+- 🏰 Heritage of the Carantanian Principality <i>(Karantanija / *Korǫtanъ)</i><br>
 <u><b>Upper Carniola - Regional Special:</b></u> 
 - ⛵ Bled Pletna Boats <i>(Pletne)</i><br>
 <u><b>Central Slovenia - Regional Special:</b></u>
-- 🏛️ Plecnik-Style Architecture <i>(Թամանյանական Ոճ)</i><br>
+- 🏛️ Plečnik-Style Architecture <i>(Plečnikova Arhitektura)</i><br>
+
 
 <b>🎊 Authentic holidays & celebrations:</b>
-- Statehood Day of Slovenia <i>(Dan Državnosti)</i>. Month: June 
-- Kurentovanje Carnival <i>(Kurentovanje)</i>. Month: February or March
-- Prešeren Day <i>(Prešernov Dan)</i>. Month: February
-- Maritime Day <i>(Dan Pomorstva)</i>. Month: March
-
+- 🎪 Kurentovanje Carnival <i>(Kurentovanje)</i>. Month: February or March
+- 🗽 Prešeren Day <i>(Prešernov Dan)</i>. Month: February
+- 🗽 Statehood Day of Slovenia <i>(Dan Državnosti)</i>. Month: June 
+- 🗽 Independence and Unity Day <i>(Dan Samostojnosti in Enotnosti)</i>. Month: December<br>
+<u><b>Upper Carniola - Regional Special:</b></u> 
+- 🎪 Bled Days <i>(Blejski Dnevi in Blejska Noč)</i>. Month: July
+- 🎪 Škofja Loka Historial <i>(Škofja Loka Historial)</i>. Month: June
+- 🫕 Radovljica Chocolate Festival <i>(Festival Čokolade)</i>. Month: April 
+<br>
+<u><b>Central Slovenia - Regional Special:</b></u> 
+- 🎪 Dragon Carnival <i>(Zmajev Karneval)</i>. Month: February or March
+- 🎪 LUV Fest <i>(LUV Fest)</i>. Month: February to March
+- 🗽 Ljubljana City Day <i>(Praznik Ljubljane)</i>. Month: May
 
 <b>💐 National flower: </b>
-- Red Carnation <i>(Rdeči Nagelj)</i>
+- <b>Red Carnation <i>(Rdeči Nagelj)</i></b>
 
 
 <b>🦉 Local wisdom:</b> "A hungry crow doesn't care about the scarecrow."  / <i>"Lačna vrana se ne zmeni za strašilo."</i> —  Slovenian proverb

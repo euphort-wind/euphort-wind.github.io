@@ -78,7 +78,7 @@ Hej! Here's a glimpse into my experiences in lush North Macedonia, which I visit
     - Museum of the Macedonian Struggle <i>(Музеј на Македонската Борба)</i>
 2. Ohrid
     - Upper Gate <i>(Горна Порта)</i>
-    - Ohrid Lake <i>(Охридско Езеро)</i>
+    - Lake Ohrid <i>(Охридско Езеро)</i>
     - Ohrid Plane Tree <i>(Охридски Чинар)</i>
     - Samuel's Fortress <i>(Самуилова Тврдина)</i>
     - Robev Family House <i>(Куќата на Робевци)</i>

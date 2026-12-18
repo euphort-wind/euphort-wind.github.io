@@ -71,7 +71,7 @@ Hej! Here's a glimpse into my experiences in contrasting and spectacular India, 
     - Pattadakal Complex <i>(पट्टडकल मंदिर समूह)</i>
     - Badami Fort <i>(बादामी किला)</i>
     - Sri Bhootanaatha Gudi <i>(भूतनाथ मन्दिर समूह)</i>
-    - Agastya Lake <i>(अगस्त्य झील)</i>
+    - Lake Agastya <i>(अगस्त्य झील)</i>
 3. Vijayapura
     - Bara Kaman <i>(बारा कमान)</i>
     - Gol Gumbaz <i>(गोल गुम्बज)</i>

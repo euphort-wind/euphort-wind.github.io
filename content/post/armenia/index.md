@@ -115,14 +115,14 @@ Hej! Here's a glimpse into my experiences in welcoming Armenia, which I visited 
     - Gavazan Swinging Column <i>(Գավազան)</i>
     - Great Hermitage of Tatev <i>(Տաթևի Մեծ Անապատ)</i>
 8. Sevan  
-    - Sevan Lake <i>(Սևանա Լիճ)</i>
+    - Lake Sevan <i>(Սևանա Լիճ)</i>
     - Sevanavank <i>(Սևանավանք)</i>
     - Hayravank Monastery <i>(Հայրավանք)</i>
     - Sevan Writers' House <i>(Սևանի Գրողների Տուն)</i>
     - Sevan Botanical Garden <i>(Սևանի Բուսաբանական Այգի)</i>
 9. Dilijan 
     - Haghartsin Monastery <i>(Հաղարծին)</i>
-    - Parz Lake <i>(Պարզ Լիճ)</i>
+    - Lake Parz <i>(Պարզ Լիճ)</i>
     - Goshavank Monastery <i>(Գոշավանք)</i>
     - Mimino Statue <i>(Միմինո Հուշարձան)</i>
     - Sharambeyan Street <i>(Շարամբեյան Փողոց)</i>

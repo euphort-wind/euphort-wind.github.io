@@ -101,7 +101,7 @@ Hej! I’m sharing a glimpse into my life in charming Sweden. I have been living
     - Nolhaga Park <i>(Nolhaga Park)</i>
     - Alingsås Museum <i>(Alingsås Museum)</i>
     - Nolhaga Palace <i>(Nolhaga Slott)</i>
-    - Mjörn Lake <i>(Mjörn)</i>
+    - Lake Mjörn <i>(Mjörn)</i>
     - Alingsås City Hall <i>(Alingsås Rådhus)</i>
     - Christinae Church <i>(Christinae Kyrka)</i>
     - Plantaget Park <i>(Plantaget)</i>

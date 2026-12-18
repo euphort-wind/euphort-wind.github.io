@@ -93,7 +93,7 @@ Hej! Here's a glimpse into my experiences in majestic Lithuania, which I visited
 3. Trakai
     - Trakai Island Castle <i>(Trakų Salos Pilis)</i>
     - Karaites' Street <i>(Karaimų Gatvė)</i>
-    - Galvė Lake <i>(Galvės Ežeras)</i>
+    - Lake Galvė <i>(Galvės Ežeras)</i>
     - Trakai Kenesa <i>(Trakų Kenesa)</i>
     - Trakai Basilica <i>(Trakų Bazilika)</i>
     - Užutrakis Manor Estate <i>(Užutrakio Dvaro Sodyba)</i>

@@ -96,7 +96,7 @@ Hej! Here's a glimpse into my experiences in vibrant Cyprus, which I visited in 
     - Limassol District Archaeological Museum <i>(Αρχαιολογικό Μουσείο Επαρχίας Λεμεσού)</i>
 5. Larnaca
     - Kamares Aqueduct <i>(Υδραγωγείο Καμάρες)</i>
-    - Larnaca Salt Lake <i>(Αλυκή Λάρνακας)</i>
+    - Salt Lake Larnaca <i>(Αλυκή Λάρνακας)</i>
     - Finikoudes Promenade <i>(Φοινικούδες)</i>
     - Mackenzie Beach <i>(Παραλία Μακένζι)</i>
     - Hala Sultan Tekke <i>(Τεκκές Χαλά Σουλτάνας)</i>

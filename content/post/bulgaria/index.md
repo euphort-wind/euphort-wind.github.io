@@ -110,7 +110,7 @@ Hej! Here's a glimpse into my experiences in spectacular Bulgaria, which I visit
     - St. Atanasii Veliki Church <i>(Храм Св. Атанасий Велики)</i>
 6. Pomorie
     - Salt Museum <i>(Музей на Солта)</i>
-    - Pomorie Lake <i>(Поморийско Езеро)</i>
+    - Lake Pomorie <i>(Поморийско Езеро)</i>
     - Open-Air Mud Bath <i>(Безплатни Кални Бани)</i>
     - Monastery of St. George <i>(Манастир Свети Георги)</i>
     - Historical Museum of Pomorie <i>(Исторически Музей)</i>

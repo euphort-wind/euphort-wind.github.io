@@ -18,7 +18,7 @@ gallery_item:
   caption: Fiagdon Village
 - album: russia
   image: 2xbannoye.jpeg
-  caption: Bannoye Lake
+  caption: Lake Bannoye 
 - album: russia
   image: 5mgn.jpeg
   caption: Magnitogorsk
@@ -98,8 +98,8 @@ Hej! Below are some notes on what I tasted, saw, and listened to in Russia.
     - Ascension Cathedral <i>(Храм Вознесения Господня)</i>
     - Magnitogorsk Museum <i>(Магнитогорский Краеведческий Музей)</i>
 4. Yakty-Kul (Abzelilovsky)
-    - Bannoye Lake <i>(Озеро Банное)</i>
-    - Sabakty Lake <i>(Озеро Чебачье)</i>
+    - Lake Bannoye <i>(Озеро Банное)</i>
+    - Lake Sabakty <i>(Озеро Чебачье)</i>
     - Metallurg Ski-Center <i>(ГЛЦ "Металлург")</i>
     - Yakty-Kul Sanatorium <i>(Санаторий "Якты-Куль")</i>
     - Yubileiny Sanatorium  <i>(Санаторий "Юбилейный")</i>
@@ -210,7 +210,7 @@ Hej! Below are some notes on what I tasted, saw, and listened to in Russia.
     - Drinking Gallery of Source No. 4 <i>(Питьевая Галерея Источника № 4)</i> 
 17. Pyatigorsk
     - Tsvetnik Park <i>(Парк "Цветник")</i> 
-    - Proval Lake <i>(Озеро Провал)</i> 
+    - Lake Proval <i>(Озеро Провал)</i> 
     - Aeolian Harp <i>(Эолова Арфа)</i> 
     - Mount Mashuk <i>(Гора Машук)</i>
     - Kirov Avenue <i>(Проспект Кирова)</i>
@@ -236,7 +236,7 @@ Hej! Below are some notes on what I tasted, saw, and listened to in Russia.
 20. Nalchik
     - Narzan Valley <i>(Долина Нарзанов)</i>
     - Green Theatre <i>(Зелёный Театр)</i>
-    - Kurortnoye Lake <i>(Курортное Озеро)</i>
+    - Lake Kurortnoye <i>(Курортное Озеро)</i>
     - Medovy Waterfalls <i>(Медовые Водопады)</i>
     - Atazhukinsky Garden <i>(Атажукинский Сад)</i>
     - Sosruko Restaurant <i>(Ресторан "Сосруко")</i>
