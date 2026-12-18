@@ -191,7 +191,7 @@ Hej! Here's a glimpse into my experiences in legendary Czech Republic, which I v
 - 🏰 Heritage of Great Moravia <i>(Velkomoravská Říše / Ⰿⱁⱃⰰⰲⰰ)</i>
   - 🐦‍🔥 Legend of Svatopluk’s Three Twigs <i>(Svatoplukovy Tři Pruty / Ⱄⰲⰰⱅⱁⱂⰾⱆⰽⱁⰲⱏⰹ Ⱅⱃⰵ Ⱂⱃⱆⱅⱏ)</i>
   - 🏺 Great Moravian Axe-Shaped Ingots <i>(Moravské Sekerovité Hřivny / Ⰳⱃⰻⰲⱐⱀⱏⰹ)</i>
-  - 🛠️ Great Moravian Jewelry <i>(Velkomoravské Šperkařství / Ⰲⰵⰾⱐⰽⱁⰿⱁⱃⰰⰲⱐⱄⰽⱁ Ⱉⱂⰵⱃⰽⰰⱃⱐⱄⱅⰲⱁ)</i>
+  - 🛠️ Great Moravian Jewelry Crafting <i>(Velkomoravské Šperkařství / Ⰲⰵⰾⱐⰽⱁⰿⱁⱃⰰⰲⱐⱄⰽⱁ Ⱉⱂⰵⱃⰽⰰⱃⱐⱄⱅⰲⱁ)</i>
   - 🏛️ Great Moravian Sacral Architecture <i>(Velkomoravská Sakrální Architektura / Ⱈⱃⰰⰿⱏ)</i>
   - 👘 Garb: Gombíky <i>(Gombíky / Ⰳⱁⰿⰱⰹⰽⱏ)</i>
 - 🏰 Heritage of the Duchy of Bohemia <i>(České Knížectví / Ducatus Bohemiæ)</i>

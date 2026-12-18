@@ -332,7 +332,7 @@ Hej! Here's a glimpse into my experiences in graceful Greece, which I visited in
   - 🏺 Stirrup Jars <i>(Μινωικοί Ψευδόστομοι Αμφορείς)</i>
   - 🏛️ Minoan Architecture <i>(Μινωική Αρχιτεκτονική)</i>
   - 🛠️ Minoan Pottery <i>(Μινωική Κεραμική)</i>
-  - 🛠️ Minoan Jewellery <i>(Μινωικά Κοσμήματα)</i>
+  - 🛠️ Minoan Jewelry Crafting <i>(Μινωικά Κοσμήματα)</i>
   - 🎨 Minoan Painting <i>(Μινωική Ζωγραφική)</i>
   - 🏃🏻 Bull-Leaping Tradition <i>(Ταυροκαθάψια)</i> 
   - 🏓 Knossos Board Game <i>(Ζατρίκιον)</i>

@@ -148,7 +148,8 @@ Hej! Here's a glimpse into my experiences in majestic Kyrgyzstan, which I visite
   - 👑 Title of Gunmo <i>(Гунмо)</i>
   - ⛩️ Issyk-Kul Petroglyph Stones <i>(Ысык-Көлдүн Петроглифтери)</i>
   - 🛠️ Wusun Goldsmithing <i>(Усун Зергерчилиги)</i>
-
+- 👲 Legacy of Chigils <i>(Чигил)</i> 
+- 👲 Legacy of Tukhsi <i>(Тухси)</i>
 
 <b>🎊 Authentic holidays & celebrations:</b>
 - Independence Day of Kyrgyzstan <i>(Кыргыз Республикасынын көз Карандысыздыгынын Күнү)</i>. Month: August<br>

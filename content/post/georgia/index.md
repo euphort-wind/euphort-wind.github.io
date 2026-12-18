@@ -204,7 +204,7 @@ Hej! Here's a glimpse into my experiences in resplendent Georgia, which I visite
 - 🏺 Kantsi Drinking Horns <i>(ყანწები)</i>
 - 🏺 Khanjali Daggers <i>(ხანჯლები)</i>
 - 🛠️ Qvevri-Based Wine Production <i>(ქვევრის ღვინო)</i>
-- 🛠️ Minankari Jewelry <i>(მინანკარი)</i>
+- 🛠️ Minankari Jewelry Crafting <i>(მინანკარი)</i>
 - 🎨 Lurji Supra Tablecloth-Printing <i>(ლურჯი სუფრა)</i>
 - 🎨 Khevsurian Wool Embroidery <i>(ხევსურული შალის ქარგულობა)</i>
 - 🏃🏻 Chidaoba Wrestling Tradition <i>(ჩიდაობა)</i>

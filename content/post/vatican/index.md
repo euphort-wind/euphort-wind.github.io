@@ -83,7 +83,7 @@ Hej! Here's a glimpse into my experiences in the blessed Vatican, which I visite
 
 
 <b>🍽️ Local food & drinks: </b>
-- 🥘 Vatican Baked Pasta <i>(Pasta Vaticana in Furno Cocta)</i>
+- 🥘 Vatican Baked Pasta <i>(Pasta Vaticana in Furno)</i>
 - 🥘 Pasta alla Papalina <i>(Pasta Pontificia)</i>
 - 🫓 Grissini <i>(Baculi Panis)</i>
 - 🫓 Sacramental Bread <i>(Hostia)</i>
@@ -122,7 +122,7 @@ Hej! Here's a glimpse into my experiences in the blessed Vatican, which I visite
 - 🗽 Palm Sunday <i>(Dominica in Palmis)</i>. Month:  March or April
 - 🗽 Holy Week <i>(Hebdomada Sancta)</i>. Month: March or April
 - 🗽 Good Friday <i>(Feria Sexta in Passione Domini)</i>. Month: March or April
-- 🗽 Easter <i>(Pascha)</i>. Month: March or April
+- 🗽 Easter Sunday <i>(Pascha)</i>. Month: March or April
 - 🗽 Ascension of Christ <i>(Ascensio Domini)</i>. Month: May or June
 - 🗽 Pentecost <i>(Pentecostes)</i>. Month: May or June
 - 🗽 Corpus Christi <i>(Corporis et Sanguinis Christi)</i>. Month: May or June
