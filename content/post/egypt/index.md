@@ -159,7 +159,7 @@ Hej! Here's a glimpse into my experiences in timeless Egypt, which I visited in 
   - 🛐🏺 Coptic Cross Amulets <i>(<bdi style="direction: rtl;">الصليب القبطى</bdi> / Ⲥⲧⲁⲩⲣⲟⲥ)</i>
   - 🛐🎨 Coptic Icon Painting <i>(<bdi style="direction: rtl;">رسم الأيقونات القبطية</bdi> / Ⲧⲉⲭⲛⲏ ⲛ̀ⲧⲉ Ⲛⲓⲕⲱⲛ)</i>
   - 🛐🎨 Coptic Textile Weaving <i>(<bdi style="direction: rtl;">حياكة النسيج القبطي</bdi> / Ⲡⲓϩⲱⲧ Ⲛ̀ⲣⲉⲙⲛ̀ⲭⲏⲙⲓ)</i>
-  - 🛐🎑 Altar Lot Papal Election Ritual <i>(<bdi style="direction: rtl;">القرعة الهيكلية</bdi> / Ⲡⲓⲕⲗⲏⲣⲟⲥ ⲛ̀ⲧⲉ Ⲡⲓⲙⲁⲛⲉⲣϣⲱⲟⲩϣⲓ)</i>
+  - 🛐🎑 Altar Lot Papal Election Ritual <i>(<bdi style="direction: rtl;">القرعة الهيكلية</bdi> / Ⲡⲓⲕⲗⲏⲣⲟⲥ)</i>
   - 🛐🎑 Tasbeha Ritual <i>(<bdi style="direction: rtl;">تسبحة</bdi> / Ⲯⲁⲗⲙⲱⲇⲓⲁ)</i>
   - 🛐🎙️ Coptic Chant <i>(<bdi style="direction: rtl;">الألحان القبطية</bdi> / Ⲯⲁⲗⲙⲟⲥ Ⲛ̀ⲭⲏⲙⲓ)</i>
   - 🛐🎙️ Taraneem Music <i>(<bdi style="direction: rtl;">ترانيم</bdi> / Ⲛⲓϩⲩⲙⲛⲟⲥ)</i>
