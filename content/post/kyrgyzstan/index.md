@@ -141,7 +141,7 @@ Hej! Here's a glimpse into my experiences in majestic Kyrgyzstan, which I visite
 - 🥲 Heaven Is Beneath Mother's Feet <i>(Бейиш - Эненин Таманында)</i>. Year: 2024. Genre: road movie / drama
 - 🥲 Farewell <i>(Шамчырак)</i>. Year: 2012. Genre: short / drama
 - 🥲 51+ <i>(51+)</i>. Year: 2020. Genre: short / drama
-- 🕵️ Revenge <i>(Өч)</i>. Year: 2023. Genre: thriller
+- 🕵️ Revenge <i>(Өч)</i>. Year: 2023. Genre: thriller / drama
 
 
 <b>🪔 Authentic features:</b>
