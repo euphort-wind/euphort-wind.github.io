@@ -163,7 +163,7 @@ Hej! Here's a glimpse into my experiences in contrasting and spectacular India, 
 - 🏛️ Nagara Architecture <i>(नागर शैली)</i>
 - 🏛️ Indo-Saracenic Architecture <i>(इंडो-सारासेनिक वास्तुकला)</i>
 - 🎨 Madhubani Painting <i>(मधुबनी चित्रकला)</i>
-- 🎨 Kalamkari Textile <i>(कलमकारी)</i>
+- 🎨 Kalamkari Textile Weaving <i>(कलमकारी)</i>
 - 🏃🏻 Yoga Tradition <i>(योग)</i>
 - 🏓 Gillidanda Game <i>(गिल्ली डंडा)</i>
 - 🏓 Kho Kho Game <i>(खो-खो)</i>

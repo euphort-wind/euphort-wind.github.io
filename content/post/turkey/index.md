@@ -280,7 +280,7 @@ Hej! Here's a glimpse into my experiences in magnificent Türkiye, which I visit
 - 🏰 Heritage of the Hittite Empire <i>(Hitit İmparatorluğu / 𒄩𒀜𒌅𒊭)</i>
 - 🏰 Heritage of the Kingdom of Lydia <i>(Lidya / 𐤮𐤱𐤠𐤭𐤣𐤠)</i>
 - 🏰 Heritage of the Seljuk Sultanate of Rum <i>(Anadolu Selçukluları / <bdi style="direction: rtl;">سلجوقیان روم</bdi>)</i>
-  - 🏛️ Anatolian Seljuk Architecture <i>(Anadolu Selçuklu Mimarisi / <bdi style="direction: rtl;">معماریِ سلاجقهٔ روم</bdi>)</i>
+  - 🏛️ Anatolian Seljuk Architecture <i>(Anadolu Selçuklu Mimarisi / <bdi style="direction: rtl;">معماریِ سلاجقهٔ</bdi>)</i>
   - 🛠️ Kündekâri Woodcarving <i>(Kündekâri  / <bdi style="direction: rtl;">هنرِ کندکاری</bdi>)</i> 
   - 🎑 Mevlevi Sema Ritual <i>(Mevlevi Sema / <bdi style="direction: rtl;">سماعِ مولوی</bdi>)</i>
 - 🏰 Heritage of the Ottoman Empire <i>(Osmanlı İmparatorluğu / <bdi style="direction: rtl;">دولت علیهٔ عثمانیه</bdi>)</i>
