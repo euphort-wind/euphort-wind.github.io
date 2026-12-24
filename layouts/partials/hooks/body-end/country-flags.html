@@ -1,0 +1,358 @@
+<!--<script type="module">
+  import { polyfillCountryFlagEmojis } from "https://cdn.skypack.dev/country-flag-emoji-polyfill";
+
+  polyfillCountryFlagEmojis();
+
+  document.body.style.fontFamily =
+    '"Twemoji Country Flags", roboto, sans-serif';
+</script>-->
+
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+Georgian&display=swap">
+
+<script type="module">
+  import { polyfillCountryFlagEmojis } from "https://cdn.skypack.dev/country-flag-emoji-polyfill";
+
+  polyfillCountryFlagEmojis();
+
+  document.body.style.fontFamily = `
+    "Twemoji Country Flags",
+    Roboto,
+    "Noto Sans",
+    "Noto Sans Arabic",
+    "Noto Sans Armenian",
+    "Noto Sans Georgian",
+    "Noto Sans Devanagari",
+    "Noto Sans Bengali",
+    "Noto Sans Kannada",
+    "Noto Sans Tamil",
+    "Noto Sans Thai",
+    "Noto Sans Carian",
+    "Noto Sans Coptic",
+    "Noto Sans Cuneiform",
+    "Noto Sans Egyptian Hieroglyphs",
+    "Noto Sans Glagolitic",
+    "Noto Sans Gothic",
+    "Noto Sans Linear A",
+    "Noto Sans Linear B",
+    "Noto Sans Lycian",
+    "Noto Sans Lydian",
+    "Noto Sans Nabataean",
+    "Noto Sans Old Italic",
+    "Noto Sans Old Turkic",
+    "Noto Sans Phoenician",
+    "Noto Sans Runic",
+    sans-serif
+  `;
+</script>
+
+<script>
+(() => {
+  const REPLACERS = [
+    {
+      emoji: "🌐",
+      image: "/images/globe-flag.svg",
+      className: "minori"
+    },
+    {
+      emoji: "0️⃣",
+      image: "/images/seto.svg",
+      className: "minori"
+    },
+    {
+      emoji: "1️⃣",
+      image: "/images/livs.svg",
+      className: "minori"
+    },
+    {
+      emoji: "2️⃣",
+      image: "/images/sami.svg",
+      className: "minori"
+    },
+    {
+      emoji: "3️⃣",
+      image: "/images/bavar.svg",
+      className: "minori"
+    },
+    {
+      emoji: "4️⃣",
+      image: "/images/karait.svg",
+      className: "minori"
+    },
+    {
+      emoji: "5️⃣",
+      image: "/images/flanders.svg",
+      className: "minori"
+    },
+    {
+      emoji: "6️⃣",
+      image: "/images/walser.svg",
+      className: "minori"
+    },
+    {
+      emoji: "7️⃣",
+      image: "/images/frisian.svg",
+      className: "minori"
+    },
+    {
+      emoji: "8️⃣",
+      image: "/images/moravs.svg",
+      className: "minori"
+    },
+    {
+      emoji: "9️⃣",
+      image: "/images/kashubian.svg",
+      className: "minori"
+    },
+    {
+      emoji: "🔟",
+      image: "/images/silesians.svg",
+      className: "minori"
+    },
+    {
+      emoji: "🔢",
+      image: "/images/gorals.svg",
+      className: "minori"
+    },
+    {
+      emoji: "#️⃣",
+      image: "/images/romani.svg",
+      className: "minori"
+    },
+    {
+      emoji: "*️⃣",
+      image: "/images/szekely.svg",
+      className: "minori"
+    },
+    {
+      emoji: "⏏️",
+      image: "/images/saxon.svg",
+      className: "minori"
+    },
+    {
+      emoji: "▶️",
+      image: "/images/bashkir.svg",
+      className: "minori"
+    },
+    {
+      emoji: "🏧",
+      image: "/images/balkars.svg",
+      className: "minori"
+    },
+    {
+      emoji: "🅿️",
+      image: "/images/circas.svg",
+      className: "minori"
+    },
+    {
+      emoji: "🛗",
+      image: "/images/abazins.svg",
+      className: "minori"
+    },
+    {
+      emoji: "🈳",
+      image: "/images/ossetians.svg",
+      className: "minori"
+    },
+    {
+      emoji: "🈂️",
+      image: "/images/izhorians.svg",
+      className: "minori"
+    },
+    {
+      emoji: "🛂",
+      image: "/images/veps.svg",
+      className: "minori"
+    },
+    {
+      emoji: "🛃",
+      image: "/images/votians.svg",
+      className: "minori"
+    },
+    {
+      emoji: "🛄",
+      image: "/images/nagay.svg",
+      className: "minori"
+    },
+    {
+      emoji: "🛅",
+      image: "/images/rusyns.svg",
+      className: "minori"
+    },
+    {
+      emoji: "🚹",
+      image: "/images/bedoin.svg",
+      className: "minori"
+    }
+    ,
+    {
+      emoji: "⬆️",
+      image: "/images/sicili.svg",
+      className: "minori"
+    } 
+    ,
+    {
+      emoji: "🈯️",
+      image: "/images/aromani.svg",
+      className: "minori"
+    }
+    ,
+    {
+      emoji: "♊",
+      image: "/images/bunjevci.svg",
+      className: "minori"
+    } 
+    ,
+    {
+      emoji: "♋",
+      image: "/images/catalan.svg",
+      className: "minori"
+    }
+    ,
+     {
+      emoji: "♌",
+      image: "/images/dungan.svg",
+      className: "minori"
+    }
+    ,
+    {
+      emoji: "🛐",
+      image: "/images/coptic.svg",
+      className: "minori"
+    }
+    ,
+    {
+      emoji: "♍",
+      image: "/images/kannada.svg",
+      className: "minori"
+    }
+    ,
+    {
+      emoji: "♎",
+      image: "/images/goa.svg",
+      className: "minori"
+    }
+    ,
+       {
+      emoji: "⛎",
+      image: "/images/tulu.svg",
+      className: "minori"
+    }
+    ,
+    {
+      emoji: "🧝",
+      image: "/images/before_rome.svg",
+      className: "his"
+    }
+    ,
+    {
+      emoji: "🤺",
+      image: "/images/after_rome.svg",
+      className: "his"
+    }
+  ];
+
+  const ignored = new Set([
+    "SCRIPT", "STYLE", "NOSCRIPT",
+    "TEXTAREA", "INPUT", "CODE", "PRE"
+  ]);
+
+  function replaceEmojis(root) {
+    REPLACERS.forEach(({ emoji, image, className }) => {
+      const walker = document.createTreeWalker(
+        root,
+        NodeFilter.SHOW_TEXT,
+        {
+          acceptNode(node) {
+            if (!node.nodeValue.includes(emoji)) {
+              return NodeFilter.FILTER_REJECT;
+            }
+
+            let parent = node.parentElement;
+
+            while (parent && parent !== root.parentElement) {
+              if (ignored.has(parent.tagName)) {
+                return NodeFilter.FILTER_REJECT;
+              }
+
+              parent = parent.parentElement;
+            }
+
+            return NodeFilter.FILTER_ACCEPT;
+          }
+        }
+      );
+
+      const nodes = [];
+
+      while (walker.nextNode()) {
+        nodes.push(walker.currentNode);
+      }
+
+      nodes.forEach(node => {
+        const parts = node.nodeValue.split(emoji);
+
+        if (parts.length < 2) return;
+
+        const fragment = document.createDocumentFragment();
+
+        parts.forEach((part, index) => {
+          fragment.appendChild(document.createTextNode(part));
+
+          if (index < parts.length - 1) {
+            const img = document.createElement("img");
+
+            img.src = image;
+            img.alt = "";
+            img.className = className;
+
+            img.style.cssText = `
+              display: inline-block;
+              height: ${className === "his" ? "1lh" : "1lh"};
+              width: ${className === "his" ? "1.35em" : "1.015em"};
+              vertical-align: ${className === "minori" ? "bottom" : "bottom"};
+              max-width: none;
+              object-fit: fill;
+              margin: 0 0 0 0;
+            `;
+
+            img.setAttribute("aria-hidden", "true");
+
+            fragment.appendChild(img);
+          }
+        });
+
+        node.replaceWith(fragment);
+      });
+    });
+  }
+
+  function initialize() {
+    replaceEmojis(document.body);
+
+    const observer = new MutationObserver(mutations => {
+      mutations.forEach(mutation => {
+        mutation.addedNodes.forEach(node => {
+          if (node.nodeType === Node.TEXT_NODE) {
+            const parent = node.parentElement;
+
+            if (parent) replaceEmojis(parent);
+          } else if (node.nodeType === Node.ELEMENT_NODE) {
+            replaceEmojis(node);
+          }
+        });
+      });
+    });
+
+    observer.observe(document.body, {
+      childList: true,
+      subtree: true
+    });
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", initialize);
+  } else {
+    initialize();
+  }
+})();
+</script>
