@@ -68,72 +68,78 @@ sections:
       text: |-
         How do you decide whether a more accurate ML system is worth the extra computing power it needs? What if it would also make predictions harder to explain? Or make decisions that unfairly disadvantage certain user groups? Or limit the range of devices you can run it on? I study how software teams navigate trade-offs like these, including less obvious ones.
 
-        In my licentiate research, I explored how improving one aspect of software quality can come at the expense of another, and how software architecture shapes these trade-offs. Drawing on the literature, case studies and interviews, my colleagues and I developed a framework embedding trade-off management into the MLOps workflow.
-
-        [Read my licentiate thesis](/publication/2025thesis/)
+        In my licentiate research, I explored how improving one aspect of software quality can come at the expense of another, and how software architecture shapes these trade-offs. Drawing on the literature, case studies and interviews, my colleagues and I developed a framework embedding trade-off management into the MLOps workflow. [Read my licentiate thesis](/publication/2025thesis/)
     design:
       columns: '2'
 
-  
   - block: collection
     id: recent
     content:
-      count: 8
       title: Publications
+      count: 8
       filters:
         folders:
           - publication
         exclude_featured: false
     design:
       columns: '2'
-
+      view: compact
+  
   - block: markdown
     id: teaching
     content:
       title: Teaching
       text: |-
+        <div class="ew-catalog" role="group" aria-label="Filter teaching activities">
+        <input type="radio" name="ew-filter" class="ew-choice" id="ew-all" checked><label for="ew-all">All</label>
+        <input type="radio" name="ew-filter" class="ew-choice" id="ew-current"><label for="ew-current">Current</label>
+        <input type="radio" name="ew-filter" class="ew-choice" id="ew-past"><label for="ew-past">Past</label>
+        <input type="radio" name="ew-filter" class="ew-choice" id="ew-courses"><label for="ew-courses">Courses</label>
+        <input type="radio" name="ew-filter" class="ew-choice" id="ew-supervision"><label for="ew-supervision">Supervision</label>
+        <div class="ew-teaching">
+        <article class="ew-card ew-course" data-type="course" data-period="current">
         <span class="ew-kind">BSc course</span>
         <h3>Agile Software Project Management</h3>
         <ul class="ew-meta">
         <li class="ew-school">University of Gothenburg</li>
         <li class="ew-dates">2023 – Present</li>
-        <li data-mode=""></li>
+        <li data-mode="On-site"></li>
         </ul>
         </article>
         <article class="ew-card ew-bsc" data-type="supervision" data-period="current">
         <span class="ew-kind">BSc supervision</span>
-        <h3>BSc Thesis Supervision (Software Engineering)</h3>
+        <h3>BSc Thesis Supervision (SE)</h3>
         <ul class="ew-meta">
         <li class="ew-school">University of Gothenburg</li>
         <li class="ew-dates">2023 – Present</li>
-        <li data-mode=""></li>
+        <li data-mode="On-site"></li>
         </ul>
         </article>
         <article class="ew-card ew-msc" data-type="supervision" data-period="current">
         <span class="ew-kind">MSc supervision</span>
-        <h3>MSc Thesis Supervision</h3>
+        <h3>MSc Thesis Supervision (SE)</h3>
         <ul class="ew-meta">
         <li class="ew-school">University of Gothenburg</li>
         <li class="ew-dates">2023 – Present</li>
-        <li data-mode=""></li>
+        <li data-mode="On-site"></li>
         </ul>
         </article>
         <article class="ew-card ew-course" data-type="course" data-period="past">
-        <span class="ew-kind">Course</span>
+        <span class="ew-kind">MSc course</span>
         <h3>Business Intelligence Tools</h3>
         <ul class="ew-meta">
         <li class="ew-school">Ural Federal University</li>
-        <li class="ew-dates">2022 – 2023</li>
-        <li data-mode=""></li>
+        <li class="ew-dates">2022</li>
+        <li data-mode="Remote"></li>
         </ul>
         </article>
         <article class="ew-card ew-course" data-type="course" data-period="past">
-        <span class="ew-kind">Course</span>
+        <span class="ew-kind">MSc course</span>
         <h3>Internet Marketing</h3>
         <ul class="ew-meta">
         <li class="ew-school">Ural Federal University</li>
-        <li class="ew-dates">2022 – 2023</li>
-        <li data-mode=""></li>
+        <li class="ew-dates">2022</li>
+        <li data-mode="Remote"></li>
         </ul>
         </article>
         </div>
@@ -141,6 +147,8 @@ sections:
     design:
       columns: '2'
 
+
+  
   
   - block: accomplishments
     id: talks
