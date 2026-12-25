@@ -1,0 +1,39 @@
+/* Plain CSS. Relative SVG paths resolve alongside this stylesheet. */
+:root { --euphort-degrees-loaded: yes; }
+
+/* Current order: PhD, Lic (untouched), MSc, MSc, BSc, BSc. */
+#about .ul-edu > li:nth-child(1) {
+  --degree-cap: url("./icons/phd.svg");
+}
+#about .ul-edu > li:nth-child(3),
+#about .ul-edu > li:nth-child(4) {
+  --degree-cap: url("./icons/msc.svg");
+}
+#about .ul-edu > li:nth-child(5),
+#about .ul-edu > li:nth-child(6) {
+  --degree-cap: url("./icons/bsc.svg");
+}
+
+@supports (mask-image: url("test.svg")) or (-webkit-mask-image: url("test.svg")) {
+  #about .ul-edu > li:nth-child(-n+6):not(:nth-child(2)) {
+    position: relative;
+  }
+
+  /* Replace the icon at the list-item level, independent of the FA glyph. */
+  #about .ul-edu > li:nth-child(-n+6):not(:nth-child(2)) > .fa-li,
+  #about .ul-edu > li:nth-child(-n+6):not(:nth-child(2)) > [data-ew-degree] {
+    display: none !important;
+  }
+  #about .ul-edu > li:nth-child(-n+6):not(:nth-child(2))::before {
+    content: "";
+    position: absolute;
+    left: -1.96em;
+    top: .15em;
+    width: 1.35em;
+    height: 1.35em;
+    background-color: currentColor;
+    -webkit-mask: var(--degree-cap) center / contain no-repeat;
+    mask: var(--degree-cap) center / contain no-repeat;
+    pointer-events: none;
+  }
+}
