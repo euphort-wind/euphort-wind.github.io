@@ -60,7 +60,21 @@ sections:
               * Customer Support  
     design:
       columns: '2'
+      
+  - block: markdown
+    id: research
+    content:
+      title: Research
+      text: |-
+        How do you decide whether a more accurate model is worth the extra computing power it needs? I study how software teams make decisions like this when they build and operate machine learning systems.
 
+        In my licentiate research, I studied how architectural choices affect software quality. Drawing on the literature, case studies at four AI companies and interviews with practitioners, my colleagues and I developed a quality model and examined the trade-offs that arise when teams apply different design patterns and engineering practices.
+
+        Our proposal, [MLTradeOps](/publication/2025seaav/), gives teams a way to revisit those trade-offs as their data, models and production environments change.
+
+        [Read my licentiate thesis](/publication/2025thesis/)
+    design:
+      columns: '2'
   - block: collection
     id: recent
     content:
@@ -73,28 +87,7 @@ sections:
     design:
       columns: '2'
       view: citation
-
-  - block: portfolio
-    id: music
-    content:
-      title: Music
-      filters:
-        folders:
-          - project
-      # Default filter index (e.g. 0 corresponds to the first `filter_button` instance below).
-      default_button_index: 0
-      # Filter toolbar (optional).
-      # Add or remove as many filters (`filter_button` instances) as you like.
-      # To show all items, set `tag` to "*".
-      # To filter by a specific tag, set `tag` to an existing tag name.
-      # To remove the toolbar, delete the entire `filter_button` block.
-    design:
-      # Choose how many columns the section has. Valid values: '1' or '2'.
-      columns: '1'
-      view: compact
-      # For Showcase view, flip alternate rows?
-      flip_alt_rows: false
-
+  
   - block: accomplishments
     content:
       # Note: `&shy;` is used to add a 'soft' hyphen in a long heading.
@@ -190,6 +183,29 @@ sections:
           title: JetStyle Internship 2018
     design:
       columns: '2'
+
+  - block: portfolio
+    id: music
+    content:
+      title: Music
+      filters:
+        folders:
+          - project
+      # Default filter index (e.g. 0 corresponds to the first `filter_button` instance below).
+      default_button_index: 0
+      # Filter toolbar (optional).
+      # Add or remove as many filters (`filter_button` instances) as you like.
+      # To show all items, set `tag` to "*".
+      # To filter by a specific tag, set `tag` to an existing tag name.
+      # To remove the toolbar, delete the entire `filter_button` block.
+    design:
+      # Choose how many columns the section has. Valid values: '1' or '2'.
+      columns: '1'
+      view: compact
+      # For Showcase view, flip alternate rows?
+      flip_alt_rows: false
+
+
       
 #  - block: collection
 #    id: posts
