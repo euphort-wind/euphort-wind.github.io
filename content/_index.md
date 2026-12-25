@@ -129,7 +129,7 @@ sections:
         <h3>Business Intelligence Tools</h3>
         <ul class="ew-meta">
         <li class="ew-school">Ural Federal University</li>
-        <li class="ew-dates">2022</li>
+        <li class="ew-dates">2022 – 2023</li>
         <li data-mode="Remote"></li>
         </ul>
         </article>
@@ -138,7 +138,7 @@ sections:
         <h3>Internet Marketing</h3>
         <ul class="ew-meta">
         <li class="ew-school">Ural Federal University</li>
-        <li class="ew-dates">2022</li>
+        <li class="ew-dates">2022 – 2023</li>
         <li data-mode="Remote"></li>
         </ul>
         </article>
