@@ -1,66 +1,123 @@
-/* All rules are local to the Teaching block. */
+/* Teaching only. The radio controls filter the cards even when JS is disabled. */
+#teaching .ew-catalog {
+  --accent: #abd5f9;
+  --muted: #d0d1dc;
+  --panel: #343644;
+  --line: #ffffff21;
+  position: relative;
+  min-width: 0;
+  container-type: inline-size;
+}
+#teaching .ew-choice {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  clip-path: inset(50%);
+  overflow: hidden;
+}
+#teaching .ew-catalog > label {
+  display: inline-block;
+  cursor: pointer;
+  font: inherit;
+  font-size: .79rem;
+  line-height: 1.4;
+  color: var(--accent);
+  border-radius: 5px;
+  margin: 0 .1rem .25rem 0;
+  padding: .36rem .6rem;
+}
+#teaching .ew-catalog > label:hover { background: #abd5f91a; }
+#teaching .ew-choice:checked + label { background: var(--accent); color: #202331; }
+#teaching .ew-choice:focus-visible + label { outline: 2px solid var(--accent); outline-offset: 3px; }
 #teaching .ew-teaching {
+  margin-top: .75rem;
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(3,minmax(0,1fr));
   grid-auto-rows: 1fr;
   gap: .85rem;
 }
+#teaching #ew-current:checked ~ .ew-teaching > [data-period="past"],
+#teaching #ew-past:checked ~ .ew-teaching > [data-period="current"],
+#teaching #ew-courses:checked ~ .ew-teaching > [data-type="supervision"],
+#teaching #ew-supervision:checked ~ .ew-teaching > [data-type="course"] { display: none; }
 #teaching .ew-card {
   display: flex;
   flex-direction: column;
-  align-items: flex-start;
-  padding: 1.1rem 1rem;
   min-width: 0;
   overflow-wrap: anywhere;
-  background: #343644;
-  color: #f8f8f2;
+  padding: 1rem .95rem;
+  background: var(--panel);
   border: 1px solid #ffffff0f;
   border-radius: 7px;
+  color: #f8f8f2;
   box-shadow: 0 2px 6px #0002;
 }
-#teaching .ew-kind {
+#teaching .ew-kind, #teaching .ew-meta li {
   display: flex;
-  gap: .55rem;
   align-items: center;
-  font-size: .8rem;
-  color: #c5c6cf;
+  gap: .48rem;
+  color: var(--muted);
+  font-size: .76rem;
   line-height: 1.4;
 }
-#teaching .ew-kind::before {
+#teaching .ew-kind::before, #teaching .ew-meta li::before {
   content: "";
-  width: 1.4rem;
-  height: 1.4rem;
-  background-color: #abd5f9;
-  -webkit-mask: var(--teaching-icon) center / contain no-repeat;
-  mask: var(--teaching-icon) center / contain no-repeat;
+  flex: none;
+  width: var(--size, .92rem);
+  height: var(--size, .92rem);
+  background: var(--accent);
+  -webkit-mask: var(--icon) center / contain no-repeat;
+  mask: var(--icon) center / contain no-repeat;
 }
-#teaching .ew-course { --teaching-icon: url("./icons/course.svg"); }
-#teaching .ew-bsc { --teaching-icon: url("./icons/bsc.svg"); }
-#teaching .ew-msc { --teaching-icon: url("./icons/msc.svg"); }
+#teaching .ew-kind { --size: 1.34rem; }
+#teaching .ew-course { --icon: url("./icons/course.svg"); }
+#teaching .ew-bsc { --icon: url("./icons/bsc.svg"); }
+#teaching .ew-msc { --icon: url("./icons/msc.svg"); }
 #teaching .ew-card h3 {
   color: inherit;
-  font-size: 1.02rem;
-  text-wrap: balance;
+  margin: .8rem 0 auto;
+  padding-bottom: 1.1rem;
+  font-size: 1rem;
   font-weight: 700;
-  line-height: 1.32;
-  margin: .72rem 0 0;
+  line-height: 1.34;
+  text-wrap: balance;
 }
-#teaching .ew-card p {
-  margin: .3rem 0 0;
-  color: #c5c6cf;
-  font-size: .81rem;
-  line-height: 1.5;
+#teaching .ew-meta {
+  display: grid;
+  gap: .46rem;
+  border-top: 1px solid var(--line);
+  padding: .8rem 0 0;
+  margin: 0;
+  list-style: none;
 }
-#teaching .ew-card a {
-  margin-top: auto;
-  padding-top: 1rem;
-  font-size: .82rem;
-  color: #abd5f9;
-  line-height: 1.5;
+#teaching .ew-meta li { margin: 0; padding: 0; font-size: .72rem; }
+#teaching .ew-school { --icon: url("./icons/university.svg"); }
+#teaching .ew-dates { --icon: url("./icons/calendar.svg"); }
+#teaching [data-period="current"] .ew-dates::after {
+  content: "";
+  height: .36rem;
+  width: .36rem;
+  border-radius: 50%;
+  background: #76dbac;
 }
-#teaching .ew-card a:hover, #teaching .ew-card a:focus-visible { text-decoration: underline; }
-#teaching .ew-card a:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
-@media (max-width: 1130px) {
-  #teaching .ew-teaching { grid-template-columns: 1fr; }
-  #teaching .ew-card { padding: 1rem; }
+#teaching .ew-meta [data-mode=""] { display: none; }
+#teaching .ew-meta [data-mode]::after { content: attr(data-mode); }
+#teaching [data-mode="Remote"] { --icon: url("./icons/remote.svg"); }
+#teaching [data-mode="On-site"] { --icon: url("./icons/onsite.svg"); }
+#teaching [data-mode="Hybrid"] { --icon: url("./icons/hybrid.svg"); }
+@container (max-width: 690px) {
+  #teaching .ew-teaching { grid-template-columns: repeat(2,minmax(0,1fr)); }
+}
+@container (max-width: 470px) {
+  #teaching .ew-teaching { grid-template-columns: 1fr; grid-auto-rows: auto; }
+}
+@media (max-width: 600px) {
+  #teaching .ew-teaching { grid-template-columns: 1fr; grid-auto-rows: auto; }
+  #teaching .ew-catalog > label { padding: .4rem; }
+}
+/* Reserve the same space when only some delivery modes are known. */
+#teaching .ew-teaching:has([data-mode]:not([data-mode=""])) .ew-meta [data-mode=""] {
+  display: flex;
+  visibility: hidden;
+  min-height: 1.4em;
 }

@@ -87,35 +87,54 @@ sections:
     design:
       columns: '2'
       view: citation
-
-  - block: markdown
-    id: teaching
-    content:
-      title: Teaching
-      subtitle: University of Gothenburg
-      text: |-
-        <div class="ew-teaching">
-        <article class="ew-card ew-course">
-        <span class="ew-kind">BSc Level Course</span>
-        <h4>Agile Software Project Management</h4>
-        <p>University of Gothenburg</p>
-        <p>Active. Since 2023.</p>
+        <span class="ew-kind">BSc course</span>
+        <h3>Agile Software Project Management</h3>
+        <ul class="ew-meta">
+        <li class="ew-school">University of Gothenburg</li>
+        <li class="ew-dates">2023 – Present</li>
+        <li data-mode="On-site"></li>
+        </ul>
         </article>
-        <article class="ew-card ew-bsc">
-        <span class="ew-kind">SE BSc Theses</span>
-        <h3>BSc Thesis Supervision</h3>
-        <p>University of Gothenburg</p>
-        <p>Active. Since 2023.</p>
+        <article class="ew-card ew-bsc" data-type="supervision" data-period="current">
+        <span class="ew-kind">BSc supervision</span>
+        <h3>BSc Thesis Supervision (SE)</h3>
+        <ul class="ew-meta">
+        <li class="ew-school">University of Gothenburg</li>
+        <li class="ew-dates">2023 – Present</li>
+        <li data-mode="On-site"></li>
+        </ul>
         </article>
-        <article class="ew-card ew-msc">
-        <span class="ew-kind">SE MSc Theses</span>
-        <h3>MSc Thesis Supervision</h3>
-        <p>University of Gothenburg</p>
-        <p>Active. Since 2023.</p>
+        <article class="ew-card ew-msc" data-type="supervision" data-period="current">
+        <span class="ew-kind">MSc supervision</span>
+        <h3>MSc Thesis Supervision (SE)</h3>
+        <ul class="ew-meta">
+        <li class="ew-school">University of Gothenburg</li>
+        <li class="ew-dates">2023 – Present</li>
+        <li data-mode="On-site"></li>
+        </ul>
+        </article>
+        <article class="ew-card ew-course" data-type="course" data-period="past">
+        <span class="ew-kind">MSc course</span>
+        <h3>Business Intelligence Tools</h3>
+        <ul class="ew-meta">
+        <li class="ew-school">Ural Federal University</li>
+        <li class="ew-dates">2022</li>
+        <li data-mode="Remote"></li>
+        </ul>
+        </article>
+        <article class="ew-card ew-course" data-type="course" data-period="past">
+        <span class="ew-kind">MSc course</span>
+        <h3>Internet Marketing</h3>
+        <ul class="ew-meta">
+        <li class="ew-school">Ural Federal University</li>
+        <li class="ew-dates">2022</li>
+        <li data-mode="Remote"></li>
+        </ul>
+        </article>
+        </div>
         </div>
     design:
       columns: '2'
-
   
   - block: accomplishments
     id: talks
