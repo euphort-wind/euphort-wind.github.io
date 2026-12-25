@@ -155,8 +155,8 @@ Hej! Here's a glimpse into my experiences in timeless Egypt, which I visited in 
   - 🛐🐦‍🔥 Coptic Folklore <i>(<bdi style="direction: rtl;">التراث الشعبي القبطي</bdi> / Ⲡⲓⲡⲁⲣⲁⲇⲟⲥⲓⲥ)</i>
   - 🛐👑 Title of Coptic Pope <i>(<bdi style="direction: rtl;">بابا الإسكندرية</bdi> / Ⲡⲁⲡⲁ ⲛ̀ⲧⲉ Ⲁⲗⲉⲝⲁⲛⲇⲣⲓⲁⲥ)</i>
   - 🛐🏺 Wooden Orban Stamps <i>(<bdi style="direction: rtl;">أختام القربان الخشبية</bdi> / Ⲛⲓⲥⲫⲣⲁⲅⲓⲥ)</i>
-  - 🛐🏛️ Coptic Architecture <i>(<bdi style="direction: rtl;">عمارة قبطية</bdi> / Ⲟⲓⲕⲟⲇⲟⲙⲏ)</i>
   - 🛐🏺 Coptic Cross Amulets <i>(<bdi style="direction: rtl;">الصليب القبطى</bdi> / Ⲥⲧⲁⲩⲣⲟⲥ)</i>
+  - 🛐🏛️ Coptic Architecture <i>(<bdi style="direction: rtl;">عمارة قبطية</bdi> / Ⲟⲓⲕⲟⲇⲟⲙⲏ)</i>
   - 🛐🎨 Coptic Icon Painting <i>(<bdi style="direction: rtl;">رسم الأيقونات القبطية</bdi> / Ⲧⲉⲭⲛⲏ ⲛ̀ⲧⲉ Ⲛⲓⲕⲱⲛ)</i>
   - 🛐🎨 Coptic Textile Weaving <i>(<bdi style="direction: rtl;">حياكة النسيج القبطي</bdi> / Ⲡⲓϩⲱⲧ Ⲛ̀ⲣⲉⲙⲛ̀ⲭⲏⲙⲓ)</i>
   - 🛐🎑 Altar Lot Papal Election Ritual <i>(<bdi style="direction: rtl;">القرعة الهيكلية</bdi> / Ⲡⲓⲕⲗⲏⲣⲟⲥ)</i>

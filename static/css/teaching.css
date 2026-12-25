@@ -34,9 +34,9 @@
   -webkit-mask: var(--teaching-icon) center / contain no-repeat;
   mask: var(--teaching-icon) center / contain no-repeat;
 }
-#teaching .ew-course { --teaching-icon: url("../icons/course.svg"); }
-#teaching .ew-bsc { --teaching-icon: url("../icons/bsc.svg"); }
-#teaching .ew-msc { --teaching-icon: url("../icons/msc.svg"); }
+#teaching .ew-course { --teaching-icon: url("./icons/course.svg"); }
+#teaching .ew-bsc { --teaching-icon: url("./icons/bsc.svg"); }
+#teaching .ew-msc { --teaching-icon: url("./icons/msc.svg"); }
 #teaching .ew-card h3 {
   color: inherit;
   font-size: 1.02rem;

@@ -96,22 +96,22 @@ sections:
       text: |-
         <div class="ew-teaching">
         <article class="ew-card ew-course">
-        <span class="ew-kind">Course</span>
-        <h3>Agile Software Project Management</h3>
-        <a href="mailto:indykov@chalmers.se?subject=Agile%20Software%20Project%20Management">Ask about the course <span aria-hidden="true">↗</span></a>
+        <span class="ew-kind">BSc Level Course</span>
+        <h4>Agile Software Project Management</h4>
+        <p>University of Gothenburg</p>
+        <p>Active. Since 2023.</p>
         </article>
         <article class="ew-card ew-bsc">
-        <span class="ew-kind">Bachelor’s level</span>
-        <h3>BSc thesis supervision</h3>
-        <p>Software Engineering</p>
-        <a href="mailto:indykov@chalmers.se?subject=BSc%20thesis%20idea" aria-label="Discuss a BSc thesis idea by email">Discuss a thesis idea <span aria-hidden="true">↗</span></a>
+        <span class="ew-kind">SE BSc Theses</span>
+        <h3>BSc Thesis Supervision</h3>
+        <p>University of Gothenburg</p>
+        <p>Active. Since 2023.</p>
         </article>
         <article class="ew-card ew-msc">
-        <span class="ew-kind">Master’s level</span>
-        <h3>MSc thesis supervision</h3>
-        <p>Software Engineering</p>
-        <a href="mailto:indykov@chalmers.se?subject=MSc%20thesis%20idea" aria-label="Discuss an MSc thesis idea by email">Discuss a thesis idea <span aria-hidden="true">↗</span></a>
-        </article>
+        <span class="ew-kind">SE MSc Theses</span>
+        <h3>MSc Thesis Supervision</h3>
+        <p>University of Gothenburg</p>
+        <p>Active. Since 2023.</p>
         </div>
     design:
       columns: '2'
