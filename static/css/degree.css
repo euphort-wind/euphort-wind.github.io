@@ -1,31 +1,48 @@
-/* Plain CSS. Relative SVG paths resolve alongside this stylesheet. */
+/* Icons follow the current order in the admin biography. */
 :root { --euphort-degrees-loaded: yes; }
 
-
+/* Education: PhD and Lic share the same cap and three books. */
 #about .ul-edu > li:nth-child(1),
 #about .ul-edu > li:nth-child(2) {
-  --degree-cap: url("./icons/phd.svg");
+  --ew-about-icon: url("./icons/phd.svg");
 }
 #about .ul-edu > li:nth-child(3),
 #about .ul-edu > li:nth-child(4) {
-  --degree-cap: url("./icons/msc.svg");
+  --ew-about-icon: url("./icons/msc.svg");
 }
 #about .ul-edu > li:nth-child(5),
 #about .ul-edu > li:nth-child(6) {
-  --degree-cap: url("./icons/bsc.svg");
+  --ew-about-icon: url("./icons/bsc.svg");
+}
+
+/* Interests: Software Architecture, ML, Business Intelligence, EDM. */
+#about .ul-interests > li:nth-child(1) {
+  --ew-about-icon: url("./icons/architecture.svg");
+}
+#about .ul-interests > li:nth-child(2) {
+  --ew-about-icon: url("./icons/brain.svg");
+}
+#about .ul-interests > li:nth-child(3) {
+  --ew-about-icon: url("./icons/analytics.svg");
+}
+#about .ul-interests > li:nth-child(4) {
+  --ew-about-icon: url("./icons/dj.svg");
 }
 
 @supports (mask-image: url("test.svg")) or (-webkit-mask-image: url("test.svg")) {
-  #about .ul-edu > li:nth-child(-n+6):not(:nth-child(2)) {
+  #about .ul-edu > li:nth-child(-n+6),
+  #about .ul-interests > li:nth-child(-n+4) {
     position: relative;
   }
 
-  /* Replace the icon at the list-item level, independent of the FA glyph. */
-  #about .ul-edu > li:nth-child(-n+6):not(:nth-child(2)) > .fa-li,
-  #about .ul-edu > li:nth-child(-n+6):not(:nth-child(2)) > [data-ew-degree] {
+  #about .ul-edu > li:nth-child(-n+6) > .fa-li,
+  #about .ul-edu > li:nth-child(-n+6) > [data-ew-degree],
+  #about .ul-interests > li:nth-child(-n+4) > .fa-li {
     display: none !important;
   }
-  #about .ul-edu > li:nth-child(-n+6):not(:nth-child(2))::before {
+
+  #about .ul-edu > li:nth-child(-n+6)::before,
+  #about .ul-interests > li:nth-child(-n+4)::before {
     content: "";
     position: absolute;
     left: -1.96em;
@@ -33,8 +50,8 @@
     width: 1.35em;
     height: 1.35em;
     background-color: currentColor;
-    -webkit-mask: var(--degree-cap) center / contain no-repeat;
-    mask: var(--degree-cap) center / contain no-repeat;
+    -webkit-mask: var(--ew-about-icon) center / contain no-repeat;
+    mask: var(--ew-about-icon) center / contain no-repeat;
     pointer-events: none;
   }
 }
