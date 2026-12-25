@@ -66,15 +66,15 @@ sections:
     content:
       title: Research
       text: |-
-        How do you decide whether a more accurate model is worth the extra computing power it needs? I study how software teams make decisions like this when they build and operate machine learning systems.
+        How do you decide whether a more accurate ML system is worth the extra computing power it needs? What if it would also make predictions harder to explain? Or make decisions that unfairly disadvantage certain user groups? Or limit the range of devices you can run it on? I study how software teams navigate trade-offs like these, including less obvious ones.
 
-        In my licentiate research, I studied how architectural choices affect software quality. Drawing on the literature, case studies at four AI companies and interviews with practitioners, my colleagues and I developed a quality model and examined the trade-offs that arise when teams apply different design patterns and engineering practices.
-
-        Our proposal, [MLTradeOps](/publication/2025seaav/), gives teams a way to revisit those trade-offs as their data, models and production environments change.
+        In my licentiate research, I explored how improving one aspect of software quality can come at the expense of another, and how software architecture shapes these trade-offs. Drawing on the literature, case studies and interviews, my colleagues and I developed a framework embedding trade-off management into the MLOps workflow.
 
         [Read my licentiate thesis](/publication/2025thesis/)
     design:
       columns: '2'
+
+  
   - block: collection
     id: recent
     content:
@@ -87,11 +87,41 @@ sections:
     design:
       columns: '2'
       view: citation
+
+  - block: markdown
+    id: teaching
+    content:
+      title: Teaching
+      subtitle: University of Gothenburg
+      text: |-
+        <div class="ew-teaching">
+        <article class="ew-card ew-course">
+        <span class="ew-kind">Course</span>
+        <h3>Agile Software Project Management</h3>
+        <a href="mailto:indykov@chalmers.se?subject=Agile%20Software%20Project%20Management">Ask about the course <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="ew-card ew-bsc">
+        <span class="ew-kind">Bachelor’s level</span>
+        <h3>BSc thesis supervision</h3>
+        <p>Software Engineering</p>
+        <a href="mailto:indykov@chalmers.se?subject=BSc%20thesis%20idea" aria-label="Discuss a BSc thesis idea by email">Discuss a thesis idea <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="ew-card ew-msc">
+        <span class="ew-kind">Master’s level</span>
+        <h3>MSc thesis supervision</h3>
+        <p>Software Engineering</p>
+        <a href="mailto:indykov@chalmers.se?subject=MSc%20thesis%20idea" aria-label="Discuss an MSc thesis idea by email">Discuss a thesis idea <span aria-hidden="true">↗</span></a>
+        </article>
+        </div>
+    design:
+      columns: '2'
+
   
   - block: accomplishments
+    id: talks
     content:
       # Note: `&shy;` is used to add a 'soft' hyphen in a long heading.
-      title: 'Events'
+      title: 'Talks'
       subtitle:
       # Date format: https://docs.hugoblox.com/customization/#date-format
       date_format: Jan 2006

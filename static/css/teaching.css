@@ -1,0 +1,66 @@
+/* All rules are local to the Teaching block. */
+#teaching .ew-teaching {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-auto-rows: 1fr;
+  gap: .85rem;
+}
+#teaching .ew-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 1.1rem 1rem;
+  min-width: 0;
+  overflow-wrap: anywhere;
+  background: #343644;
+  color: #f8f8f2;
+  border: 1px solid #ffffff0f;
+  border-radius: 7px;
+  box-shadow: 0 2px 6px #0002;
+}
+#teaching .ew-kind {
+  display: flex;
+  gap: .55rem;
+  align-items: center;
+  font-size: .8rem;
+  color: #c5c6cf;
+  line-height: 1.4;
+}
+#teaching .ew-kind::before {
+  content: "";
+  width: 1.4rem;
+  height: 1.4rem;
+  background-color: #abd5f9;
+  -webkit-mask: var(--teaching-icon) center / contain no-repeat;
+  mask: var(--teaching-icon) center / contain no-repeat;
+}
+#teaching .ew-course { --teaching-icon: url("../icons/course.svg"); }
+#teaching .ew-bsc { --teaching-icon: url("../icons/bsc.svg"); }
+#teaching .ew-msc { --teaching-icon: url("../icons/msc.svg"); }
+#teaching .ew-card h3 {
+  color: inherit;
+  font-size: 1.02rem;
+  text-wrap: balance;
+  font-weight: 700;
+  line-height: 1.32;
+  margin: .72rem 0 0;
+}
+#teaching .ew-card p {
+  margin: .3rem 0 0;
+  color: #c5c6cf;
+  font-size: .81rem;
+  line-height: 1.5;
+}
+#teaching .ew-card a {
+  margin-top: auto;
+  padding-top: 1rem;
+  font-size: .82rem;
+  color: #abd5f9;
+  line-height: 1.5;
+}
+#teaching .ew-card a:hover, #teaching .ew-card a:focus-visible { text-decoration: underline; }
+#teaching .ew-card a:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
+@media (max-width: 1130px) {
+  #teaching .ew-teaching { grid-template-columns: 1fr; }
+  #teaching .ew-card { padding: 1rem; }
+}

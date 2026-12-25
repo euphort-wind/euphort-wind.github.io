@@ -584,6 +584,7 @@ Hej! I’m sharing a glimpse into my life in charming Sweden. I have been living
 - 🕵️ The Perfect Patient <i>(Quick)</i>. Year: 2019. Genre: thriller
 - 🌚 Triangle of Sadness <i>(Triangle of Sadness)</i>. Year: 2022. Genre: black comedy
 - 📝 The Playlist <i>(The Playlist)</i>. Year: 2022. Genre: documentary / drama 
+- 🥲 The Christmas Switch <i>(Bara till Jul)</i>. Year: 2026. Genre: drama / comedy 
 - 😀 The 100-Year-Old Man who Climbed out the Window and Disappeared <i>(Hundraåringen som Klev ut genom Fönstret och Försvann)</i>. Year: 2013. Genre: comedy
 
 
