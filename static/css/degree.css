@@ -2,7 +2,8 @@
 :root { --euphort-degrees-loaded: yes; }
 
 /* Current order: PhD, Lic (untouched), MSc, MSc, BSc, BSc. */
-#about .ul-edu > li:nth-child(1) {
+#about .ul-edu > li:nth-child(1),
+#about .ul-edu > li:nth-child(2) {
   --degree-cap: url("./icons/phd.svg");
 }
 #about .ul-edu > li:nth-child(3),
