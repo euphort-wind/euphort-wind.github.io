@@ -272,10 +272,11 @@ sections:
         <div class="ew-review">
         <p>Acted as reviewer or subreviewer for the following venues:</p>
         <div class="ew-review-venues">
-        <span class="ew-venue ew-journal" title="Journal: JEP"><span class="ew-venue-symbol"></span><span class="ew-venue-abbr">JEP</span></span>
-        <span class="ew-venue ew-conference" title="Conference: ICML"><span class="ew-venue-symbol"></span><span class="ew-venue-abbr">ICML</span></span>
-        <span class="ew-venue ew-journal" title="Journal: PLOS"><span class="ew-venue-symbol"></span><span class="ew-venue-abbr">PLOS</span></span>
-        <span class="ew-venue ew-conference" title="Conference: ECIS"><span class="ew-venue-symbol"></span><span class="ew-venue-abbr">ECIS</span></span>
+        <span class="ew-venue ew-conference" title="ICSE"><span class="ew-venue-symbol"></span><span class="ew-venue-abbr">ICSE</span></span>
+        <span class="ew-venue ew-conference" title="ICSA"><span class="ew-venue-symbol"></span><span class="ew-venue-abbr">ICSA</span></span>
+        <span class="ew-venue ew-conference" title="FSE"><span class="ew-venue-symbol"></span><span class="ew-venue-abbr">FSE</span></span>
+        <span class="ew-venue ew-conference" title="ECMFA"><span class="ew-venue-symbol"></span><span class="ew-venue-abbr">ECMFA</span></span>
+        <span class="ew-venue ew-conference" title="GPCE"><span class="ew-venue-symbol"></span><span class="ew-venue-abbr">GPCE</span></span>
         </div>
         </div>
     design:

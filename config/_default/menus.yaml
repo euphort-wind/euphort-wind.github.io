@@ -25,9 +25,6 @@ main:
   - name: Qualification
     url: '#study'
     weight: 45
-  - name: Peer Reviews
-    url: '#study'
-    weight: 45
   - name: Music
     url: '#music'
     weight: 50
