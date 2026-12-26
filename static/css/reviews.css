@@ -1,12 +1,26 @@
-/* Peer-review venues */
+/* Peer-review section */
+#peer-reviews .ew-review {
+  text-align: center;
+}
+
+/* Intro sentence directly below the title */
+#peer-reviews .ew-review > p {
+  text-align: center;
+  margin-top: 0;
+  margin-bottom: 1rem;
+}
+
+/* Center all venue icons */
 #peer-reviews .ew-review-venues {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
+  justify-content: center;
   gap: .85rem 1.1rem;
-  margin-top: .85rem;
+  margin-top: .5rem;
 }
 
+/* Venue icons and abbreviations */
 #peer-reviews .ew-venue {
   width: 2.5rem;
   height: 2.5rem;
@@ -17,14 +31,18 @@
   gap: .2rem;
   color: #ffffff;
   opacity: .8;
-  transition: opacity .2s ease, transform .2s ease;
+  pointer-events: none;
+  cursor: default;
+  user-select: none;
 }
 
+/* Icon hover disabled */
 #peer-reviews .ew-venue:hover {
-  opacity: 1;
-  transform: translateY(-2px);
+  opacity: .8;
+  transform: none;
 }
 
+/* Icon symbol */
 #peer-reviews .ew-venue-symbol {
   position: relative;
   display: block;
@@ -33,7 +51,7 @@
   border: 1.5px solid currentColor;
 }
 
-/* Journal: document with text lines */
+/* Journal: document */
 #peer-reviews .ew-journal .ew-venue-symbol {
   border-radius: 2px;
   background: repeating-linear-gradient(
@@ -43,7 +61,7 @@
   );
 }
 
-/* Conference: presentation screen with stand */
+/* Conference: presentation screen */
 #peer-reviews .ew-conference .ew-venue-symbol {
   width: 1rem;
   height: .68rem;
@@ -62,6 +80,7 @@
   transform: translateX(-50%);
 }
 
+/* Venue abbreviations */
 #peer-reviews .ew-venue-abbr {
   font-size: .53rem;
   font-weight: 700;
