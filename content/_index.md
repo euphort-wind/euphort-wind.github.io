@@ -220,50 +220,41 @@ sections:
         <p>Participant · Artificial Intelligence Alliance, Gothenburg</p></div>
         <time datetime="2026-11">Apr 2026</time>
         </li>
-        
-        <ul class="ew-qual">
         <li class="ew-bth">
         <div><h3><a href="https://www.bth.se/english/research/research-studies/phd-courses">BTH PhD Courses</a></h3>
         <p>Participant · Blekinge Tekniska Högskola, Karlskrona</p></div>
         <time datetime="2026-11">Oct 2026</time>
         </li>
-
         <li class="ew-isaps">
         <div><h3><a href="https://www.lorentzcenter.nl/international-software-architecture-phd-school-25-isaps.html">ISAPS Software Architecture 2025</a></h3>
         <p>Participant · Lorentz Center, Leiden</p></div>
         <time datetime="2025-11">Nov 2025</time>
         </li>
-
         <li class="ew-gaia2">
         <div><h3><a href="https://www.gaia.fish/2025">GAIA Conference 2025</a></h3>
         <p>Participant · Artificial Intelligence Alliance, Gothenburg</p></div>
         <time datetime="2025-11">Mar 2025</time>
         </li>
-
         <li class="ew-icse">
         <div><h3><a href="https://conf.researchr.org/home/icse-2024">ICSE Conference 2024</a></h3>
         <p>Participant · IEEE/ACM ICSE, Lisbon</p></div>
         <time datetime="2025-11">Apr 2024</time>
         </li>
-
         <li class="ew-gaia1">
         <div><h3><a href="https://www.gaia.fish/2024">GAIA Conference 2024</a></h3>
         <p>Participant · Artificial Intelligence Alliance, Gothenburg</p></div>
         <time datetime="2025-11">Mar 2024</time>
         </li>
-        
         <li class="ew-high">
         <div><h3><a href="https://highcoasthub.com/the-high-coast-international-day">The High Coast International Day 2021</a></h3>
         <p>Participant · High Coast Hub, Örnsköldsvik</p></div>
         <time datetime="2021-03">Oct 2021</time>
         </li>
-        
         <li class="ew-erasmus">
         <div><h3><a href="https://www.coursera.org/learn/innovation-management">Innovation Management Course 2021</a></h3>
         <p>Participant · Erasmus University, Rotterdam</p></div>
         <time datetime="2021-03">Mar 2021</time>
         </li>
-
         <li class="ew-jet">
         <div><h3><a href="https://jet.style/">JetStyle Internship 2018</a></h3>
         <p>Frontend Dev Intern ·  JetStyle, Ekaterinburg</p></div>
@@ -276,36 +267,35 @@ sections:
   - block: markdown
     id: peer-reviews
     content:
-    title: Peer-Reviews
-    text: |-
-      <div class="ew-review">
-      <p>Acted as reviewer or subreviewer for the following venues:</p>
+      title: Peer-Reviews
+      text: |-
+        <div class="ew-review">
+          <p>Acted as reviewer or subreviewer for the following venues:</p>
 
-      <div class="ew-review-venues">
-      <span class="ew-venue ew-journal" title="Journal: JEP">
-      <span class="ew-venue-symbol"></span>
-      <span class="ew-venue-abbr">JEP</span>
-      </span>
+          <div class="ew-review-venues">
+            <span class="ew-venue ew-journal" title="Journal: JEP">
+              <span class="ew-venue-symbol"></span>
+              <span class="ew-venue-abbr">JEP</span>
+            </span>
 
-      <span class="ew-venue ew-conference" title="Conference: ICML">
-      <span class="ew-venue-symbol"></span>
-      <span class="ew-venue-abbr">ICML</span>
-      </span>
+            <span class="ew-venue ew-conference" title="Conference: ICML">
+              <span class="ew-venue-symbol"></span>
+              <span class="ew-venue-abbr">ICML</span>
+            </span>
 
-      <span class="ew-venue ew-journal" title="Journal: PLOS">
-      <span class="ew-venue-symbol"></span>
-      <span class="ew-venue-abbr">PLOS</span>
-      </span>
+            <span class="ew-venue ew-journal" title="Journal: PLOS">
+              <span class="ew-venue-symbol"></span>
+              <span class="ew-venue-abbr">PLOS</span>
+            </span>
 
-      <span class="ew-venue ew-conference" title="Conference: ECIS">
-      <span class="ew-venue-symbol"></span>
-      <span class="ew-venue-abbr">ECIS</span>
-      </span>
-      </div>
-      </div>
-      
+            <span class="ew-venue ew-conference" title="Conference: ECIS">
+              <span class="ew-venue-symbol"></span>
+              <span class="ew-venue-abbr">ECIS</span>
+            </span>
+          </div>
+        </div>
     design:
-    columns: '1'
+      columns: '1'
 
   - block: portfolio
     id: music
