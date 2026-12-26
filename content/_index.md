@@ -75,7 +75,7 @@ sections:
   - block: collection
     id: recent
     content:
-      title: Recent Publications
+      title: Publications
       count: 8
       filters:
         folders:

@@ -5,6 +5,12 @@
   display: none !important;
 }
 
+/* Slightly reduce publication title size. */
+#recent :is(.stream-item, .media) :is(h2, h3, h4, h5, .article-title) {
+  font-size: .95rem;
+  line-height: 1.4;
+}
+
 ` -}}
 {{- range where site.RegularPages "Section" "publication" -}}
   {{- $paper := . -}}
