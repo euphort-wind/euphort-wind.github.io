@@ -68,7 +68,7 @@ sections:
       text: |-
         How do you decide whether a more accurate ML system is worth the extra computing power it needs? What if it would also make predictions harder to explain? Or make decisions that unfairly disadvantage certain user groups? Or limit the range of devices you can run it on? I study how software teams navigate trade-offs like these, including less obvious ones.
 
-        In my licentiate research, I explored how improving one aspect of software quality can come at the expense of another, and how software architecture shapes these trade-offs. Drawing on the literature, case studies and interviews, my colleagues and I developed a framework embedding trade-off management into the MLOps workflow. [Read my licentiate thesis](/publication/2025thesis/)
+        In my PhD research, I am exploring how improving one aspect of software quality can come at the expense of another, and how software architecture and machine learning operations (MLOps) shape these trade-offs. Drawing on the literature, case studies and interviews, my colleagues and I developed a framework embedding trade-off management into the MLOps workflow. [Read my licentiate thesis](/publication/2025thesis/)
     design:
       columns: '2'
 

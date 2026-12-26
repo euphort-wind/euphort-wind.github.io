@@ -37,9 +37,7 @@
   gap: .85rem;
 }
 #teaching #ew-current:checked ~ .ew-teaching > [data-period="past"],
-#teaching #ew-past:checked ~ .ew-teaching > [data-period="current"],
-#teaching #ew-courses:checked ~ .ew-teaching > [data-type="supervision"],
-#teaching #ew-supervision:checked ~ .ew-teaching > [data-type="course"] { display: none; }
+#teaching #ew-past:checked ~ .ew-teaching > [data-period="current"]{ display: none; }
 #teaching .ew-card {
   display: flex;
   flex-direction: column;

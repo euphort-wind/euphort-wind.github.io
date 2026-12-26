@@ -1,0 +1,29 @@
+{{- $css := `
+/* Only hide summaries in compact publication lists. */
+#recent :is(.stream-item, .media) :is(.article-style, .summary-link, .article-summary),
+:is(.stream-item, .media):has(:is(h2,h3,h4,h5,.article-title) a[href*="/publication/"]) :is(.article-style, .summary-link, .article-summary) {
+  display: none !important;
+}
+
+` -}}
+{{- range where site.RegularPages "Section" "publication" -}}
+  {{- $paper := . -}}
+  {{- $venue := or .Params.publication_short .Params.publication -}}
+  {{- with $venue -}}
+    {{- $name := . | markdownify | plainify | htmlUnescape | replaceRE "^[[:space:]\u200e]*(?i:in)[[:space:]]+" "" | replaceRE "[[:space:].]+$" "" -}}
+    {{- if $name -}}
+      {{- $name = replaceRE "[[:space:]]+" " " $name -}}
+      {{- if gt $paper.Date.Year 1 -}}
+        {{- $year := $paper.Date.Format "2006" -}}
+        {{- if not (findRE (printf "(^|[^0-9])%s([^0-9]|$)" $year) $name) -}}
+          {{- $name = printf "%s %s" $name $year -}}
+        {{- end -}}
+      {{- end -}}
+      {{- $label := $name | jsonify -}}
+      {{- range slice $paper.RelPermalink $paper.Permalink -}}
+        {{- $css = printf "%s:is(.stream-item,.media):has(:is(h2,h3,h4,h5,.article-title) a[href=%s]) :is(.article-metadata, .stream-meta:not(:has(.article-metadata)))::after { content: %s; display: block; margin-top: .35rem; font-size: .9rem; font-weight: 500; color: #abd5f9; line-height: 1.5; }\n" $css (jsonify .) $label -}}
+      {{- end -}}
+    {{- end -}}
+  {{- end -}}
+{{- end }}
+{{- printf "\x3cstyle id=\"ew-publication-venues\">%s\x3c/style>" $css | safeHTML -}}
