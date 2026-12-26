@@ -21,7 +21,7 @@
       {{- end -}}
       {{- $label := $name | jsonify -}}
       {{- range slice $paper.RelPermalink $paper.Permalink -}}
-        {{- $css = printf "%s:is(.stream-item,.media):has(:is(h2,h3,h4,h5,.article-title) a[href=%s]) :is(.article-metadata, .stream-meta:not(:has(.article-metadata)))::after { content: %s; display: block; margin-top: .35rem; font-size: .9rem; font-weight: 500; color: #abd5f9; line-height: 1.5; }\n" $css (jsonify .) $label -}}
+        {{- $css = printf "%s:is(.stream-item,.media):has(:is(h2,h3,h4,h5,.article-title) a[href=%s]) :is(.article-metadata, .stream-meta:not(:has(.article-metadata)))::after { content: %s; display: block; margin-top: .35rem; font-size: inherit; font-weight: 400; font-style: italic; color: inherit; line-height: 1.5; }\n" $css (jsonify .) $label -}}
       {{- end -}}
     {{- end -}}
   {{- end -}}

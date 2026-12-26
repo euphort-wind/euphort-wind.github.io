@@ -94,8 +94,6 @@ sections:
         <input type="radio" name="ew-filter" class="ew-choice" id="ew-all" checked><label for="ew-all">All</label>
         <input type="radio" name="ew-filter" class="ew-choice" id="ew-current"><label for="ew-current">Current</label>
         <input type="radio" name="ew-filter" class="ew-choice" id="ew-past"><label for="ew-past">Past</label>
-        <input type="radio" name="ew-filter" class="ew-choice" id="ew-courses"><label for="ew-courses">Courses</label>
-        <input type="radio" name="ew-filter" class="ew-choice" id="ew-supervision"><label for="ew-supervision">Supervision</label>
         <div class="ew-teaching">
         <article class="ew-card ew-course" data-type="course" data-period="current">
         <span class="ew-kind">BSc course</span>
