@@ -270,29 +270,13 @@ sections:
       title: Peer-Reviews
       text: |-
         <div class="ew-review">
-          <p>Acted as reviewer or subreviewer for the following venues:</p>
-
-          <div class="ew-review-venues">
-            <span class="ew-venue ew-journal" title="Journal: JEP">
-              <span class="ew-venue-symbol"></span>
-              <span class="ew-venue-abbr">JEP</span>
-            </span>
-
-            <span class="ew-venue ew-conference" title="Conference: ICML">
-              <span class="ew-venue-symbol"></span>
-              <span class="ew-venue-abbr">ICML</span>
-            </span>
-
-            <span class="ew-venue ew-journal" title="Journal: PLOS">
-              <span class="ew-venue-symbol"></span>
-              <span class="ew-venue-abbr">PLOS</span>
-            </span>
-
-            <span class="ew-venue ew-conference" title="Conference: ECIS">
-              <span class="ew-venue-symbol"></span>
-              <span class="ew-venue-abbr">ECIS</span>
-            </span>
-          </div>
+        <p>Acted as reviewer or subreviewer for the following venues:</p>
+        <div class="ew-review-venues">
+        <span class="ew-venue ew-journal" title="Journal: JEP"><span class="ew-venue-symbol"></span><span class="ew-venue-abbr">JEP</span></span>
+        <span class="ew-venue ew-conference" title="Conference: ICML"><span class="ew-venue-symbol"></span><span class="ew-venue-abbr">ICML</span></span>
+        <span class="ew-venue ew-journal" title="Journal: PLOS"><span class="ew-venue-symbol"></span><span class="ew-venue-abbr">PLOS</span></span>
+        <span class="ew-venue ew-conference" title="Conference: ECIS"><span class="ew-venue-symbol"></span><span class="ew-venue-abbr">ECIS</span></span>
+        </div>
         </div>
     design:
       columns: '1'
