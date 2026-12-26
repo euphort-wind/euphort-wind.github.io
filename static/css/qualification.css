@@ -12,7 +12,17 @@
   background:center / contain no-repeat;
 }
 #study .ew-qual .ew-isaps::before { background-image:url("./icons/isaps.svg"); }
-#study .ew-qual .ew-coursera::before { background-image:url("./icons/erasmus.svg"); }
+#study .ew-qual .ew-erasmus::before { background-image:url("./icons/erasmus.svg"); }
+#study .ew-qual .ew-jet::before { background-image:url("./icons/jet.svg"); }
+#study .ew-qual .ew-high::before { background-image:url("./icons/ovik.svg"); }
+#study .ew-qual .ew-gaia1::before { background-image:url("./icons/gaia.svg"); }
+#study .ew-qual .ew-gaia2::before { background-image:url("./icons/gaia2.svg"); }
+#study .ew-qual .ew-gaia3::before { background-image:url("./icons/gaia3.svg"); }
+#study .ew-qual .ew-icse::before { background-image:url("./icons/icse.svg"); }
+#study .ew-qual .ew-bth::before { background-image:url("./icons/bth.svg"); }
+
+
+
 #study .ew-qual h3 { margin:0; font-size:1rem; line-height:1.35; font-weight:700; }
 #study .ew-qual h3 a { color:inherit; }
 #study .ew-qual h3 a:is(:hover,:focus-visible) { text-decoration:underline; }

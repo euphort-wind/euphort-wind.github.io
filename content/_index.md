@@ -91,8 +91,8 @@ sections:
       title: Teaching
       text: |-
         <div class="ew-catalog" role="group" aria-label="Filter teaching activities">
-        <input type="radio" name="ew-filter" class="ew-choice" id="ew-all" checked><label for="ew-all">All</label>
-        <input type="radio" name="ew-filter" class="ew-choice" id="ew-current"><label for="ew-current">Current</label>
+        <input type="radio" name="ew-filter" class="ew-choice" id="ew-all"><label for="ew-all">All</label>
+        <input type="radio" name="ew-filter" class="ew-choice" id="ew-current" checked><label for="ew-current">Current</label>
         <input type="radio" name="ew-filter" class="ew-choice" id="ew-past"><label for="ew-past">Past</label>
         <div class="ew-teaching">
         <article class="ew-card ew-course" data-type="course" data-period="current">
@@ -187,11 +187,6 @@ sections:
           organization: Speaker, STAF (Software Technologies), Koblenz
           organization_url: https://conf.researchr.org/home/staf-2025/ecmfa-2025
           title:  ECMFA Conference 2025
-        - date_start: '2025-04-10'
-          icon: gaia2
-          organization: Participant, Artificial Intelligence Alliance, Gothenburg
-          organization_url: https://www.gaia.fish/events/2025-gaia-conference
-          title:  GAIA Conference 2025
         - date_start: '2025-03-31'
           icon: sac
           organization: Speaker, ACM SAC (Applied Computing), Catania
@@ -202,36 +197,16 @@ sections:
           organization: Speaker, IEEE/ACM CAIN (AI Engineering), Lisbon
           organization_url: https://conf.researchr.org/home/cain-2024
           title:  CAIN Conference 2024
-        - date_start: '2024-04-14'
-          icon: icse
-          organization: Participant, IEEE/ACM ICSE (Software Engineering), Lisbon
-          organization_url: https://conf.researchr.org/home/icse-2024
-          title:  ICSE Conference 2024
-        - date_start: '2024-03-27'
-          icon: gaia
-          organization: Participant, Artificial Intelligence Alliance, Gothenburg
-          organization_url: https://www.gaia.fish/events/2024-gaia-conference
-          title:  GAIA Conference 2024
         - date_start: '2023-10-30'
           icon: siren
           organization: Speaker, Chalmers University, Gothenburg
           organization_url: https://sirensweden.github.io/#swedish-requirements-engineering-network 
           title:  SiREN Meeting 2023
-        - date_start: '2021-09-01'
-          icon: ovik
-          organization: Participant, High Coast Hub, Örnsköldsvik
-          organization_url: https://highcoasthub.com/the-high-coast-international-day
-          title: The High Coast International Day 2021
         - date_start: '2021-04-23'
           icon: ivus
           organization: Speaker, Kaunas University of Technology, Kaunas
           organization_url: https://www.knf.vu.lt/ivus2021
           title: IVUS Conference 2021
-        - date_start: '2018-10-01'
-          icon: jet
-          organization: Front-End Developer Intern, JetStyle, Ekaterinburg
-          organization_url: https://jet.style/
-          title: JetStyle Internship 2018
     design:
       columns: '2'
 
@@ -241,15 +216,59 @@ sections:
       title: Qualification
       text: |-
         <ul class="ew-qual">
+        <li class="ew-gaia3">
+        <div><h3><a href="https://www.gaia.fish/2026">GAIA Conference 2026</a></h3>
+        <p>Participant · Artificial Intelligence Alliance, Gothenburg</p></div>
+        <time datetime="2026-11">Apr 2026</time>
+        </li>
+        
+        <ul class="ew-qual">
+        <li class="ew-bth">
+        <div><h3><a href="https://www.bth.se/english/research/research-studies/phd-courses">BTH PhD Courses</a></h3>
+        <p>Participant · Blekinge Tekniska Högskola, Karlskrona</p></div>
+        <time datetime="2026-11">Oct 2026</time>
+        </li>
+
         <li class="ew-isaps">
-        <div><h3><a href="https://www.lorentzcenter.nl/international-software-architecture-phd-school-25-isaps.html">International Software Architecture PhD School (ISAPS)</a></h3>
+        <div><h3><a href="https://www.lorentzcenter.nl/international-software-architecture-phd-school-25-isaps.html">ISAPS Software Architecture 2025</a></h3>
         <p>Participant · Lorentz Center, Leiden</p></div>
         <time datetime="2025-11">Nov 2025</time>
         </li>
-        <li class="ew-coursera">
-        <div><h3><a href="https://www.coursera.org/learn/innovation-management">Innovation Management</a></h3>
-        <p>Participant · Erasmus University Rotterdam · Coursera</p></div>
+
+        <li class="ew-gaia2">
+        <div><h3><a href="https://www.gaia.fish/2025">GAIA Conference 2025</a></h3>
+        <p>Participant · Artificial Intelligence Alliance, Gothenburg</p></div>
+        <time datetime="2025-11">Mar 2025</time>
+        </li>
+
+        <li class="ew-icse">
+        <div><h3><a href="https://conf.researchr.org/home/icse-2024">ICSE Conference 2024</a></h3>
+        <p>Participant · IEEE/ACM ICSE, Lisbon</p></div>
+        <time datetime="2025-11">Apr 2024</time>
+        </li>
+
+        <li class="ew-gaia1">
+        <div><h3><a href="https://www.gaia.fish/2024">GAIA Conference 2024</a></h3>
+        <p>Participant · Artificial Intelligence Alliance, Gothenburg</p></div>
+        <time datetime="2025-11">Mar 2024</time>
+        </li>
+        
+        <li class="ew-high">
+        <div><h3><a href="https://highcoasthub.com/the-high-coast-international-day">The High Coast International Day 2021</a></h3>
+        <p>Participant · High Coast Hub, Örnsköldsvik</p></div>
+        <time datetime="2021-03">Oct 2021</time>
+        </li>
+        
+        <li class="ew-erasmus">
+        <div><h3><a href="https://www.coursera.org/learn/innovation-management">Innovation Management Course 2021</a></h3>
+        <p>Participant · Erasmus University, Rotterdam</p></div>
         <time datetime="2021-03">Mar 2021</time>
+        </li>
+
+        <li class="ew-jet">
+        <div><h3><a href="https://jet.style/">JetStyle Internship 2018</a></h3>
+        <p>Frontend Dev Intern ·  JetStyle, Ekaterinburg</p></div>
+        <time datetime="2021-03">Oct 2018</time>
         </li>
         </ul>
     design:
