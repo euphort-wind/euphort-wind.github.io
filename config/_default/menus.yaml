@@ -19,11 +19,11 @@ main:
   - name: Teaching
     url: '#teaching'
     weight: 30
-  - name: Qualification
-    url: '#study'
-    weight: 40
   - name: Talks
     url: '#talks'
+    weight: 40
+  - name: Qualification
+    url: '#study'
     weight: 45
   - name: Music
     url: '#music'

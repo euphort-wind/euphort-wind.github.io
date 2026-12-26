@@ -1,0 +1,8 @@
+<link rel="stylesheet" href="{{ "css/qualification.css" | relURL }}">
+{{- range slice "isaps" "coursera" -}}
+  {{- $key := . -}}
+  {{- $file := printf "%s.svg" . -}}
+  {{- with or (resources.Get (printf "media/icons/brands/%s" $file)) (resources.Get (printf "media/icons/%s" $file)) (resources.Get (printf "icons/brands/%s" $file)) -}}
+    {{- printf "\x3cstyle>#study .ew-qual li.ew-%s::before { background-image: url(%s); }\x3c/style>" $key (jsonify .RelPermalink) | safeHTML -}}
+  {{- end -}}
+{{- end -}}

@@ -75,7 +75,7 @@ sections:
   - block: collection
     id: recent
     content:
-      title: Publications
+      title: Recent Publications
       count: 8
       filters:
         folders:
@@ -167,11 +167,6 @@ sections:
           organization: Speaker, Euromicro DSD/SEAA (Advanced Applications), Kraków
           organization_url: https://dsd-seaa.com/seaa2026/
           title:  SEAA Conference 2026
-        - date_start: '2025-11-05'
-          icon: isaps
-          organization: Participant, Lorentz Workshop Center, Leiden
-          organization_url: https://www.lorentzcenter.nl/international-software-architecture-phd-school-25-isaps.html
-          title:  ISAPS PhD School 2025 
         - date_start: '2025-10-29'
           icon: rub
           organization: Guest Researcher, Ruhr University Bochum, Bochum
@@ -232,16 +227,31 @@ sections:
           organization: Speaker, Kaunas University of Technology, Kaunas
           organization_url: https://www.knf.vu.lt/ivus2021
           title: IVUS Conference 2021
-        - date_start: '2021-03-01'
-          icon: coursera
-          organization: Participant, Erasmus University, Rotterdam
-          organization_url: https://www.coursera.org/learn/innovation-management
-          title: Innovation Management Course 2021
         - date_start: '2018-10-01'
           icon: jet
           organization: Front-End Developer Intern, JetStyle, Ekaterinburg
           organization_url: https://jet.style/
           title: JetStyle Internship 2018
+    design:
+      columns: '2'
+
+  - block: markdown
+    id: study
+    content:
+      title: Qualification
+      text: |-
+        <ul class="ew-qual">
+        <li class="ew-isaps">
+        <div><h3><a href="https://www.lorentzcenter.nl/international-software-architecture-phd-school-25-isaps.html">International Software Architecture PhD School (ISAPS)</a></h3>
+        <p>Participant · Lorentz Center, Leiden</p></div>
+        <time datetime="2025-11">Nov 2025</time>
+        </li>
+        <li class="ew-coursera">
+        <div><h3><a href="https://www.coursera.org/learn/innovation-management">Innovation Management</a></h3>
+        <p>Participant · Erasmus University Rotterdam · Coursera</p></div>
+        <time datetime="2021-03">Mar 2021</time>
+        </li>
+        </ul>
     design:
       columns: '2'
 
