@@ -93,7 +93,6 @@ sections:
         <div class="ew-catalog" role="group" aria-label="Filter teaching activities">
         <input type="radio" name="ew-filter" class="ew-choice" id="ew-all"><label for="ew-all">All</label>
         <input type="radio" name="ew-filter" class="ew-choice" id="ew-current" checked><label for="ew-current">Current</label>
-        <input type="radio" name="ew-filter" class="ew-choice" id="ew-past"><label for="ew-past">Past</label>
         <div class="ew-teaching">
         <article class="ew-card ew-course" data-type="course" data-period="current">
         <span class="ew-kind">BSc course</span>
@@ -273,6 +272,40 @@ sections:
         </ul>
     design:
       columns: '2'
+  
+  - block: markdown
+    id: peer-reviews
+    content:
+    title: Peer-Reviews
+    text: |-
+      <div class="ew-review">
+      <p>Acted as reviewer or subreviewer for the following venues:</p>
+
+      <div class="ew-review-venues">
+      <span class="ew-venue ew-journal" title="Journal: JEP">
+      <span class="ew-venue-symbol"></span>
+      <span class="ew-venue-abbr">JEP</span>
+      </span>
+
+      <span class="ew-venue ew-conference" title="Conference: ICML">
+      <span class="ew-venue-symbol"></span>
+      <span class="ew-venue-abbr">ICML</span>
+      </span>
+
+      <span class="ew-venue ew-journal" title="Journal: PLOS">
+      <span class="ew-venue-symbol"></span>
+      <span class="ew-venue-abbr">PLOS</span>
+      </span>
+
+      <span class="ew-venue ew-conference" title="Conference: ECIS">
+      <span class="ew-venue-symbol"></span>
+      <span class="ew-venue-abbr">ECIS</span>
+      </span>
+      </div>
+      </div>
+      
+    design:
+    columns: '1'
 
   - block: portfolio
     id: music

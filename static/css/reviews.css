@@ -1,0 +1,70 @@
+/* Peer-review venues */
+#peer-reviews .ew-review-venues {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .85rem 1.1rem;
+  margin-top: .85rem;
+}
+
+#peer-reviews .ew-venue {
+  width: 2.5rem;
+  height: 2.5rem;
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: .2rem;
+  color: #abd5f9;
+  opacity: .8;
+  transition: opacity .2s ease, transform .2s ease;
+}
+
+#peer-reviews .ew-venue:hover {
+  opacity: 1;
+  transform: translateY(-2px);
+}
+
+#peer-reviews .ew-venue-symbol {
+  position: relative;
+  display: block;
+  width: .85rem;
+  height: .85rem;
+  border: 1.5px solid currentColor;
+}
+
+/* Journal: document with text lines */
+#peer-reviews .ew-journal .ew-venue-symbol {
+  border-radius: 2px;
+  background: repeating-linear-gradient(
+    to bottom,
+    transparent 0 3px,
+    currentColor 3px 4px
+  );
+}
+
+/* Conference: presentation screen with stand */
+#peer-reviews .ew-conference .ew-venue-symbol {
+  width: 1rem;
+  height: .68rem;
+  border-radius: 2px;
+  margin-bottom: .17rem;
+}
+
+#peer-reviews .ew-conference .ew-venue-symbol::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: -.27rem;
+  width: .4rem;
+  height: .2rem;
+  border-top: 1.5px solid currentColor;
+  transform: translateX(-50%);
+}
+
+#peer-reviews .ew-venue-abbr {
+  font-size: .53rem;
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: .02em;
+}
