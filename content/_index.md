@@ -270,7 +270,7 @@ sections:
       title: Peer-Reviews
       text: |-
         <div class="ew-review">
-        <p>Acted as reviewer or subreviewer for the following venues:</p>
+        <p>Served as a reviewer or subreviewer for the following venues:</p>
         <div class="ew-review-venues">
         <span class="ew-venue ew-conference" title="ICSE"><span class="ew-venue-symbol"></span><span class="ew-venue-abbr">ICSE</span></span>
         <span class="ew-venue ew-conference" title="ICSA"><span class="ew-venue-symbol"></span><span class="ew-venue-abbr">ICSA</span></span>
